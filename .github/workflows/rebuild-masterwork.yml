@@ -34,7 +34,21 @@ jobs:
       - name: Install PDF tools and required fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y poppler-utils fonts-lora fonts-oflb-asana-math fonts-dejavu-core
+          sudo apt-get install -y poppler-utils fonts-oflb-asana-math fonts-dejavu-core curl
+          fc-cache -f
+          mkdir -p "$HOME/.local/share/fonts/lora"
+          curl -L --fail --retry 3 "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf" -o /tmp/Lora-Variable.ttf
+          python3 -m venv .fontvenv
+          .fontvenv/bin/pip install fonttools
+          .fontvenv/bin/python - <<'PY'
+          from fontTools.ttLib import TTFont
+          from fontTools.varLib.instancer import instantiateVariableFont
+          src=TTFont("/tmp/Lora-Variable.ttf")
+          for weight,name in [(400,"Lora-Regular.ttf"),(700,"Lora-Bold.ttf")]:
+              static=instantiateVariableFont(src,{"wght":weight},inplace=False)
+              static.save("$HOME/.local/share/fonts/lora/"+name)
+          PY
+          rm -rf .fontvenv /tmp/Lora-Variable.ttf
           fc-cache -f
           fc-match Lora
           fc-match "Asana Math"
