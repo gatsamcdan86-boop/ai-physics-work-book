@@ -96,13 +96,14 @@ jobs:
           PY
           pdfinfo release/Mechanics_Masterwork_142_Companion_Set.pdf | grep -E "Pages:|Page size:"
           for f in release/Mechanics_Masterwork_2027_PAGES_*.pdf; do pdfinfo "$f" | grep -E "Pages:|Page size:"; done
+          find . -type f -not -path './.git/*' -not -path './build/work/*' -not -path './source_snapshot/*' -not -path './.venv/*' -size +26203913c -print -quit | grep . && { echo 'A committed project file exceeds 24.99 MiB'; exit 1; } || true
 
       - name: Commit every generated source, audit and deliverable
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md docs audits assets source_materials reference_materials release scripts SOURCE_FILE_MANIFEST.csv
+          git add README.md book docs audits assets source_materials reference_materials release scripts SOURCE_FILE_MANIFEST.csv
           if git diff --cached --quiet; then
             echo "No generated changes to commit."
           else
