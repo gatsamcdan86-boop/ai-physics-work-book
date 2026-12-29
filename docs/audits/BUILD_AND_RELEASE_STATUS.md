@@ -1,6 +1,6 @@
 # Build and release status
 
-Built UTC: 2026-12-29T15:37:00.760363+00:00
+Built UTC: 2026-12-29T15:39:18.615985+00:00
 
 - Source archive: 283 pages.
 - Front matter: 6 pages.
@@ -12,15 +12,15 @@ This is a working edition, not a final or print-certified book. The inherited qu
 
 ## Split PDF files
 
-- Mechanics_Masterwork_2027_PAGES_001-080.pdf: 18709227 bytes; SHA-256 939d42699cbac8d9b413edb67846e21c1d903398aa9d1e16a76fb56159fe2c1f
+- Mechanics_Masterwork_2027_PAGES_001-080.pdf: 18709229 bytes; SHA-256 2d984017a98f275c013d42bcb7f56fadbfbe6e4c4f5c792dcb08455e1fb87798
 - Mechanics_Masterwork_2027_PAGES_081-160.pdf: 5611388 bytes; SHA-256 41174c437a8e5c39b26798d0f5f66a8d1d0e53e1d130c0b8b0b8935b189e43ab
 - Mechanics_Masterwork_2027_PAGES_161-240.pdf: 18046400 bytes; SHA-256 ad87c5ca60b2099872a2bd6f283b2b56d9260f11eaf0686c57f366078928630f
-- Mechanics_Masterwork_2027_PAGES_241-291.pdf: 679663 bytes; SHA-256 46d175870e171d85b18c830b38615c40b2b45abffe2b2b454a7f69e9a84be2a3
+- Mechanics_Masterwork_2027_PAGES_241-291.pdf: 679663 bytes; SHA-256 0aac14014b24abff8534830c59b982d088df1b51162f9fb04a9e4a6ff648ed76
 
 ## Known limitations
 
 - All legacy questions and solutions are not independently audited.
 - The 142 companion problems currently have a compact answer key, not full worked solutions.
-- Only 51 of 142 raw human-authored candidates have an initial editorial screen; 91 remain pending.
+- Only 62 of 142 raw human-authored candidates have an initial editorial screen; 80 remain pending.
 - Diagram mapping and rights checks remain open.
 - The final curriculum and official-paper provenance audit remains open.
