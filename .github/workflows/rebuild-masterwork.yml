@@ -58,7 +58,23 @@ jobs:
         run: |
           python3 -m venv .venv
           .venv/bin/pip install --upgrade pip
-          .venv/bin/pip install pypdf reportlab
+          .venv/bin/pip install pypdf reportlab fonttools
+          python3 - <<'PY'
+          from pathlib import Path
+          from fontTools.ttLib import TTFont
+          from fontTools.varLib.instancer import instantiateVariableFont
+          font_dir = Path.home() / ".local/share/fonts/Lora"
+          for source, target in [
+              ("Lora[wght].ttf", "Lora-Regular.ttf"),
+              ("Lora-Italic[wght].ttf", "Lora-Italic.ttf"),
+          ]:
+              variable = TTFont(font_dir / source)
+              static = instantiateVariableFont(variable, {"wght": 400}, inplace=False)
+              static.save(font_dir / target)
+          PY
+          fc-cache -f
+          fc-match Lora | grep -qi 'Lora' || { echo 'Lora font not resolved'; exit 1; }
+          fc-match "Asana Math" | grep -qi 'Asana' || { echo 'Asana Math font not resolved'; exit 1; }
 
       - name: Verify original source assets
         run: |
