@@ -1,10 +1,10 @@
 \documentclass[10pt,a4paper,oneside]{article}
 
-\usepackage[a4paper,top=19mm,bottom=19mm,left=22mm,right=20mm,headheight=12pt,headsep=7mm,footskip=9mm]{geometry}
+\usepackage[a4paper,top=19mm,bottom=19mm,left=22mm,right=20mm,headheight=19pt,headsep=7mm,footskip=9mm]{geometry}
 \usepackage{fontspec}
 \usepackage{mathtools}
 \usepackage{unicode-math}
-\setmainfont{Lora}
+\setmainfont{Lora}[BoldFont={Lora Bold}]
 \setmathfont{Asana Math}
 \usepackage{microtype}
 \usepackage{xcolor}
@@ -53,7 +53,7 @@
   \clearpage
   \stepcounter{chapter}\setcounter{problem}{0}
   \markright{#2}
-  \addcontentsline{toc}{section}{\thechapter\quad #2}
+  \addcontentsline{toc}{section}{\thechapter\space #2}
   {\small\addfontfeatures{Letters=SmallCaps}\color{midgray}#3\par}
   \vspace{2pt}
   {\LARGE\bfseries Chapter \thechapter.\enspace #2\par}
@@ -82,7 +82,7 @@
 \newcommand{\exttag}{\textsc{Advanced extension}}
 \newcommand{\bagruttag}{\textsc{Bagrut-style practice}}
 \newcommand{\concepttag}{\textsc{Conceptual check}}
-\newcommand{\diagramstyle}{line width=0.55pt, line cap=round, line join=round}
+\tikzset{diagramstyle/.style={line width=0.55pt,line cap=round,line join=round}}
 \newcommand{\gvalue}{10.0\unit{m\,s^{-2}}}
 
 \begin{document}
