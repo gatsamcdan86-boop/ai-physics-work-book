@@ -1,0 +1,94 @@
+\chaptertitle{4}{Circular motion and gravitation}{Core mechanics}
+In circular motion the velocity direction changes continuously, even when speed is constant. The acceleration is directed toward the centre:
+\[
+a_c=\frac{v^2}{r}=\omega^2r.
+\]
+This is not an additional force. The inward resultant of the real forces supplies the centripetal acceleration.
+
+\begin{problem}{Acceleration on a circular track}{1}{Introductory circular motion; source idea I-1}
+A cyclist moves at constant speed \(10.0\unit{m\,s^{-1}}\) around a circular track of radius \(40.0\unit{m}\).
+\begin{enumerate}
+\item Find the magnitude and direction of the centripetal acceleration.
+\item Find the time for one complete revolution.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{A car on a level bend}{2}{Friction provides the centripetal force; source idea I-3}
+A car travels around a level circular bend of radius \(50.0\unit{m}\). The coefficient of static friction between the tyres and road is \(0.500\). Find the greatest speed at which the car can round the bend without sliding. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{A frictionless banked road}{3}{Radial force balance; source idea I-4}
+A road is banked at angle \(\theta\) so that a car can round a curve of radius \(80.0\unit{m}\) without relying on friction. The design speed is \(20.0\unit{m\,s^{-1}}\). Find the required banking angle. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{A car passing over a rounded hill}{3}{Apparent weight in circular motion; source idea I-5}
+A car of mass \(1200\unit{kg}\) passes over the top of a convex circular hill of radius \(25.0\unit{m}\) at \(10.0\unit{m\,s^{-1}}\).
+\begin{enumerate}
+\item Find its centripetal acceleration.
+\item Find the normal force exerted by the road at the top.
+\end{enumerate}
+Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{A satellite in a circular orbit}{3}{Gravitation and orbital speed; original Bagrut-style practice}
+A satellite moves in a circular orbit \(7.00\times10^6\unit{m}\) from the centre of Earth. Take Earth's mass as \(5.97\times10^{24}\unit{kg}\) and \(G=6.67\times10^{-11}\unit{N\,m^2\,kg^{-2}}\).
+\begin{enumerate}
+\item Find the orbital speed.
+\item Find the orbital period in minutes.
+\end{enumerate}
+Assume Earth's gravity provides the entire centripetal force.
+\end{problem}
+
+\begin{problem}{How does gravity change with distance?}{2}{Inverse-square law}
+A satellite is moved from a circular orbit of radius \(r\) to an orbit of radius \(2r\), measured from Earth's centre. Find the ratio of the gravitational force on the satellite in the second orbit to that in the first orbit. Explain whether the satellite's mass affects this ratio.
+\end{problem}
+
+\begin{problem}{Centripetal acceleration and centrifugal force}{3}{Conceptual check}
+A passenger in a car moving around a level circular bend feels pressed toward the outside of the turn. Explain the motion in an inertial frame fixed to the road. Then explain why a centrifugal force may be introduced when describing the passenger from the rotating frame of the car.
+\end{problem}
+
+\solutionsheading
+\begin{solution}{4.1}
+The inward acceleration is \(a_c=v^2/r=100/40=2.50\unit{m\,s^{-2}}\). The period is the circumference divided by speed:
+\[
+T=\frac{2\pi r}{v}=\frac{80\pi}{10}=8\pi=25.1\unit{s}.
+\]
+\end{solution}
+\begin{solution}{4.2}
+At the limiting speed, static friction reaches its maximum value \(\mu_sN=\mu_smg\) and supplies the inward force:
+\[
+\mu_smg=\frac{mv^2}{r}
+\quad\Longrightarrow\quad
+v_{\max}=\sqrt{\mu_sgr}=\sqrt{0.500(10.0)(50.0)}=15.8\unit{m\,s^{-1}}.
+\]
+The friction direction is toward the centre of the curve.
+\end{solution}
+\begin{solution}{4.3}
+The normal force has components \(N\cos\theta=mg\) and \(N\sin\theta=mv^2/r\). Dividing gives
+\[
+\tan\theta=\frac{v^2}{rg}=\frac{400}{800}=0.500,
+\]
+so \(\theta=26.6^\circ\).
+\end{solution}
+\begin{solution}{4.4}
+The acceleration is \(v^2/r=100/25=4.00\unit{m\,s^{-2}}\) downward. At the top, \(mg-N=mv^2/r\), so
+\[
+N=m\left(g-\frac{v^2}{r}\right)=1200(10.0-4.00)=7200\unit{N}.
+\]
+The normal force is upward and is smaller than the car's weight.
+\end{solution}
+\begin{solution}{4.5}
+Equate gravity and centripetal force:
+\[
+\frac{GMm}{r^2}=\frac{mv^2}{r}
+\quad\Longrightarrow\quad
+v=\sqrt{\frac{GM}{r}}=7.54\times10^3\unit{m\,s^{-1}}.
+\]
+The period is \(T=2\pi r/v=5.83\times10^3\unit{s}=97.2\unit{min}\).
+\end{solution}
+\begin{solution}{4.6}
+Newton's law of gravitation gives \(F\propto1/r^2\). Doubling the orbital radius therefore reduces the force to \(1/2^2=1/4\) of its former value. The satellite mass cancels in the ratio.
+\end{solution}
+\begin{solution}{4.7}
+In the road-fixed inertial frame, the passenger's velocity changes direction, so the passenger has inward acceleration. The seat and other contact forces provide the inward resultant. In the car's rotating frame the passenger is at rest relative to the car; a centrifugal pseudo-force directed outward is introduced to make Newton's laws usable in that non-inertial frame. It is not a new interaction force in the road-fixed frame.
+\end{solution}
