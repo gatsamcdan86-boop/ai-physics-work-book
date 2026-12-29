@@ -1,13 +1,13 @@
 # Mechanics Masterwork — editorial audit dashboard
 
 **Last updated:** 2026-12-29  
-**Status:** Handoff verified; 100/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
+**Status:** Handoff verified; 106/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
 
 ## Source-bank progress
 
 | Source collection | Inventory | Screened | Remaining | Current status |
 |---|---:|---:|---:|---|
-| Human-authored mechanics bank | 142 | 100 | 42 | Batches 01–11 screened; source-solution and rights checks remain open |
+| Human-authored mechanics bank | 142 | 106 | 36 | Batches 01–12 screened; source-solution and rights checks remain open |
 | Figure-dependent candidates in that bank | 79 | — | — | Exact question mapping, source-figure recovery and permission-safe redraws required |
 | Extra challenge candidates | 20 | 0 | 20 | Editorial notes received; full individual audit not yet started |
 | Conceptual questions | 10 | 0 | 10 | Correction notes received; full review not yet started |
@@ -20,9 +20,9 @@
 |---|---:|
 | KEEP candidates | 42 |
 | IMPROVE | 18 |
-| RECONSTRUCT / BLOCKED | 38 |
+| RECONSTRUCT / BLOCKED | 44 |
 | REJECT | 2 |
-| PENDING | 42 |
+| PENDING | 36 |
 | **Total** | **142** |
 
 KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
@@ -40,6 +40,7 @@ KEEP is not final acceptance. Every retained candidate still needs rights review
 - Batch 09: M-1–M-7 pulley systems (7 candidates; all blocked by missing topology diagrams).
 - Batch 10: N-1–N-9 friction systems (9 candidates; all blocked by missing contact geometry/direction figures).
 - Batch 11: O-1–O-7 circular dynamics (7 candidates; all blocked by missing string/rim geometry).
+- Batch 12: P-1–P-6 rotation, rolling and torque (6 candidates; all blocked by missing pulley/belt/spool/incline geometry).
 - Total: 43 individually screened candidates.
 
 Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. In F-2, average speed is underdetermined unless the three-stage path is explicitly defined. Missing source graphs are marked blocked; no data are fabricated.
@@ -67,6 +68,7 @@ Calculus-dependent exercises are held outside the confirmed Bagrut core until th
 5. Recover or reconstruct all seven pulley-system diagrams (M-1–M-7); no generic machine diagram has been mapped to these questions.
 6. Recover or reconstruct the nine friction-system diagrams (N-1–N-9), specifying all contact geometries and force directions.
 7. Recover or reconstruct the seven circular-dynamics diagrams (O-1–O-7), specifying string supports, rim geometry and angular references.
+8. Recover or reconstruct the six rotation/rolling figures (P-1–P-6), specifying effective radii, belt paths, incline angles and contact constraints.
 2. Independently compare source solutions for every promising candidate and write complete worked solutions.
 3. Resolve third-party wording and diagram permissions; the human-source material remains a candidate reference, not permission to republish.
 4. Recover missing graphs and diagrams for blocked candidates.
