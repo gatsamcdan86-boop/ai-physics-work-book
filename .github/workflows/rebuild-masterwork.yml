@@ -43,10 +43,11 @@ jobs:
           .fontvenv/bin/python - <<'PY'
           from fontTools.ttLib import TTFont
           from fontTools.varLib.instancer import instantiateVariableFont
+          import os
           src=TTFont("/tmp/Lora-Variable.ttf")
           for weight,name in [(400,"Lora-Regular.ttf"),(700,"Lora-Bold.ttf")]:
               static=instantiateVariableFont(src,{"wght":weight},inplace=False)
-              static.save("$HOME/.local/share/fonts/lora/"+name)
+              static.save(os.path.expanduser("~/.local/share/fonts/lora/")+name)
           PY
           rm -rf .fontvenv /tmp/Lora-Variable.ttf
           fc-cache -f
