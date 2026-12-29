@@ -1,0 +1,29 @@
+name: inspect mechanics source corpus
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/inspect-mechanics-source.yml"
+      - "tools/extract_mechanics_sources.py"
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PDF extraction tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pymupdf python-docx python-pptx
+      - name: Extract source corpus
+        run: python tools/extract_mechanics_sources.py
+      - name: Upload source corpus for editorial review
+        uses: actions/upload-artifact@v4
+        with:
+          name: mechanics-source-corpus
+          path: build/source_audit/source_corpus.zip
+          retention-days: 7
