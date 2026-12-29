@@ -9,27 +9,31 @@ permissions:
   contents: read
 
 jobs:
-  package-source-assets:
+  unpack-handoff:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the repository
+      - name: Check out latest main repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Package source PDFs and diagram archive
+      - name: Verify and unpack both handoff archives
         run: |
-          mkdir -p handoff
-          cp Mechanics_All_Provided_Questions_Rough_Draft.pdf handoff/
-          cp schaums_outline_of_college_physics.pdf handoff/
-          cp AI_Diagram_Package_Sorted.zip handoff/
-          (
-            cd handoff
-            sha256sum * > SHA256SUMS.txt
-          )
+          set -euo pipefail
+          mkdir -p handoff/part-1 handoff/part-2
+          unzip -t Mechanics_Masterwork_AI_Handoff_PART_1_of_2.zip
+          unzip -t Mechanics_Masterwork_AI_Handoff_PART_2_of_2.zip
+          unzip -q Mechanics_Masterwork_AI_Handoff_PART_1_of_2.zip -d handoff/part-1
+          unzip -q Mechanics_Masterwork_AI_Handoff_PART_2_of_2.zip -d handoff/part-2
+          find handoff -type f -printf '%P\t%s bytes\n' | sort > handoff/CONTENTS_MANIFEST.txt
+          find handoff -type f -print0 | sort -z | xargs -0 sha256sum > handoff/SHA256SUMS.txt
+          echo "Extracted files: $(find handoff -type f | wc -l)"
+          du -sh handoff
 
-      - name: Upload source assets as a bounded artifact
+      - name: Upload unpacked handoff for inspection
         uses: actions/upload-artifact@v4
         with:
-          name: mechanics-source-assets
+          name: mechanics-masterwork-handoff-unpacked
           path: handoff/
           if-no-files-found: error
           compression-level: 1
