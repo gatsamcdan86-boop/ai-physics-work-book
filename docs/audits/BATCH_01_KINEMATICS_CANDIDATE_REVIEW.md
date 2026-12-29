@@ -54,13 +54,13 @@ For this batch only, use (g=10.0\,\mathrm{m\,s^{-2}}), neglect air resistance, a
 
 | Preliminary status | Count |
 |---|---:|
-| KEEP | 7 |
+| KEEP | 8 |
 | IMPROVE | 8 |
 | RECONSTRUCT / BLOCKED | 2 |
 | REJECT | 0 |
-| **Total screened** | **17** |
+| **Total screened** | **18** |
 
-The 17 count above covers FF-01–FF-09 and A-1–A-9 (18 IDs); therefore the table count must be interpreted carefully: the current item-level rows comprise 7 KEEP, 8 IMPROVE, and 2 RECONSTRUCT plus one IMPROVE/merge cluster item counted in the 8. **Correct explicit item tally: 7 KEEP, 9 IMPROVE, 2 RECONSTRUCT = 18.** No item is finally approved until source-solution comparison, rights review, and final wording are complete.
+These are preliminary editorial dispositions only. No item is finally approved until source-solution comparison, rights review, final wording and independent solution sign-off are complete.
 
 ## D. Required next checks
 
