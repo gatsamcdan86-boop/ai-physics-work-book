@@ -39,7 +39,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\footnotesize\addfontfeatures{Letters=SmallCaps}Mechanics Masterwork}
-\fancyhead[R]{\footnotesize\nouppercase{\rightmark}}
+\fancyhead[R]{\footnotesize\addfontfeatures{Letters=SmallCaps}FIVE-UNIT PHYSICS / 2027}
 \fancyfoot[C]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0.35pt}
 \renewcommand{\footrulewidth}{0pt}
@@ -59,9 +59,8 @@
 \newcommand{\stars}[1]{\ifcase#1\or\solidstar\or\solidstar\solidstar\or\solidstar\solidstar\solidstar\or\solidstar\solidstar\solidstar\solidstar\or\solidstar\solidstar\solidstar\solidstar\solidstar\fi}
 \newcommand{\thinrule}{\par\vspace{3pt}\noindent{\color{rulegray}\rule{\linewidth}{0.28pt}}\vspace{5pt}}
 \newcommand{\chaptertitle}[3]{%
-  \clearpage
+  \Needspace{16\baselineskip}
   \stepcounter{chapter}\setcounter{problem}{0}
-  \markright{#2}
   \addcontentsline{toc}{section}{\thechapter\space #2}
   {\small\addfontfeatures{Letters=SmallCaps}\color{midgray}#3\par}
   \vspace{2pt}
@@ -78,9 +77,14 @@
   \vspace{2pt}\ignorespaces
 }{\par\thinrule}
 \newenvironment{solution}[1]{%
-  \Needspace{3\baselineskip}\par\noindent
-  {\bfseries #1}\enspace\ignorespaces
-}{\par\vspace{4pt}}
+  \Needspace{2\baselineskip}\par\begingroup\small
+  \setlength{\parskip}{0.8pt}%
+  \setlength{\abovedisplayskip}{4pt}%
+  \setlength{\belowdisplayskip}{4pt}%
+  \setlength{\abovedisplayshortskip}{2pt}%
+  \setlength{\belowdisplayshortskip}{2pt}%
+  \noindent{\bfseries #1}\enspace\ignorespaces
+}{\par\endgroup\vspace{2pt}}
 \newcommand{\solutionsheading}{%
   \vspace{2pt}{\large\bfseries Solutions}\par\vspace{2pt}
   {\color{rulegray}\rule{\linewidth}{0.28pt}}\vspace{5pt}
@@ -145,7 +149,7 @@ There is deliberately no four-star category. A short conceptual problem may be d
 \input{chapters/ch07_advanced_mechanics.tex}
 \input{chapters/ch08_oscillations_extension.tex}
 
-\clearpage
+\Needspace{8\baselineskip}
 \section*{Editorial notes and source map}
 This edition is a newly typeset and curated manuscript. The project retains a larger candidate archive than the set printed here. Candidates with missing essential diagrams, underdetermined data, physical contradictions, duplicates or unresolved rights are not silently carried into the student edition. Several promising source ideas have been re-modelled with changed contexts, numbers and wording.
 
