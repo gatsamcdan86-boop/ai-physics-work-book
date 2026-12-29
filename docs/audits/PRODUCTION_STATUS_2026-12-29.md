@@ -8,7 +8,7 @@
 | Input | Verified fact | Use |
 |---|---|---|
 | Human-authored mechanics bank | 142 unique source IDs; 79 figure-dependent records | Primary candidate pool; no automatic acceptance |
-| Candidate audit | 37 of 142 individually screened across batches 01–03; 105 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
+| Candidate audit | 43 of 142 individually screened across batches 01–04; 99 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
 | Supplementary conceptual set | 10 prompts recovered | Requires individual scientific edits and solution checks |
 | Extra challenge list | 20 candidates recovered | Separate advanced screen pending |
 | Legacy consolidated archive | 283-page source archive reconstructed in the handoff; inherited archive describes 829 prompts | Legacy source material only; complete duplicate and correctness audit pending |
@@ -25,14 +25,14 @@ Current preliminary dispositions:
 
 | Preliminary disposition | Count |
 |---|---:|
-| KEEP candidates | 18 |
-| IMPROVE | 11 |
+| KEEP candidates | 23 |
+| IMPROVE | 12 |
 | RECONSTRUCT / BLOCKED | 6 |
 | REJECT | 2 |
-| PENDING | 105 |
+| PENDING | 99 |
 | **Total** | **142** |
 
-A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first three batch reports document all 37 initial checks.
+A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first four batch reports document all 43 initial checks. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
 
 ## Curriculum verification
 
