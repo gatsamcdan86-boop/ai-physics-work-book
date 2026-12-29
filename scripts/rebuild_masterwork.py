@@ -95,7 +95,7 @@ def extract_companion_problem_files(pdf,outdir,source_rows):
  byid={str(q.get("id")):q for q in source_rows}
  def chapter_for(category):
   s=(category or "").lower()
-  if any(x in s for x in ["free fall","1d constant acceleration","average velocity","average speed","instantaneous velocity","instantaneous speed","average and instantaneous acceleration"]):return "01_kinematics_1d"
+  if any(x in s for x in ["free fall","1d constant acceleration","1d relative motion","average velocity","average speed","instantaneous velocity","instantaneous speed","average and instantaneous acceleration"]):return "01_kinematics_1d"
   if any(x in s for x in ["2d/3d","vector","projectile","relative motion"]):return "02_vectors_and_2d_motion"
   if any(x in s for x in ["newton","pulley","friction"]):return "03_newtonian_dynamics"
   if any(x in s for x in ["circular motion","circular dynamics","gravitation"]):return "04_circular_motion_and_gravitation"
@@ -112,6 +112,8 @@ def extract_companion_problem_files(pdf,outdir,source_rows):
   body=[]
   for raw in lines[line_idx+1:end]:
    q=raw.strip()
+   if re.match(r"^(?:COMPACT\\s+)?(?:ANSWER CHECK|ANSWERS|ANSWER KEY|QUICK ANSWERS|SOLUTIONS)\\b",q,re.I):
+    break
    if not q:body.append("");continue
    if q.upper().startswith("SOURCE MAP:"):
     source_map=q.split(":",1)[1].strip();continue
