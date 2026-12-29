@@ -4,7 +4,6 @@ from __future__ import annotations
 import argparse,csv,hashlib,json,re,shutil,subprocess,zipfile
 from datetime import datetime,timezone
 from pathlib import Path
-from copy import deepcopy
 from pypdf import PdfReader,PdfWriter
 from pypdf.generic import RectangleObject
 from reportlab.lib import colors
@@ -18,7 +17,8 @@ LIMIT=int(24.99*1024*1024)
 INK=colors.HexColor("#171717");MID=colors.HexColor("#595959");RULE=colors.HexColor("#b7b7b7");PALE=colors.HexColor("#f1f1ee")
 def run(cmd): print("+"," ".join(map(str,cmd)),flush=True);subprocess.run(list(map(str,cmd)),check=True)
 def fit_page_to_a4(page):
- p=deepcopy(page)
+ # The page must already belong to a PdfWriter before pypdf permits content transformations.
+ p=page
  src_w=float(p.mediabox.width);src_h=float(p.mediabox.height)
  dst_w=float(A4[0]);dst_h=float(A4[1])
  scale=min(dst_w/src_w,dst_h/src_h)
@@ -225,7 +225,9 @@ def main():
   d=repo/"reference_materials";d.mkdir(exist_ok=True);shutil.copy2(refs[0],d/refs[0].name)
  # Companion source range pages 260–278 in original.
  cw=PdfWriter()
- for i in range(259,278):cw.add_page(fit_page_to_a4(ar.pages[i]))
+ for i in range(259,278):
+  cw.add_page(ar.pages[i])
+  fit_page_to_a4(cw.pages[-1])
  raw=work/"companion_raw.pdf"
  with raw.open("wb") as f:cw.write(f)
  audit_summary={"KEEP":0,"IMPROVE":0,"RECONSTRUCT / BLOCKED":0,"REJECT":0,"PENDING":0}
@@ -245,12 +247,18 @@ def main():
  fr=PdfReader(str(front));mw=PdfWriter()
  for p in fr.pages:mw.add_page(p)
  for i,p in enumerate(ar.pages):
-  mw.add_page(fit_page_to_a4(p))
+  mw.add_page(p)
+  fit_page_to_a4(mw.pages[-1])
   if i==277:
    for e in er.pages:mw.add_page(e)
  mw.add_metadata({"/Title":"Mechanics Masterwork 2027 — Complete Working Edition","/Author":"Mechanics Masterwork project"})
  complete=work/"complete.pdf"
  with complete.open("wb") as f:mw.write(f)
+ out_reader=PdfReader(str(complete))
+ for page_number,page in enumerate(out_reader.pages,start=1):
+  pw=float(page.mediabox.width);ph=float(page.mediabox.height)
+  if abs(pw-float(A4[0]))>0.5 or abs(ph-float(A4[1]))>0.5:
+   raise RuntimeError(f"Final page {page_number} is not A4: {pw} x {ph} pt")
  rows=register(complete,repo/"audits/COMPANION_142_REGISTER.csv")
  srcfiles=list(h1.rglob("human_authored_142_problem_bank.csv"))
  if srcfiles:
