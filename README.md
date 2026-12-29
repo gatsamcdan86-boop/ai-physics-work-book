@@ -2,7 +2,7 @@
 
 **Purpose:** Produce a rigorous mechanics mastery book for Israeli five-unit Physics students. The 2027 exam scope is the required foundation, not the limit of the workbook's optional enrichment.
 
-**Current state:** Source intake is verified and editorial audit is active. The 142-candidate register and first sixteen review batches are committed; 137 candidates have preliminary screens and 5 remain pending. The GitHub Actions rebuild pipeline is present; its Lora font installation was corrected after the first runner failure, but a successful post-fix PDF build has not yet been verified. **No file in this repository should currently be described as the final workbook.**
+**Current state:** Source intake is verified and editorial audit is active. The 142-candidate register and all seventeen review batches are committed; all 142 candidates have preliminary screens and none remain unreviewed. The GitHub Actions rebuild pipeline is present; its Lora font installation was corrected after the first runner failure, but a successful post-fix PDF build has not yet been verified. **No file in this repository should currently be described as the final workbook.**
 
 ## Start here
 
