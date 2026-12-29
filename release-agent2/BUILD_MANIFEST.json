@@ -1,0 +1,199 @@
+{
+  "built_utc": "2026-12-29T18:33:59.125286+00:00",
+  "branch": "agent2/lora-471-volume1-2-design",
+  "status": "Newly typeset complete student-manuscript build; human editorial release review remains required",
+  "no_stitched_pages": true,
+  "pdf_source": "book/agent2_tex/masterwork.tex plus chapter TeX only",
+  "questions": 60,
+  "worked_solutions": 60,
+  "pages": 24,
+  "page_size": "A4 portrait",
+  "fonts": {
+    "prose": "Lora",
+    "math": "Asana Math",
+    "font_embedding": "verified by pdffonts"
+  },
+  "pdf": {
+    "file": "Mechanics_Masterwork_Agent2_2027_Complete.pdf",
+    "bytes": 103922,
+    "sha256": "c8890206c5aac54cd2e66f76583b0771efafa8f1d49f7d16ad097b77037a379e"
+  },
+  "student_contact_sheets": [
+    "AGENT2_STUDENT_CONTACT_001_020.jpg",
+    "AGENT2_STUDENT_CONTACT_021_024.jpg"
+  ],
+  "reference_visual_samples": {
+    "VOLUME_I": {
+      "source": "471_Masterwork_2027_Print_Edition.pdf",
+      "source_sha256": "ef2449ce1822f5e8b1ccba39bafa30835d9e72ac4c025bbfa1bb1b70907e52b9",
+      "total_pages": 48,
+      "sampled_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        12,
+        18,
+        24,
+        32
+      ],
+      "contact_sheets": [
+        "VOLUME_I_CONTACT_001_011.jpg"
+      ]
+    },
+    "VOLUME_II": {
+      "source": "471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf",
+      "source_sha256": "139b45233b5cb9252fe41baf08a58aa65c09a1db91cce1e2bc76626c1ba6f46a",
+      "total_pages": 50,
+      "sampled_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        12,
+        18,
+        24,
+        32
+      ],
+      "contact_sheets": [
+        "VOLUME_II_CONTACT_001_011.jpg"
+      ]
+    }
+  },
+  "page_statistics": [
+    {
+      "page": 1,
+      "text_chars": 229,
+      "vertical_occupancy": 0.824
+    },
+    {
+      "page": 2,
+      "text_chars": 2059,
+      "vertical_occupancy": 0.42
+    },
+    {
+      "page": 3,
+      "text_chars": 304,
+      "vertical_occupancy": 0.315
+    },
+    {
+      "page": 4,
+      "text_chars": 2213,
+      "vertical_occupancy": 0.923
+    },
+    {
+      "page": 5,
+      "text_chars": 1951,
+      "vertical_occupancy": 0.876
+    },
+    {
+      "page": 6,
+      "text_chars": 546,
+      "vertical_occupancy": 0.138
+    },
+    {
+      "page": 7,
+      "text_chars": 2071,
+      "vertical_occupancy": 0.92
+    },
+    {
+      "page": 8,
+      "text_chars": 2452,
+      "vertical_occupancy": 0.915
+    },
+    {
+      "page": 9,
+      "text_chars": 925,
+      "vertical_occupancy": 0.317
+    },
+    {
+      "page": 10,
+      "text_chars": 1718,
+      "vertical_occupancy": 0.748
+    },
+    {
+      "page": 11,
+      "text_chars": 2688,
+      "vertical_occupancy": 0.875
+    },
+    {
+      "page": 12,
+      "text_chars": 681,
+      "vertical_occupancy": 0.158
+    },
+    {
+      "page": 13,
+      "text_chars": 2207,
+      "vertical_occupancy": 0.877
+    },
+    {
+      "page": 14,
+      "text_chars": 1869,
+      "vertical_occupancy": 0.735
+    },
+    {
+      "page": 15,
+      "text_chars": 2226,
+      "vertical_occupancy": 0.902
+    },
+    {
+      "page": 16,
+      "text_chars": 1488,
+      "vertical_occupancy": 0.64
+    },
+    {
+      "page": 17,
+      "text_chars": 2082,
+      "vertical_occupancy": 0.84
+    },
+    {
+      "page": 18,
+      "text_chars": 2666,
+      "vertical_occupancy": 0.925
+    },
+    {
+      "page": 19,
+      "text_chars": 1325,
+      "vertical_occupancy": 0.392
+    },
+    {
+      "page": 20,
+      "text_chars": 2182,
+      "vertical_occupancy": 0.861
+    },
+    {
+      "page": 21,
+      "text_chars": 2117,
+      "vertical_occupancy": 0.898
+    },
+    {
+      "page": 22,
+      "text_chars": 352,
+      "vertical_occupancy": 0.136
+    },
+    {
+      "page": 23,
+      "text_chars": 1843,
+      "vertical_occupancy": 0.73
+    },
+    {
+      "page": 24,
+      "text_chars": 1341,
+      "vertical_occupancy": 0.32
+    }
+  ],
+  "checks": {
+    "problem_solution_parity": "PASS",
+    "A4_all_pages": "PASS",
+    "font_embedding": "PASS",
+    "no_near_blank_pages": "PASS",
+    "all_pages_rendered": "PASS"
+  },
+  "editorial_note": "Check every contact sheet at print-scale before calling the PDF final."
+}
