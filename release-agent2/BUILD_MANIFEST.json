@@ -1,12 +1,12 @@
 {
-  "built_utc": "2026-12-29T18:57:04.458803+00:00",
+  "built_utc": "2026-12-29T19:00:54.820460+00:00",
   "branch": "agent2/lora-471-volume1-2-design",
   "status": "Newly typeset complete student-manuscript build; human editorial release review remains required",
   "no_stitched_pages": true,
   "pdf_source": "book/agent2_tex/masterwork.tex plus chapter TeX only",
   "questions": 60,
   "worked_solutions": 60,
-  "pages": 19,
+  "pages": 18,
   "page_size": "A4 portrait",
   "fonts": {
     "prose": "Lora",
@@ -15,11 +15,11 @@
   },
   "pdf": {
     "file": "Mechanics_Masterwork_Agent2_2027_Complete.pdf",
-    "bytes": 100667,
-    "sha256": "a00c6fab77bdf3eaeb069dcb73065ae47271b11e7403b696c154294f8a7dc4b3"
+    "bytes": 99908,
+    "sha256": "24389f6fba8953268c4840eb7f5128e345aed362c69ecff3a372770d7b67d849"
   },
   "student_contact_sheets": [
-    "AGENT2_STUDENT_CONTACT_001_019.jpg"
+    "AGENT2_STUDENT_CONTACT_001_018.jpg"
   ],
   "reference_visual_samples": {
     "VOLUME_I": {
@@ -88,78 +88,73 @@
     },
     {
       "page": 5,
-      "text_chars": 1942,
-      "vertical_occupancy": 0.83
+      "text_chars": 2176,
+      "vertical_occupancy": 0.858
     },
     {
       "page": 6,
-      "text_chars": 2355,
-      "vertical_occupancy": 0.896
+      "text_chars": 2121,
+      "vertical_occupancy": 0.87
     },
     {
       "page": 7,
-      "text_chars": 2165,
-      "vertical_occupancy": 0.795
+      "text_chars": 2629,
+      "vertical_occupancy": 0.896
     },
     {
       "page": 8,
-      "text_chars": 2744,
-      "vertical_occupancy": 0.851
-    },
-    {
-      "page": 9,
-      "text_chars": 2001,
-      "vertical_occupancy": 0.826
-    },
-    {
-      "page": 10,
-      "text_chars": 3081,
-      "vertical_occupancy": 0.872
-    },
-    {
-      "page": 11,
-      "text_chars": 2113,
-      "vertical_occupancy": 0.82
-    },
-    {
-      "page": 12,
-      "text_chars": 2572,
+      "text_chars": 2575,
       "vertical_occupancy": 0.893
     },
     {
+      "page": 9,
+      "text_chars": 2469,
+      "vertical_occupancy": 0.905
+    },
+    {
+      "page": 10,
+      "text_chars": 2855,
+      "vertical_occupancy": 0.908
+    },
+    {
+      "page": 11,
+      "text_chars": 2330,
+      "vertical_occupancy": 0.778
+    },
+    {
+      "page": 12,
+      "text_chars": 2227,
+      "vertical_occupancy": 0.922
+    },
+    {
       "page": 13,
-      "text_chars": 1897,
-      "vertical_occupancy": 0.685
+      "text_chars": 2280,
+      "vertical_occupancy": 0.82
     },
     {
       "page": 14,
-      "text_chars": 2074,
-      "vertical_occupancy": 0.851
+      "text_chars": 2428,
+      "vertical_occupancy": 0.883
     },
     {
       "page": 15,
-      "text_chars": 2769,
-      "vertical_occupancy": 0.86
+      "text_chars": 2785,
+      "vertical_occupancy": 0.723
     },
     {
       "page": 16,
-      "text_chars": 2628,
-      "vertical_occupancy": 0.818
+      "text_chars": 1781,
+      "vertical_occupancy": 0.753
     },
     {
       "page": 17,
-      "text_chars": 2267,
-      "vertical_occupancy": 0.84
+      "text_chars": 2500,
+      "vertical_occupancy": 0.884
     },
     {
       "page": 18,
-      "text_chars": 2224,
-      "vertical_occupancy": 0.818
-    },
-    {
-      "page": 19,
-      "text_chars": 508,
-      "vertical_occupancy": 0.155
+      "text_chars": 2136,
+      "vertical_occupancy": 0.765
     }
   ],
   "checks": {
