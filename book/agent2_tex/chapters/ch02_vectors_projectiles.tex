@@ -1,0 +1,137 @@
+\chaptertitle{2}{Vectors and projectile motion}{Core mechanics}
+A vector has both magnitude and direction. Resolve it into perpendicular components before combining it with other vectors. In projectile motion, horizontal and vertical motion share the same time variable, but their accelerations differ: \(a_x=0\) and \(a_y=-g\) when upward is positive.
+
+\begin{problem}{Displacement in three dimensions}{1}{Introductory vectors; source idea E-2}
+A mobile instrument moves from \(A=(2.0,-3.0,1.0)\unit{m}\) to \(B=(-4.0,5.0,4.0)\unit{m}\).
+\begin{enumerate}
+\item Find the displacement vector in unit-vector notation.
+\item Find the magnitude of the displacement.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Average velocity on a two-leg journey}{2}{Vector average velocity; source idea F-1}
+A research boat travels \(12.0\unit{km}\) east in \(0.50\unit{h}\), then \(9.0\unit{km}\) north in \(0.75\unit{h}\).
+\begin{enumerate}
+\item Find the total displacement vector.
+\item Find the average-velocity vector and its magnitude.
+\item Find the average speed.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{A projectile launched from level ground}{2}{Introductory projectile motion; source idea H-2}
+A ball is launched from level ground at \(20.0\unit{m\,s^{-1}}\), at \(30.0^\circ\) above the horizontal. Ignore air resistance and use \(g=10.0\unit{m\,s^{-2}}\).
+\begin{enumerate}
+\item Resolve the initial velocity into horizontal and vertical components.
+\item Find the time of flight, the maximum height and the horizontal range.
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.78,\diagramstyle]
+\draw[-{Stealth}] (0,0)--(6.4,0) node[right]{\(x\)};
+\draw[-{Stealth}] (0,0)--(0,2.5) node[above]{\(y\)};
+\draw[domain=0:5.9,samples=60,smooth,variable=\x] plot ({\x},{0.48*\x-0.075*\x*\x});
+\draw[-{Stealth}] (0,0)--(1.5,1.05) node[above right]{\(\vect u\)};
+\draw (1.25,0) arc (0:30:1.25);
+\node at (1.45,0.35) {\(\theta\)};
+\end{tikzpicture}
+\end{center}
+\end{problem}
+
+\begin{problem}{A ball thrown from a roof}{2}{Projectile motion from a raised point; source idea H-5}
+A ball is launched from a roof \(25.0\unit{m}\) above level ground at \(16.0\unit{m\,s^{-1}}\), \(30.0^\circ\) above the horizontal.
+\begin{enumerate}
+\item Find the time until the ball reaches the ground.
+\item Find its horizontal range.
+\item Find its speed immediately before impact.
+\end{enumerate}
+Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{Passing through a target plane}{3}{Bagrut-style practice; source idea H-4 reconstructed}
+A ball is projected from ground level at \(25.0\unit{m\,s^{-1}}\), \(53.1^\circ\) above the horizontal. Use \(\sin53.1^\circ=0.800\), \(\cos53.1^\circ=0.600\), and \(g=10.0\unit{m\,s^{-2}}\). A vertical target plane is \(24.0\unit{m}\) from the launch point.
+\begin{enumerate}
+\item Find the time at which the ball reaches the target plane.
+\item Find its height at that instant.
+\item Determine whether the ball is rising, falling or momentarily at its highest point.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{The launch angle for maximum range}{3}{Bagrut-style derivation; source idea H-7}
+A projectile is launched and lands at the same height. Its initial speed is \(30.0\unit{m\,s^{-1}}\), and air resistance is negligible.
+\begin{enumerate}
+\item Derive an expression for the range \(R\) as a function of the launch angle \(\theta\).
+\item Determine the angle that maximises the range.
+\item Calculate the maximum range. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Choosing the angle to clear a wall}{5}{Extreme challenge; source idea H-9 independently reconstructed}
+A ball is launched from a point \(1.50\unit{m}\) above level ground at \(18.0\unit{m\,s^{-1}}\). A vertical wall is \(20.0\unit{m}\) away. The ball must strike the wall; the launch angle is restricted to \(20^\circ\leq\theta\leq70^\circ\).
+\begin{enumerate}
+\item Express the height at the wall as a function of \(T=\tan\theta\).
+\item Find the angle that makes the impact height greatest.
+\item Find that greatest height above the ground.
+\end{enumerate}
+Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{Crossing a river in a current}{3}{Relative velocity; original Bagrut-style practice}
+A river is \(100\unit{m}\) wide and flows east at \(1.50\unit{m\,s^{-1}}\). A swimmer can move at \(2.50\unit{m\,s^{-1}}\) relative to the water.
+\begin{enumerate}
+\item If the swimmer aims directly north relative to the water, find the crossing time and the eastward drift.
+\item At what angle west of north must the swimmer aim to arrive directly opposite the starting point?
+\item Find the crossing time in the second case.
+\end{enumerate}
+\end{problem}
+
+\solutionsheading
+\begin{solution}{2.1}
+Subtract the initial position from the final position:
+\[
+\Delta\vect r=(-4-2)\vect i+[5-(-3)]\vect j+(4-1)\vect k
+=(-6\vect i+8\vect j+3\vect k)\unit{m}.
+\]
+Its magnitude is \(\sqrt{(-6)^2+8^2+3^2}=\sqrt{109}=10.44\unit{m}\).
+\end{solution}
+\begin{solution}{2.2}
+The total displacement is \((12\vect i+9\vect j)\unit{km}\), with magnitude \(15.0\unit{km}\). The total time is \(1.25\unit{h}\), so
+\[
+\bar{\vect v}=(9.60\vect i+7.20\vect j)\unit{km\,h^{-1}},
+\qquad |\bar{\vect v}|=12.0\unit{km\,h^{-1}}.
+\]
+The path length is \(21.0\unit{km}\), hence average speed \(21/1.25=16.8\unit{km\,h^{-1}}\).
+\end{solution}
+\begin{solution}{2.3}
+The components are \(u_x=20\cos30^\circ=17.32\unit{m\,s^{-1}}\) and \(u_y=10.0\unit{m\,s^{-1}}\). The flight time is \(2u_y/g=2.00\unit{s}\), the maximum height is \(u_y^2/(2g)=5.00\unit{m}\), and the range is \(u_x t=34.6\unit{m}\).
+\end{solution}
+\begin{solution}{2.4}
+The initial vertical component is \(8.00\unit{m\,s^{-1}}\). With upward positive,
+\[
+0=25.0+8.00t-5.00t^2,
+\]
+whose positive root is \(t=3.175\unit{s}\). The horizontal component is \(16\cos30^\circ=13.86\unit{m\,s^{-1}}\), so the range is \(44.0\unit{m}\). At impact \(v_y=8.00-10.0t=-23.75\unit{m\,s^{-1}}\); thus \(v=\sqrt{13.86^2+23.75^2}=27.5\unit{m\,s^{-1}}\).
+\end{solution}
+\begin{solution}{2.5}
+The horizontal speed is \(15.0\unit{m\,s^{-1}}\), so the target is reached after \(t=24/15=1.60\unit{s}\). The vertical speed initially is \(20.0\unit{m\,s^{-1}}\), giving
+\[
+y=20(1.60)-\tfrac12(10)(1.60)^2=19.2\unit{m}.
+\]
+At that instant \(v_y=20-10(1.60)=4.00\unit{m\,s^{-1}}\), so the ball is still rising.
+\end{solution}
+\begin{solution}{2.6}
+The flight time is \(t=2u\sin\theta/g\). Therefore
+\[
+R=u\cos\theta\,t=\frac{u^2}{g}\,2\sin\theta\cos\theta
+=\frac{u^2}{g}\sin2\theta.
+\]
+The maximum occurs when \(\sin2\theta=1\), so \(\theta=45^\circ\). The maximum range is \(30.0^2/10.0=90.0\unit{m}\).
+\end{solution}
+\begin{solution}{2.7}
+At horizontal position \(x\), the vertical height is
+\[
+y=h+xT-\frac{gx^2}{2u^2}(1+T^2).
+\]
+For \(h=1.50\), \(x=20.0\), \(u=18.0\), the coefficient \(gx^2/(2u^2)=6.173\). Differentiating with respect to \(T\), \(dy/dT=x-2(6.173)T=0\), hence \(T=1.620\) and \(\theta=58.3^\circ\), within the permitted interval. Substitution gives \(y_{\max}=11.5\unit{m}\) above the ground.
+\end{solution}
+\begin{solution}{2.8}
+If the swimmer aims north, the northward speed is \(2.50\unit{m\,s^{-1}}\), so the crossing time is \(100/2.50=40.0\unit{s}\). The eastward drift is \(1.50(40.0)=60.0\unit{m}\). To arrive directly opposite, the swimmer's westward component relative to the water must be \(1.50\unit{m\,s^{-1}}\). Thus \(\sin\theta=1.50/2.50=0.600\), so \(\theta=36.9^\circ\) west of north. The northward component is \(2.00\unit{m\,s^{-1}}\), giving a crossing time of \(50.0\unit{s}\).
+\end{solution}
