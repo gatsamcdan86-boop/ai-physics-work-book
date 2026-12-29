@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-29T15:42:34.392183+00:00",
+  "built_utc": "2026-12-29T15:44:27.531045+00:00",
   "status": "Complete working edition; not final or print-certified",
   "archive_pages": 283,
   "front_matter_pages": 6,
@@ -10,11 +10,11 @@
   "candidate_audit": {
     "KEEP": 42,
     "IMPROVE": 18,
-    "RECONSTRUCT / BLOCKED": 15,
+    "RECONSTRUCT / BLOCKED": 22,
     "REJECT": 2,
-    "PENDING": 65,
+    "PENDING": 58,
     "total": 142,
-    "screened": 77
+    "screened": 84
   },
   "max_pdf_file_bytes": 26203914,
   "fonts": {
@@ -26,12 +26,12 @@
     "part1": "0fcdf3ae18525e87d9b68d4a02fd690b15161f41c174aa8e448bfaad677a61a6",
     "part2": "823a2fdc9a026a66264d8c34fd60ff5950bce4e84863cdae20a306ebf1c8fd67"
   },
-  "source_archive_sha256": "a88e7b613ba37d77e516cfb42fc9f66deebb151b412778ac866857195eb4f455",
+  "source_archive_sha256": "0559731257d580ad20df4292673742fd930b864498d36b171f4e7a733e6d5a07",
   "pdf_parts": [
     {
       "file": "Mechanics_Masterwork_2027_PAGES_001-080.pdf",
       "bytes": 18709230,
-      "sha256": "676e8116b933ec63e56ca98ee7fcf9427f2f937469a3e1216adb9c5c1a2984cc"
+      "sha256": "15685b9ad0c79b4b73872e296878e3d0aa2b53132db563681c257c665f86c35f"
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_081-160.pdf",
@@ -45,14 +45,14 @@
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_241-291.pdf",
-      "bytes": 679663,
-      "sha256": "c4a67674e19737e4c9573e0aa25ed1e22f780bbe5238560c1f8f2fe6f1f72aa5"
+      "bytes": 679664,
+      "sha256": "fb2920cc906feb655bcdc1f50c0f7a3ace2f24b6ca9ea82dc8fd2c7caf4c6ec5"
     }
   ],
   "limitations": [
     "All legacy questions and solutions are not independently audited.",
     "The 142 companion problems currently have a compact answer key, not full worked solutions.",
-    "Only 77 of 142 raw human-authored candidates have an initial editorial screen; 65 remain pending.",
+    "Only 84 of 142 raw human-authored candidates have an initial editorial screen; 58 remain pending.",
     "Diagram mapping and rights checks remain open.",
     "The final curriculum and official-paper provenance audit remains open."
   ]
