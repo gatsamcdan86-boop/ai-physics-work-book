@@ -132,9 +132,11 @@ jobs:
       - name: Preserve reproducible build outputs as short-lived CI artifact
         uses: actions/upload-artifact@v4
         with:
-          name: mechanics-masterwork-build-manifest
+          name: mechanics-masterwork-pdf-deliverables
           path: |
             release/BUILD_MANIFEST.json
+            release/Mechanics_Masterwork_2027_PAGES_*.pdf
+            release/Mechanics_Masterwork_142_Companion_Set.pdf
             docs/audits/BUILD_AND_RELEASE_STATUS.md
             SOURCE_FILE_MANIFEST.csv
           if-no-files-found: error
