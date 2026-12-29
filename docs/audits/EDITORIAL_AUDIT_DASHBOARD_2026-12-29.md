@@ -1,13 +1,13 @@
 # Mechanics Masterwork — editorial audit dashboard
 
 **Last updated:** 2026-12-29  
-**Status:** Handoff verified; 37/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
+**Status:** Handoff verified; 51/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
 
 ## Source-bank progress
 
 | Source collection | Inventory | Screened | Remaining | Current status |
 |---|---:|---:|---:|---|
-| Human-authored mechanics bank | 142 | 43 | 99 | Batches 01–04 screened; source-solution and rights checks remain open |
+| Human-authored mechanics bank | 142 | 51 | 91 | Batches 01–05 screened; source-solution and rights checks remain open |
 | Figure-dependent candidates in that bank | 79 | — | — | Exact question mapping, source-figure recovery and permission-safe redraws required |
 | Extra challenge candidates | 20 | 0 | 20 | Editorial notes received; full individual audit not yet started |
 | Conceptual questions | 10 | 0 | 10 | Correction notes received; full review not yet started |
@@ -18,11 +18,11 @@
 
 | Disposition | Count |
 |---|---:|
-| KEEP candidates | 23 |
-| IMPROVE | 12 |
-| RECONSTRUCT / BLOCKED | 6 |
+| KEEP candidates | 28 |
+| IMPROVE | 14 |
+| RECONSTRUCT / BLOCKED | 7 |
 | REJECT | 2 |
-| PENDING | 99 |
+| PENDING | 91 |
 | **Total** | **142** |
 
 KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
@@ -33,6 +33,7 @@ KEEP is not final acceptance. Every retained candidate still needs rights review
 - Batch 02: B-1–B-9 (9 candidates).
 - Batch 03: C-1–C-2, D-1–D-5 and E-1–E-3 (10 candidates).
 - Batch 04: F-1–F-3 and G-1–G-3 (6 candidates).
+- Batch 05: J-1–J-3 and K-1–K-5 (8 candidates).
 - Total: 43 individually screened candidates.
 
 Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. In F-2, average speed is underdetermined unless the three-stage path is explicitly defined. Missing source graphs are marked blocked; no data are fabricated.
@@ -59,7 +60,7 @@ Calculus-dependent exercises are held outside the confirmed Bagrut core until th
 4. Recover missing graphs and diagrams for blocked candidates.
 5. Inspect every inherited page, question, equation and answer for duplicates, errors and missing assumptions.
 6. Complete a unified typeset rebuild matching 471 Volume I. The automated build is a reproducible consolidated working edition, not the final redesign.
-7. Complete the post-fix build run and inspect its manifest, split files, page sizes and font embedding.
+7. The reproducible 291-page working edition now builds successfully, all pages are normalized to A4, and each upload PDF is below 24.99 MiB. Final typesetting, font embedding verification and page-by-page visual QA remain open.
 
 ## Build and repository
 

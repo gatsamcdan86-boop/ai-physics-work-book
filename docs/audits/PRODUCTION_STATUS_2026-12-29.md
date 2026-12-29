@@ -8,7 +8,7 @@
 | Input | Verified fact | Use |
 |---|---|---|
 | Human-authored mechanics bank | 142 unique source IDs; 79 figure-dependent records | Primary candidate pool; no automatic acceptance |
-| Candidate audit | 43 of 142 individually screened across batches 01–04; 99 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
+| Candidate audit | 51 of 142 individually screened across batches 01–05; 91 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
 | Supplementary conceptual set | 10 prompts recovered | Requires individual scientific edits and solution checks |
 | Extra challenge list | 20 candidates recovered | Separate advanced screen pending |
 | Legacy consolidated archive | 283-page source archive reconstructed in the handoff; inherited archive describes 829 prompts | Legacy source material only; complete duplicate and correctness audit pending |
@@ -25,14 +25,14 @@ Current preliminary dispositions:
 
 | Preliminary disposition | Count |
 |---|---:|
-| KEEP candidates | 23 |
-| IMPROVE | 12 |
-| RECONSTRUCT / BLOCKED | 6 |
+| KEEP candidates | 28 |
+| IMPROVE | 14 |
+| RECONSTRUCT / BLOCKED | 7 |
 | REJECT | 2 |
-| PENDING | 99 |
+| PENDING | 91 |
 | **Total** | **142** |
 
-A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first four batch reports document all 43 initial checks. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
+A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first five batch reports document all 51 initial checks. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
 
 ## Curriculum verification
 
@@ -45,18 +45,18 @@ This verifies one explicit exclusion; it does **not** certify the complete posit
 - The repository contains a reproducible GitHub Actions rebuild workflow and a build script.
 - The first recorded attempt failed before building because Ubuntu's runner did not provide the `fonts-lora` apt package.
 - The workflow was corrected to obtain Lora from the Google Fonts OFL source, instantiate regular and bold styles, install Asana Math, and preserve the Lora OFL licence in `assets/fonts/Lora-OFL.txt`.
-- A successful post-fix build has not yet been verified in this status record. Do not claim a current PDF preview or final PDF exists until the workflow completes and its manifest and outputs are checked.
+- A successful end-to-end build is verified (GitHub Actions run #38): 283 archive pages + 6-page front matter + 2-page corrections = 291 pages, normalized to A4. Four main-volume PDF parts are each below 24.99 MiB; the companion volume is a separate 21-page PDF. The run generated 142 topic-mapped editable problem files, a 142-row index, checksums and build manifest.
 
 ## What is not complete
 
-- 105 human-authored candidates still need individual audit.
-- The 37 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
+- 91 human-authored candidates still need individual audit.
+- The 51 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
 - The 79 figure dependencies are not all mapped or approved; 77 source-figure tasks are blocked.
 - The 10 conceptual prompts and 20 extreme challenge candidates are not fully audited.
 - Legacy questions/answers have not all been checked for errors, missing data, duplicates or curriculum fit.
 - Current positive 2027 curriculum scope, precise 036361 boundaries, official exam provenance and topic weighting are not fully certified.
-- The build script currently creates a consolidated working edition and an answer-check companion; it is not yet a full uniform re-typeset manuscript and the companion compact key is not a complete set of worked solutions.
-- No final PDF has passed page-by-page inspection, font-embedding checks, question-solution matching and mathematical sign-off.
+- The build script currently creates a consolidated 291-page working edition and a 21-page answer-check companion; it is not yet a full uniform re-typeset manuscript and the companion compact key is not a complete set of worked solutions.
+- The working PDFs have passed automated A4/file-size checks; no final PDF has passed page-by-page inspection, font-embedding checks, question-solution matching and mathematical sign-off.
 
 ## Next production sequence
 
