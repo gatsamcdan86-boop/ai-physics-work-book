@@ -1,0 +1,36 @@
+name: Temporary source-asset handoff
+
+on:
+  push:
+    branches:
+      - workbook/2027-masterwork-rebuild
+
+permissions:
+  contents: read
+
+jobs:
+  package-source-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Package source PDFs and diagram archive
+        run: |
+          mkdir -p handoff
+          cp Mechanics_All_Provided_Questions_Rough_Draft.pdf handoff/
+          cp schaums_outline_of_college_physics.pdf handoff/
+          cp AI_Diagram_Package_Sorted.zip handoff/
+          (
+            cd handoff
+            sha256sum * > SHA256SUMS.txt
+          )
+
+      - name: Upload source assets as a bounded artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mechanics-source-assets
+          path: handoff/
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 3
