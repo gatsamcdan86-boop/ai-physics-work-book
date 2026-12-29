@@ -36,7 +36,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y poppler-utils fonts-oflb-asana-math fonts-dejavu-core curl
           fc-cache -f
-          mkdir -p "$HOME/.local/share/fonts/lora"
+          mkdir -p "$HOME/.local/share/fonts/lora" assets/fonts
+          curl -L --fail --retry 3 "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt" -o assets/fonts/Lora-OFL.txt
           curl -L --fail --retry 3 "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf" -o /tmp/Lora-Variable.ttf
           python3 -m venv .fontvenv
           .fontvenv/bin/pip install fonttools
