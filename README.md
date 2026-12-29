@@ -2,7 +2,7 @@
 
 **Purpose:** Produce a rigorous mechanics mastery book for Israeli five-unit Physics students. The 2027 exam scope is the required foundation, not the limit of the workbook's optional enrichment.
 
-**Current state:** Source intake is verified and editorial audit is active. The 142-candidate register and first three review batches are committed. The GitHub Actions rebuild pipeline is present; its Lora font installation was corrected after the first runner failure, but a successful post-fix PDF build has not yet been verified. **No file in this repository should currently be described as the final workbook.**
+**Current state:** Source intake is verified and editorial audit is active. The 142-candidate register and first four review batches are committed; 43 candidates have preliminary screens and 99 remain pending. The GitHub Actions rebuild pipeline is present; its Lora font installation was corrected after the first runner failure, but a successful post-fix PDF build has not yet been verified. **No file in this repository should currently be described as the final workbook.**
 
 ## Start here
 
@@ -11,7 +11,7 @@
 3. `docs/audits/PRODUCTION_STATUS_2026-12-29.md` — actual verified status and release blockers.
 4. `docs/audits/2027_CURRICULUM_VERIFICATION_STATUS.md` — official scope evidence; SHM is excluded from the 2027 written-exam focus.
 5. `docs/audits/EDITORIAL_AUDIT_DASHBOARD_2026-12-29.md` — current screening totals.
-6. `docs/audits/BATCH_01_KINEMATICS_CANDIDATE_REVIEW.md`, `BATCH_02_AVERAGE_VELOCITY_SPEED_REVIEW.md`, and `BATCH_03_INSTANTANEOUS_MOTION_ACCELERATION_VECTORS_REVIEW.md` — first 37 candidate screens.
+6. `docs/audits/BATCH_01_KINEMATICS_CANDIDATE_REVIEW.md`, `BATCH_02_AVERAGE_VELOCITY_SPEED_REVIEW.md`, and `BATCH_03_INSTANTANEOUS_MOTION_ACCELERATION_VECTORS_REVIEW.md`, plus `BATCH_04_2D_3D_VELOCITY_ACCELERATION_REVIEW.md` — first 43 candidate screens.
 7. `audits/QUESTION_CURATION_REGISTER.csv` — all 142 source IDs, including unscreened items and open rights/solution checks.
 8. `docs/audits/SOURCE_HANDOFF_RECOVERY_AND_INTEGRITY_2026-12-29.md` — handoff recovery and integrity details.
 
