@@ -2,7 +2,7 @@
 
 **Purpose:** Produce a rigorous mechanics mastery book for Israeli five-unit Physics students. The 2027 exam scope is the required foundation, not the limit of the workbook's optional enrichment.
 
-**Current state:** Source intake is verified and editorial audit is active. The 142-candidate register and first six review batches are committed; 62 candidates have preliminary screens and 80 remain pending. The GitHub Actions rebuild pipeline is present; its Lora font installation was corrected after the first runner failure, but a successful post-fix PDF build has not yet been verified. **No file in this repository should currently be described as the final workbook.**
+**Current state:** Source intake is verified and editorial audit is active. The 142-candidate register and first seven review batches are committed; 68 candidates have preliminary screens and 74 remain pending. The GitHub Actions rebuild pipeline is present; its Lora font installation was corrected after the first runner failure, but a successful post-fix PDF build has not yet been verified. **No file in this repository should currently be described as the final workbook.**
 
 ## Start here
 
@@ -48,7 +48,7 @@ The original two-part handoff ZIPs, rough draft, diagram archive, 471 reference 
 
 A push to `workbook/2027-masterwork-rebuild` triggers `.github/workflows/rebuild-masterwork.yml`. The workflow installs Lora from the Google Fonts OFL source (and stores the licence), installs Asana Math, verifies the two handoff ZIPs, reconstructs the 283-page archive, generates the companion set and corrections, writes checksum manifests, splits PDF outputs below 24.99 MiB, and commits generated files back to the production branch.
 
-The latest successful build is Actions run #40; it committed the 291-page working edition (four A4 PDF parts), 21-page companion PDF, and 142 topic-mapped editable problem files. A successful build is only a reproducible working edition. It does not certify that every inherited exercise, answer, figure or curriculum assignment is correct. The companion output currently has a compact answer-check key, not 142 full worked solutions.
+The latest successful build is Actions run #41; it committed the 291-page working edition (four A4 PDF parts), 21-page companion PDF, and 142 topic-mapped editable problem files. A successful build is only a reproducible working edition. It does not certify that every inherited exercise, answer, figure or curriculum assignment is correct. The companion output currently has a compact answer-check key, not 142 full worked solutions.
 
 ## Release warning
 
