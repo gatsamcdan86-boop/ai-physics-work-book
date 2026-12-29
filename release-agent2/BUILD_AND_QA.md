@@ -1,14 +1,14 @@
 # Agent 2 — complete rebuild and visual QA
 
-- Build time (UTC): 2026-12-29T18:47:09.440018+00:00
+- Build time (UTC): 2026-12-29T18:52:39.907524+00:00
 - Student questions: 60
 - Matched worked solutions: 60
-- Pages: 19
+- Pages: 18
 - Page size: A4 portrait on every page
 - Text font: Lora
 - Mathematics font: Asana Math
-- PDF size: 102,115 bytes (limit: 26,203,914)
-- PDF SHA-256: 89b5b73703371cd6337f037f5372e6e0720066b7a2e6b0d12add7bb01bc16e3f
+- PDF size: 99,818 bytes (limit: 26,203,914)
+- PDF SHA-256: a542bf18ec57599edaea74c17653e19126df3066626cb453e7046103fe8ce24c
 - No stitched or appended legacy PDF pages: PASS
 - Embedded fonts: PASS
 - Solution count and ID ordering: PASS

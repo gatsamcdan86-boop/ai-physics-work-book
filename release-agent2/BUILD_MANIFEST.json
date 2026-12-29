@@ -1,12 +1,12 @@
 {
-  "built_utc": "2026-12-29T18:47:09.440018+00:00",
+  "built_utc": "2026-12-29T18:52:39.907524+00:00",
   "branch": "agent2/lora-471-volume1-2-design",
   "status": "Newly typeset complete student-manuscript build; human editorial release review remains required",
   "no_stitched_pages": true,
   "pdf_source": "book/agent2_tex/masterwork.tex plus chapter TeX only",
   "questions": 60,
   "worked_solutions": 60,
-  "pages": 19,
+  "pages": 18,
   "page_size": "A4 portrait",
   "fonts": {
     "prose": "Lora",
@@ -15,11 +15,11 @@
   },
   "pdf": {
     "file": "Mechanics_Masterwork_Agent2_2027_Complete.pdf",
-    "bytes": 102115,
-    "sha256": "89b5b73703371cd6337f037f5372e6e0720066b7a2e6b0d12add7bb01bc16e3f"
+    "bytes": 99818,
+    "sha256": "a542bf18ec57599edaea74c17653e19126df3066626cb453e7046103fe8ce24c"
   },
   "student_contact_sheets": [
-    "AGENT2_STUDENT_CONTACT_001_019.jpg"
+    "AGENT2_STUDENT_CONTACT_001_018.jpg"
   ],
   "reference_visual_samples": {
     "VOLUME_I": {
@@ -143,23 +143,18 @@
     },
     {
       "page": 16,
-      "text_chars": 2173,
-      "vertical_occupancy": 0.86
+      "text_chars": 1781,
+      "vertical_occupancy": 0.753
     },
     {
       "page": 17,
-      "text_chars": 2403,
-      "vertical_occupancy": 0.86
+      "text_chars": 2614,
+      "vertical_occupancy": 0.917
     },
     {
       "page": 18,
-      "text_chars": 2840,
-      "vertical_occupancy": 0.923
-    },
-    {
-      "page": 19,
-      "text_chars": 342,
-      "vertical_occupancy": 0.116
+      "text_chars": 2022,
+      "vertical_occupancy": 0.725
     }
   ],
   "checks": {
