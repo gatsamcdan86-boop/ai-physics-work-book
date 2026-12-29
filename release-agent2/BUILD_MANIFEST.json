@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-29T19:00:54.820460+00:00",
+  "built_utc": "2026-12-29T23:19:51.644962+00:00",
   "branch": "agent2/lora-471-volume1-2-design",
   "status": "Newly typeset complete student-manuscript build; human editorial release review remains required",
   "no_stitched_pages": true,
@@ -15,8 +15,8 @@
   },
   "pdf": {
     "file": "Mechanics_Masterwork_Agent2_2027_Complete.pdf",
-    "bytes": 99908,
-    "sha256": "24389f6fba8953268c4840eb7f5128e345aed362c69ecff3a372770d7b67d849"
+    "bytes": 99909,
+    "sha256": "0f448e3cd89dcb1bcef3864e7791b0378900d07db0f6c4ccaa3d9086c12dc4eb"
   },
   "student_contact_sheets": [
     "AGENT2_STUDENT_CONTACT_001_018.jpg"
