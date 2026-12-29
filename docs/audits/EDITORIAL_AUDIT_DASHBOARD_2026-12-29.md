@@ -1,7 +1,7 @@
 # Mechanics Masterwork — editorial audit dashboard
 
 **Last updated:** 2026-12-29  
-**Status:** Handoff verified; source audit active; no final release approval.
+**Status:** Handoff verified; 37/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
 
 ## Source-bank progress
 
@@ -36,6 +36,12 @@ KEEP is not final acceptance. Every retained candidate still needs rights review
 
 Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. Missing source graphs are marked blocked; no data are fabricated.
 
+## 2027 curriculum evidence
+
+- The official Physics Supervisor circular *חוזר מפמ״ר פיזיקה תשפ״ז/1* (16 August 2026), Annex 2, printed page 14, explicitly excludes the full Simple Harmonic Motion chapter from the 2027 written-exam focus.
+- SHM is therefore enrichment, not 2027 Bagrut-core progression. The circular distinguishes broader research-project mastery from written-exam focus.
+- This does not complete the positive 2027 scope matrix; detailed positive topic/subtopic limits still need certification. See `2027_CURRICULUM_VERIFICATION_STATUS.md`.
+
 ## Diagram progress
 
 - Diagram package completion log: 91 tasks.
@@ -46,12 +52,13 @@ Calculus-dependent exercises are held outside the confirmed Bagrut core until th
 
 ## Production blockers
 
-1. Complete official 2027 topic/subtopic verification and exam-paper mapping.
+1. Complete the positive 2027 topic/subtopic matrix and official-paper mapping; the SHM exclusion itself is now verified.
 2. Independently compare source solutions for every promising candidate and write complete worked solutions.
 3. Resolve third-party wording and diagram permissions; the human-source material remains a candidate reference, not permission to republish.
 4. Recover missing graphs and diagrams for blocked candidates.
 5. Inspect every inherited page, question, equation and answer for duplicates, errors and missing assumptions.
 6. Complete a unified typeset rebuild matching 471 Volume I. The automated build is a reproducible consolidated working edition, not the final redesign.
+7. Complete the post-fix build run and inspect its manifest, split files, page sizes and font embedding.
 
 ## Build and repository
 
