@@ -49,7 +49,7 @@ def font(q):
  return p
 def setup_fonts():
  d={"Lora":font("Lora"),"AsanaMath":font("Asana Math"),"DejaVuSans":font("DejaVu Sans")}
- for n,p in d.items():pdfmetrics.registerFont(TTFont(n,p))
+ for n in ["Lora","DejaVuSans"]:pdfmetrics.registerFont(TTFont(n,d[n]))
  return d
 def frontmatter(path):
  s={"h1":ParagraphStyle("h1",fontName="Lora",fontSize=17,leading=20,textColor=INK,spaceAfter=7),"h2":ParagraphStyle("h2",fontName="Lora",fontSize=11,leading=13,textColor=INK,spaceBefore=5,spaceAfter=3),"b":ParagraphStyle("b",fontName="Lora",fontSize=9,leading=11.5,textColor=INK,spaceAfter=4),"sm":ParagraphStyle("sm",fontName="Lora",fontSize=7.5,leading=9,textColor=MID),"title":ParagraphStyle("title",fontName="Lora",fontSize=27,leading=30,textColor=INK),"sub":ParagraphStyle("sub",fontName="Lora",fontSize=12,leading=15,textColor=MID),"th":ParagraphStyle("th",fontName="Lora",fontSize=8,leading=9,textColor=INK),"td":ParagraphStyle("td",fontName="Lora",fontSize=7.5,leading=9,textColor=INK)}
