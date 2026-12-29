@@ -96,7 +96,25 @@ jobs:
           PY
           pdfinfo release/Mechanics_Masterwork_142_Companion_Set.pdf | grep -E "Pages:|Page size:"
           for f in release/Mechanics_Masterwork_2027_PAGES_*.pdf; do pdfinfo "$f" | grep -E "Pages:|Page size:"; done
-          find . -type f -not -path './.git/*' -not -path './build/work/*' -not -path './source_snapshot/*' -not -path './.venv/*' -size +26203913c -print -quit | grep . && { echo 'A committed project file exceeds 24.99 MiB'; exit 1; } || true
+          if find . -type f -not -path './.git/*' -not -path './build/work/*' -not -path './source_snapshot/*' -not -path './.venv/*' -size +26203913c -print -quit | grep -q .; then
+            echo 'A committed project file exceeds 24.99 MiB'
+            exit 1
+          fi
+          .venv/bin/python - <<'PY'
+          import csv
+          from pathlib import Path
+          root=Path("book/companion_problems")
+          files=sorted(root.glob("**/E[0-9][0-9][0-9].md"))
+          assert len(files)==142, f"Expected 142 individual companion manuscripts, found {len(files)}"
+          ids={p.stem for p in files}
+          assert len(ids)==142, "Duplicate companion manuscript IDs"
+          with (root/"INDEX.csv").open(encoding="utf-8-sig",newline="") as f:
+              rows=list(csv.DictReader(f))
+          assert len(rows)==142, f"Expected 142 index rows, found {len(rows)}"
+          unknown=[r["id"] for r in rows if r["topic"] in ("Unmapped","")]
+          assert not unknown, f"Missing source topic mapping: {unknown}"
+          print(f"PASS: {len(files)} editable companion manuscripts; all source IDs and topic mappings present")
+          PY
 
       - name: Commit every generated source, audit and deliverable
         run: |
