@@ -1,0 +1,128 @@
+name: Agent 1 — rebuild full 471-style mechanics workbook
+
+on:
+  push:
+    branches:
+      - agent-1/471-full-redesign
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent1-471-full-redesign
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out Agent 1 branch only
+        uses: actions/checkout@v4
+        with:
+          ref: agent-1/471-full-redesign
+          fetch-depth: 0
+
+      - name: Reassemble Agent 1 bootstrap bundle
+        run: |
+          set -euo pipefail
+          test -s agent1/.bundle_parts/part00.b64
+          cat agent1/.bundle_parts/part*.b64 | base64 -d > /tmp/agent1-source.zip
+          unzip -t /tmp/agent1-source.zip
+          unzip -o /tmp/agent1-source.zip -d .
+          rm -rf agent1/.bundle_parts /tmp/agent1-source.zip
+          test -s agent1/build_agent1.py
+
+      - name: Install XeLaTeX, Asana Math and font tools
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-luatex poppler-utils fonts-oflb-asana-math fonts-dejavu-core python3-venv curl
+          mkdir -p "$HOME/.local/share/fonts/lora" agent1
+          curl --fail --location --retry 4 "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf" -o /tmp/Lora-Variable.ttf
+          curl --fail --location --retry 4 "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt" -o agent1/Lora-OFL.txt
+          python3 -m venv .fontvenv
+          .fontvenv/bin/pip install --upgrade pip fonttools
+          .fontvenv/bin/python - <<'PY'
+          from fontTools.ttLib import TTFont
+          from fontTools.varLib.instancer import instantiateVariableFont
+          from pathlib import Path
+          src = TTFont('/tmp/Lora-Variable.ttf')
+          dest = Path.home() / '.local/share/fonts/lora'
+          for weight, filename in [(400, 'Lora-Regular.ttf'), (700, 'Lora-Bold.ttf')]:
+              font = instantiateVariableFont(src, {'wght': weight}, inplace=False)
+              font.save(dest / filename)
+          PY
+          rm -rf .fontvenv /tmp/Lora-Variable.ttf
+          fc-cache -f
+          fc-match Lora | grep -qi 'Lora'
+          fc-match 'Asana Math' | grep -qi 'Asana'
+
+      - name: Generate manuscript and compile full PDF twice
+        env:
+          AGENT1_SOURCE_ROOT: ${{ github.workspace }}
+          AGENT1_OUTPUT_DIR: ${{ github.workspace }}/.agent1-build
+        run: |
+          set -euo pipefail
+          python3 agent1/build_agent1.py
+          cp .agent1-build/Mechanics_Masterwork_2027.tex agent1/Mechanics_Masterwork_2027.tex
+          mkdir -p release
+          xelatex -interaction=nonstopmode -halt-on-error -output-directory .agent1-build agent1/Mechanics_Masterwork_2027.tex
+          xelatex -interaction=nonstopmode -halt-on-error -output-directory .agent1-build agent1/Mechanics_Masterwork_2027.tex
+          cp .agent1-build/Mechanics_Masterwork_2027.pdf release/Agent1_Mechanics_Masterwork_2027.pdf
+
+      - name: Verify PDF, fonts, scope labels and page rendering
+        run: |
+          set -euo pipefail
+          pdf=release/Agent1_Mechanics_Masterwork_2027.pdf
+          pdfinfo "$pdf" | tee .agent1-build/pdfinfo.txt
+          grep -q 'Pages: *28' .agent1-build/pdfinfo.txt
+          grep -q 'Page size: *595.28 x 841.89 pts (A4)' .agent1-build/pdfinfo.txt
+          pdffonts "$pdf" | tee .agent1-build/pdffonts.txt
+          awk 'NR>2 { if ($4 != "yes" || $5 != "yes") exit 1; seen++ } END { if (seen < 4) exit 1 }' .agent1-build/pdffonts.txt
+          pdftotext -layout "$pdf" .agent1-build/pdf-text.txt
+          grep -q 'Optional calculus extension' .agent1-build/pdf-text.txt
+          grep -q 'ADVANCED EXTENSION: EQUILIBRIUM AND CENTRE OF MASS' .agent1-build/pdf-text.txt
+          grep -q 'PART II' .agent1-build/pdf-text.txt
+          mkdir -p .agent1-build/render-check
+          pdftoppm -png -r 45 "$pdf" .agent1-build/render-check/page >/dev/null 2>&1
+          test "$(find .agent1-build/render-check -name 'page-*.png' | wc -l)" -eq 28
+          test "$(stat -c '%s' "$pdf")" -lt 26203914
+          sha256sum "$pdf" | tee .agent1-build/sha256.txt
+          sha=$(cut -d' ' -f1 .agent1-build/sha256.txt)
+          cat > agent1/BUILD_QA.md <<EOF2
+          # Agent 1 build QA
+
+          - PDF: release/Agent1_Mechanics_Masterwork_2027.pdf
+          - Pages: 28 A4 portrait.
+          - Fonts: Lora Regular/Bold and Asana Math embedded; DejaVu Sans star glyphs embedded.
+          - Page render: all 28 pages rendered successfully.
+          - SHA-256: $sha
+          - Content: 80 selected source-bank problems with 80 matched solution records; 10 warm-ups; 10 conceptual checkpoints; 8 core gap-fill problems; 5 Part II challenge/enrichment problems.
+          - Scope: SHM, selected differentiation-based problems and equilibrium content are labelled optional/enrichment; no Ministry publication or full positive-syllabus certification is claimed.
+          EOF2
+
+      - name: Commit reproducible source and PDF to Agent 1 branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A agent1 release/Agent1_Mechanics_Masterwork_2027.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "build(agent1): commit full 471-style mechanics workbook [skip ci]"
+            git push origin HEAD:agent-1/471-full-redesign
+          fi
+
+      - name: Upload actual PDF and reproducible sources
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent1-full-mechanics-masterwork-pdf
+          path: |
+            release/Agent1_Mechanics_Masterwork_2027.pdf
+            agent1/Mechanics_Masterwork_2027.tex
+            agent1/QA_REPORT.md
+            agent1/BUILD_QA.md
+            .agent1-build/sha256.txt
+          if-no-files-found: error
+          retention-days: 14
