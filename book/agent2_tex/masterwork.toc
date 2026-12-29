@@ -1,8 +1,8 @@
 \contentsline {section}{1 One-dimensional motion}{3}{Doc-Start}%
-\contentsline {section}{2 Vectors and projectile motion}{6}{Item.20}%
-\contentsline {section}{3 Newton's laws and friction}{9}{Item.42}%
-\contentsline {section}{4 Circular motion and gravitation}{12}{problem.3.9}%
-\contentsline {section}{5 Work, energy and power}{14}{problem.4.7}%
-\contentsline {section}{6 Momentum, impulse and collisions}{16}{problem.5.8}%
-\contentsline {section}{7 Equilibrium, rotation and rolling}{19}{problem.6.9}%
-\contentsline {section}{8 Oscillations and springs}{22}{Item.79}%
+\contentsline {section}{2 Vectors and projectile motion}{5}{Item.20}%
+\contentsline {section}{3 Newton's laws and friction}{7}{Item.42}%
+\contentsline {section}{4 Circular motion and gravitation}{9}{problem.3.9}%
+\contentsline {section}{5 Work, energy and power}{11}{problem.4.7}%
+\contentsline {section}{6 Momentum, impulse and collisions}{12}{problem.5.8}%
+\contentsline {section}{7 Equilibrium, rotation and rolling}{14}{problem.6.9}%
+\contentsline {section}{8 Oscillations and springs}{16}{Item.79}%

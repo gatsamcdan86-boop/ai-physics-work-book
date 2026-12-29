@@ -1,12 +1,12 @@
 {
-  "built_utc": "2026-12-29T18:33:59.125286+00:00",
+  "built_utc": "2026-12-29T18:39:49.280491+00:00",
   "branch": "agent2/lora-471-volume1-2-design",
   "status": "Newly typeset complete student-manuscript build; human editorial release review remains required",
   "no_stitched_pages": true,
   "pdf_source": "book/agent2_tex/masterwork.tex plus chapter TeX only",
   "questions": 60,
   "worked_solutions": 60,
-  "pages": 24,
+  "pages": 18,
   "page_size": "A4 portrait",
   "fonts": {
     "prose": "Lora",
@@ -15,12 +15,11 @@
   },
   "pdf": {
     "file": "Mechanics_Masterwork_Agent2_2027_Complete.pdf",
-    "bytes": 103922,
-    "sha256": "c8890206c5aac54cd2e66f76583b0771efafa8f1d49f7d16ad097b77037a379e"
+    "bytes": 101517,
+    "sha256": "f072be662809b3c4a9b437d64f23a32cf976a55092fe15b876c60f6a289bdf0f"
   },
   "student_contact_sheets": [
-    "AGENT2_STUDENT_CONTACT_001_020.jpg",
-    "AGENT2_STUDENT_CONTACT_021_024.jpg"
+    "AGENT2_STUDENT_CONTACT_001_018.jpg"
   ],
   "reference_visual_samples": {
     "VOLUME_I": {
@@ -79,113 +78,83 @@
     },
     {
       "page": 3,
-      "text_chars": 304,
+      "text_chars": 319,
       "vertical_occupancy": 0.315
     },
     {
       "page": 4,
-      "text_chars": 2213,
+      "text_chars": 2215,
       "vertical_occupancy": 0.923
     },
     {
       "page": 5,
-      "text_chars": 1951,
-      "vertical_occupancy": 0.876
+      "text_chars": 2452,
+      "vertical_occupancy": 0.815
     },
     {
       "page": 6,
-      "text_chars": 546,
-      "vertical_occupancy": 0.138
-    },
-    {
-      "page": 7,
-      "text_chars": 2071,
+      "text_chars": 2066,
       "vertical_occupancy": 0.92
     },
     {
+      "page": 7,
+      "text_chars": 2625,
+      "vertical_occupancy": 0.904
+    },
+    {
       "page": 8,
-      "text_chars": 2452,
-      "vertical_occupancy": 0.915
+      "text_chars": 2406,
+      "vertical_occupancy": 0.885
     },
     {
       "page": 9,
-      "text_chars": 925,
-      "vertical_occupancy": 0.317
+      "text_chars": 2692,
+      "vertical_occupancy": 0.899
     },
     {
       "page": 10,
-      "text_chars": 1718,
-      "vertical_occupancy": 0.748
+      "text_chars": 2489,
+      "vertical_occupancy": 0.862
     },
     {
       "page": 11,
-      "text_chars": 2688,
-      "vertical_occupancy": 0.875
+      "text_chars": 2200,
+      "vertical_occupancy": 0.7
     },
     {
       "page": 12,
-      "text_chars": 681,
-      "vertical_occupancy": 0.158
-    },
-    {
-      "page": 13,
-      "text_chars": 2207,
-      "vertical_occupancy": 0.877
-    },
-    {
-      "page": 14,
-      "text_chars": 1869,
-      "vertical_occupancy": 0.735
-    },
-    {
-      "page": 15,
-      "text_chars": 2226,
+      "text_chars": 2228,
       "vertical_occupancy": 0.902
     },
     {
+      "page": 13,
+      "text_chars": 2524,
+      "vertical_occupancy": 0.914
+    },
+    {
+      "page": 14,
+      "text_chars": 2532,
+      "vertical_occupancy": 0.918
+    },
+    {
+      "page": 15,
+      "text_chars": 3326,
+      "vertical_occupancy": 0.921
+    },
+    {
       "page": 16,
-      "text_chars": 1488,
-      "vertical_occupancy": 0.64
+      "text_chars": 2052,
+      "vertical_occupancy": 0.923
     },
     {
       "page": 17,
-      "text_chars": 2082,
-      "vertical_occupancy": 0.84
+      "text_chars": 2677,
+      "vertical_occupancy": 0.836
     },
     {
       "page": 18,
-      "text_chars": 2666,
-      "vertical_occupancy": 0.925
-    },
-    {
-      "page": 19,
-      "text_chars": 1325,
-      "vertical_occupancy": 0.392
-    },
-    {
-      "page": 20,
-      "text_chars": 2182,
-      "vertical_occupancy": 0.861
-    },
-    {
-      "page": 21,
-      "text_chars": 2117,
-      "vertical_occupancy": 0.898
-    },
-    {
-      "page": 22,
-      "text_chars": 352,
-      "vertical_occupancy": 0.136
-    },
-    {
-      "page": 23,
-      "text_chars": 1843,
-      "vertical_occupancy": 0.73
-    },
-    {
-      "page": 24,
-      "text_chars": 1341,
-      "vertical_occupancy": 0.32
+      "text_chars": 2094,
+      "vertical_occupancy": 0.606
     }
   ],
   "checks": {
