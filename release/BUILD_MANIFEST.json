@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-29T15:58:14.389815+00:00",
+  "built_utc": "2026-12-29T16:01:17.323397+00:00",
   "status": "Complete working edition; not final or print-certified",
   "archive_pages": 283,
   "front_matter_pages": 6,
@@ -8,13 +8,13 @@
   "all_pages_a4": true,
   "companion_items": 142,
   "candidate_audit": {
-    "KEEP": 50,
-    "IMPROVE": 22,
-    "RECONSTRUCT / BLOCKED": 51,
+    "KEEP": 56,
+    "IMPROVE": 23,
+    "RECONSTRUCT / BLOCKED": 55,
     "REJECT": 3,
-    "PENDING": 16,
+    "PENDING": 5,
     "total": 142,
-    "screened": 126
+    "screened": 137
   },
   "max_pdf_file_bytes": 26203914,
   "fonts": {
@@ -26,12 +26,12 @@
     "part1": "0fcdf3ae18525e87d9b68d4a02fd690b15161f41c174aa8e448bfaad677a61a6",
     "part2": "823a2fdc9a026a66264d8c34fd60ff5950bce4e84863cdae20a306ebf1c8fd67"
   },
-  "source_archive_sha256": "6ee13e4623a9ccbc870e2bea9b1ea0b65df84800349316ac18ef515d5cdf27c9",
+  "source_archive_sha256": "62de2def96a3755162ced1286cd21672f4ba9f4c509ca671df66b40fc7cb1682",
   "pdf_parts": [
     {
       "file": "Mechanics_Masterwork_2027_PAGES_001-080.pdf",
       "bytes": 18709232,
-      "sha256": "da5490fd40852b11bb66a3909344ba42ae7c9b6c2ede0eb5244b62500cdc511c"
+      "sha256": "02c6410277f3738093b7801cac9e0e3da4fe37ac21822195d0498a37849f7889"
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_081-160.pdf",
@@ -45,14 +45,14 @@
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_241-291.pdf",
-      "bytes": 679661,
-      "sha256": "36873b8ca3a8c8069aed171cddd3cf8fb80c80b4b13a220dac1ab936a4a01a2f"
+      "bytes": 679663,
+      "sha256": "11347210187f841a2e57d105f9f3bab4b80e21d1ee5ee0b3c30eb1ca46bc5b3e"
     }
   ],
   "limitations": [
     "All legacy questions and solutions are not independently audited.",
     "The 142 companion problems currently have a compact answer key, not full worked solutions.",
-    "Only 126 of 142 raw human-authored candidates have an initial editorial screen; 16 remain pending.",
+    "Only 137 of 142 raw human-authored candidates have an initial editorial screen; 5 remain pending.",
     "Diagram mapping and rights checks remain open.",
     "The final curriculum and official-paper provenance audit remains open."
   ]
