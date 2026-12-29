@@ -8,7 +8,7 @@
 | Input | Verified fact | Use |
 |---|---|---|
 | Human-authored mechanics bank | 142 unique source IDs; 79 figure-dependent records | Primary candidate pool; no automatic acceptance |
-| Candidate audit | 51 of 142 individually screened across batches 01–05; 91 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
+| Candidate audit | 62 of 142 individually screened across batches 01–06; 80 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
 | Supplementary conceptual set | 10 prompts recovered | Requires individual scientific edits and solution checks |
 | Extra challenge list | 20 candidates recovered | Separate advanced screen pending |
 | Legacy consolidated archive | 283-page source archive reconstructed in the handoff; inherited archive describes 829 prompts | Legacy source material only; complete duplicate and correctness audit pending |
@@ -25,14 +25,14 @@ Current preliminary dispositions:
 
 | Preliminary disposition | Count |
 |---|---:|
-| KEEP candidates | 28 |
-| IMPROVE | 14 |
-| RECONSTRUCT / BLOCKED | 7 |
+| KEEP candidates | 34 |
+| IMPROVE | 15 |
+| RECONSTRUCT / BLOCKED | 11 |
 | REJECT | 2 |
-| PENDING | 91 |
+| PENDING | 80 |
 | **Total** | **142** |
 
-A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first five batch reports document all 51 initial checks. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
+A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first six batch reports document all 62 initial checks. H-8 is held for safety reconstruction; H-1, H-3 and H-11 require missing source geometry. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
 
 ## Curriculum verification
 
@@ -49,8 +49,8 @@ This verifies one explicit exclusion; it does **not** certify the complete posit
 
 ## What is not complete
 
-- 91 human-authored candidates still need individual audit.
-- The 51 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
+- 80 human-authored candidates still need individual audit.
+- The 62 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
 - The 79 figure dependencies are not all mapped or approved; 77 source-figure tasks are blocked.
 - The 10 conceptual prompts and 20 extreme challenge candidates are not fully audited.
 - Legacy questions/answers have not all been checked for errors, missing data, duplicates or curriculum fit.
