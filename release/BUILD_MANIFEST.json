@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-29T15:49:52.311605+00:00",
+  "built_utc": "2026-12-29T15:52:54.559354+00:00",
   "status": "Complete working edition; not final or print-certified",
   "archive_pages": 283,
   "front_matter_pages": 6,
@@ -10,11 +10,11 @@
   "candidate_audit": {
     "KEEP": 42,
     "IMPROVE": 18,
-    "RECONSTRUCT / BLOCKED": 38,
+    "RECONSTRUCT / BLOCKED": 44,
     "REJECT": 2,
-    "PENDING": 42,
+    "PENDING": 36,
     "total": 142,
-    "screened": 100
+    "screened": 106
   },
   "max_pdf_file_bytes": 26203914,
   "fonts": {
@@ -26,12 +26,12 @@
     "part1": "0fcdf3ae18525e87d9b68d4a02fd690b15161f41c174aa8e448bfaad677a61a6",
     "part2": "823a2fdc9a026a66264d8c34fd60ff5950bce4e84863cdae20a306ebf1c8fd67"
   },
-  "source_archive_sha256": "1b6e1a173d85cf8e7b97ddb06d0977d66e50bcadc8f0849f97e24a73dcd0b43d",
+  "source_archive_sha256": "042e2dbb013e2f6b94dc57e540a91c04afa2e260491011a1878fbb8578fb2755",
   "pdf_parts": [
     {
       "file": "Mechanics_Masterwork_2027_PAGES_001-080.pdf",
-      "bytes": 18709228,
-      "sha256": "399ede70631806a0f438f61cd1b3e006d62e11c17a5453d7deb9aa711b5910ae"
+      "bytes": 18709233,
+      "sha256": "b3d0a7ebb2395623bd1aaf994b26aacefed60bfca9b369f0dc82f114a7370bdd"
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_081-160.pdf",
@@ -45,14 +45,14 @@
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_241-291.pdf",
-      "bytes": 679662,
-      "sha256": "2277a129f2382ae39cbce7e2206f260569d69d43a47b24df0985fd455ebfc648"
+      "bytes": 679664,
+      "sha256": "2a50de07ba4f04f1f55c9a090783398b7a2b36da3242503cd30481242037785d"
     }
   ],
   "limitations": [
     "All legacy questions and solutions are not independently audited.",
     "The 142 companion problems currently have a compact answer key, not full worked solutions.",
-    "Only 100 of 142 raw human-authored candidates have an initial editorial screen; 42 remain pending.",
+    "Only 106 of 142 raw human-authored candidates have an initial editorial screen; 36 remain pending.",
     "Diagram mapping and rights checks remain open.",
     "The final curriculum and official-paper provenance audit remains open."
   ]
