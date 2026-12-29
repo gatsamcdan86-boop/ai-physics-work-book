@@ -1,0 +1,109 @@
+\chaptertitle{7}{Equilibrium, rotation and rolling}{Advanced mechanics extension}
+This chapter extends the force-and-energy methods to rigid bodies and systems that rotate. The 2027 written-exam status of the detailed rigid-body topics must be checked against the positive official scope; these questions are therefore marked as advanced extension, not assumed Bagrut core.
+
+\begin{problem}{Centre of mass of two carts}{1}{Introductory systems of particles; source idea S-1}
+Two carts of masses \(2.00\unit{kg}\) and \(6.00\unit{kg}\) are located at \(x=0\unit{m}\) and \(x=4.00\unit{m}\). Find the coordinate of their centre of mass.
+\end{problem}
+
+\begin{problem}{The overhang of two uniform blocks}{3}{Static equilibrium; source idea U-1 reconstructed}
+Two identical uniform blocks each have length \(L=0.300\unit{m}\). The upper block rests on the lower one, and both blocks are oriented in the same direction.
+\begin{enumerate}
+\item Find the greatest overhang of the upper block beyond the lower block while the upper block remains in equilibrium.
+\item The lower block is then placed on a table. Find the greatest overhang of the rightmost end of the two-block stack beyond the table edge.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{A beam supported by a cable}{3}{Torque equilibrium; original extension}
+A uniform horizontal beam \(4.00\unit{m}\) long has mass \(10.0\unit{kg}\). It is hinged at its left end and held horizontal by a vertical cable at its right end. A \(20.0\unit{kg}\) load is placed \(3.00\unit{m}\) from the hinge. Find the cable tension and the vertical component of the hinge force. Use \(g=10.0\unit{m\,s^{-2}}\).
+\begin{center}
+\begin{tikzpicture}[scale=0.8,diagramstyle]
+\draw[thick] (0,0)--(5,0);
+\draw[fill=white] (0,-0.12)--(0.25,0.12)--(-0.25,0.12)--cycle;
+\draw (5,0)--(5,2.2);
+\draw (2.0,0)--(2.0,-0.55);
+\draw[fill=white] (1.65,-0.55) rectangle (2.35,-0.15);
+\node[above] at (2,0.1) {\(20.0\unit{kg}\)};
+\node[right] at (5,1.2) {cable};
+\node[below] at (0,-0.18) {hinge};
+\node[below] at (5,-0.18) {\(4.00\unit{m}\)};
+\end{tikzpicture}
+\end{center}
+\end{problem}
+
+\begin{problem}{Angular acceleration of a flywheel}{2}{Rotational dynamics}
+A flywheel has moment of inertia \(I=0.400\unit{kg\,m^2}\). A constant net torque of \(2.00\unit{N\,m}\) acts on it from rest for \(3.00\unit{s}\).
+\begin{enumerate}
+\item Find its angular acceleration.
+\item Find its angular speed after \(3.00\unit{s}\).
+\item Find the angle through which it turns during this time.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{A hanging mass drives a rotating disk}{5}{Integrated translation and rotation}
+A \(1.00\unit{kg}\) mass hangs from a light string wrapped around a uniform disk of mass \(2.00\unit{kg}\) and radius \(0.200\unit{m}\). The disk rotates about a fixed frictionless axle. The string does not slip. Find the downward acceleration of the mass, the string tension and the angular acceleration of the disk. Use \(g=9.80\unit{m\,s^{-2}}\).
+\begin{center}
+\begin{tikzpicture}[scale=0.8,diagramstyle]
+\draw (0,0) circle (0.85);
+\fill (0,0) circle (0.06);
+\draw (0.85,0)--(0.85,-1.55);
+\draw[fill=white] (0.55,-2.05) rectangle (1.15,-1.55);
+\node at (0,-1.25) {\(M\)};
+\node at (0.85,-1.8) {\(m\)};
+\end{tikzpicture}
+\end{center}
+\end{problem}
+
+\begin{problem}{A solid cylinder rolls down from rest}{3}{Rolling without slipping}
+A uniform solid cylinder starts from rest and rolls without slipping through a vertical drop of \(1.20\unit{m}\). Find its speed at the bottom. Use \(I=\tfrac12MR^2\) for a solid cylinder and \(g=9.80\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{A mass moves inward on a turntable}{5}{Conservation of angular momentum}
+A small \(2.00\unit{kg}\) mass moves on a frictionless horizontal turntable. It initially rotates at radius \(2.00\unit{m}\) with angular speed \(2.00\unit{rad\,s^{-1}}\). It is then moved smoothly inward to radius \(1.00\unit{m}\). Treat it as a point mass and assume the external torque about the vertical axis is negligible.
+\begin{enumerate}
+\item Find its final angular speed.
+\item Compare its initial and final rotational kinetic energies. Explain the source of any change.
+\end{enumerate}
+\end{problem}
+
+\solutionsheading
+\begin{solution}{7.1}
+The centre of mass is
+\[
+x_{\rm CM}=\frac{2(0)+6(4.00)}{2+6}=3.00\unit{m}.
+\]
+\end{solution}
+\begin{solution}{7.2}
+For the upper block to be just stable, its centre of mass can be at most above the right edge of the lower block, so the upper block overhang is \(L/2=0.150\unit{m}\). At this arrangement the combined centre of mass lies \(L/4\) to the right of the lower block's centre. The lower block may therefore overhang the table by \(L/4=0.0750\unit{m}\). The rightmost end of the upper block is \(L/2+L/4=3L/4=0.225\unit{m}\) beyond the table edge.
+\end{solution}
+\begin{solution}{7.3}
+Take torques about the hinge. The beam's weight \(100\unit{N}\) acts at its centre, and the load's weight \(200\unit{N}\) acts \(3.00\unit{m}\) from the hinge:
+\[
+T(4.00)-100(2.00)-200(3.00)=0.
+\]
+Thus \(T=200\unit{N}\). Vertical force balance gives \(H_y+200-100-200=0\), hence \(H_y=100\unit{N}\) upward.
+\end{solution}
+\begin{solution}{7.4}
+The rotational form of Newton's second law is \(\tau=I\alpha\), so \(\alpha=2.00/0.400=5.00\unit{rad\,s^{-2}}\). Starting from rest, \(\omega=\alpha t=15.0\unit{rad\,s^{-1}}\), and \(\theta=\tfrac12\alpha t^2=22.5\unit{rad}\).
+\end{solution}
+\begin{solution}{7.5}
+For the falling mass, \(mg-T=ma\). For the disk, \(TR=I\alpha\) and no slip gives \(\alpha=a/R\). Since \(I=\tfrac12MR^2\), the torque equation becomes \(T=\tfrac12Ma\). Therefore
+\[
+a=\frac{mg}{m+M/2}=\frac{9.80}{1+1}=4.90\unit{m\,s^{-2}},
+\]
+\(T=m(g-a)=4.90\unit{N}\), and \(\alpha=a/R=24.5\unit{rad\,s^{-2}}\).
+\end{solution}
+\begin{solution}{7.6}
+For rolling without slipping, \(v=\omega R\) and \(I=\tfrac12MR^2\). Energy conservation gives
+\[
+Mgh=\tfrac12Mv^2+\tfrac12I\omega^2
+=\tfrac12Mv^2+\tfrac14Mv^2=\tfrac34Mv^2.
+\]
+Thus \(v=\sqrt{4gh/3}=3.96\unit{m\,s^{-1}}\).
+\end{solution}
+\begin{solution}{7.7}
+With negligible external torque, angular momentum \(L=mr^2\omega\) is conserved:
+\[
+(2.00)(2.00)^2(2.00)=(2.00)(1.00)^2\omega_f,
+\]
+so \(\omega_f=8.00\unit{rad\,s^{-1}}\). The rotational kinetic energy rises from \(\tfrac12mr_i^2\omega_i^2=16.0\unit{J}\) to \(\tfrac12mr_f^2\omega_f^2=64.0\unit{J}\). The increase is supplied by the work done while pulling the mass inward.
+\end{solution}
