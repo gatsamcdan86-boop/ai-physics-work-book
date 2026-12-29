@@ -1,0 +1,49 @@
+{
+  "built_utc": "2026-12-29T15:18:14.119613+00:00",
+  "status": "Complete working edition; not final or print-certified",
+  "archive_pages": 283,
+  "front_matter_pages": 6,
+  "correction_pages": 2,
+  "combined_pages": 291,
+  "companion_items": 142,
+  "max_pdf_file_bytes": 26203914,
+  "fonts": {
+    "Lora": "/home/runner/.local/share/fonts/lora/Lora-Regular.ttf",
+    "AsanaMath": "/usr/share/fonts/opentype/asana-math/Asana-Math.otf",
+    "DejaVuSans": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+  },
+  "handoff_sha256": {
+    "part1": "0fcdf3ae18525e87d9b68d4a02fd690b15161f41c174aa8e448bfaad677a61a6",
+    "part2": "823a2fdc9a026a66264d8c34fd60ff5950bce4e84863cdae20a306ebf1c8fd67"
+  },
+  "source_archive_sha256": "151ed31ede3d277bd68e1228f7a3886965c6db6223ed8878862f11c40b204cc8",
+  "pdf_parts": [
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_001-080.pdf",
+      "bytes": 18542270,
+      "sha256": "6f3623e6f1206a8deefed21cba9a8e39740f2b5037a67c6184f09009c7b13da6"
+    },
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_081-160.pdf",
+      "bytes": 5122259,
+      "sha256": "c86903ae950a20c61ea251aa178a56a26dfa6899d7247d71630ca07622982f00"
+    },
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_161-240.pdf",
+      "bytes": 17555398,
+      "sha256": "a948e3fe6bf06b4e3ea20ad8088b939a23949c9e47c4ee8e7b80711363a8bd7a"
+    },
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_241-291.pdf",
+      "bytes": 357835,
+      "sha256": "ecb0b0ba84a2c1d35a496ac738dce050264452b7e444b18f3adf34043449bafc"
+    }
+  ],
+  "limitations": [
+    "All legacy questions and solutions are not independently audited.",
+    "The 142 companion problems currently have a compact answer key, not full worked solutions.",
+    "Only the first 27 raw human-authored candidates have an initial editorial screen.",
+    "Diagram mapping and rights checks remain open.",
+    "The final curriculum and official-paper provenance audit remains open."
+  ]
+}

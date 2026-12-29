@@ -1,0 +1,143 @@
+﻿id,title,source_numeric_difficulty,display_tier,source_map,status
+E001,A dropped inspection tool,1,★,Example Mechanics Problems - Free-fall 1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E002,A ball thrown upward from a balcony,2,★★,Example Mechanics Problems - Free-fall 2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E003,A lift releases a small package,2,★★,Example Mechanics Problems - Free-fall 3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E004,Two crossings of the same height,2,★★,Example Mechanics Problems - Free-fall 4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E005,A stone released by a descending drone,2,★★,Example Mechanics Problems - Free-fall 5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E006,A ball launched from a moving platform,2,★★,Example Mechanics Problems - Free-fall 6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E007,A package released from a rising balloon,2,★★,Example Mechanics Problems - Free-fall 7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E008,Speed inferred from a window crossing,3,★★★,Example Mechanics Problems - Free-fall 8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E009,Synchronising two falling objects,3,★★★,Example Mechanics Problems - Free-fall 9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E010,A car accelerates to motorway speed,1,★,Example Mechanics Problems - A-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E011,Braking a train over a measured distance,2,★★,Example Mechanics Problems - A-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E012,A cyclist starting from rest,1,★,Example Mechanics Problems - A-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E013,Three stages of a delivery van journey,3,★★★,Example Mechanics Problems - A-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E014,A test vehicle changes speed twice,2,★★,Example Mechanics Problems - A-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E015,Stopping distance of a bus,2,★★,Example Mechanics Problems - A-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E016,A runner catches a moving cart,3,★★★,Example Mechanics Problems - A-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E017,A two-stage acceleration test,3,★★★,Example Mechanics Problems - A-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E018,A velocity-time law with a reversal,4,★★★★★,Example Mechanics Problems - A-9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E019,Two equal road sections,1,★,Example Mechanics Problems - B-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E020,Two equal time intervals,1,★,Example Mechanics Problems - B-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E021,A short out-and-back journey,2,★★,Example Mechanics Problems - B-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E022,A particle changes direction once,3,★★★,Example Mechanics Problems - B-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E023,Round trip with different speeds,2,★★,Example Mechanics Problems - B-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E024,Motion from a position record,2,★★,Example Mechanics Problems - B-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E025,A driver parks and walks to two locations,2,★★,Example Mechanics Problems - B-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E026,Average speed for unequal segments,3,★★★,Example Mechanics Problems - B-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E027,A general relation for a reversal,4,★★★★★,Example Mechanics Problems - B-9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E028,Velocity from a cubic position function,2,★★,Example Mechanics Problems - C-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E029,Times at which a particle is momentarily at rest,3,★★★,Example Mechanics Problems - C-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E030,Acceleration from a velocity function,2,★★,Example Mechanics Problems - D-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E031,Average acceleration during a reversal,1,★,Example Mechanics Problems - D-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E032,Acceleration from a piecewise velocity record,2,★★,Example Mechanics Problems - D-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E033,Acceleration from a position function,3,★★★,Example Mechanics Problems - D-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E034,Finding elapsed time from average acceleration,2,★★,Example Mechanics Problems - D-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E035,A three-dimensional position vector,1,★,Example Mechanics Problems - E-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E036,Displacement between two measured locations,2,★★,Example Mechanics Problems - E-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E037,A closed path in a horizontal plane,2,★★,Example Mechanics Problems - E-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E038,Average velocity on a two-leg journey,2,★★,Example Mechanics Problems - F-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E039,Velocity from a vector position function,3,★★★,Example Mechanics Problems - F-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E040,Average speed of a three-dimensional moving object,2,★★,Example Mechanics Problems - F-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E041,Average acceleration in three dimensions,2,★★,Example Mechanics Problems - G-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E042,Acceleration from a vector trajectory,3,★★★,Example Mechanics Problems - G-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E043,Direction of acceleration at an instant,3,★★★,Example Mechanics Problems - G-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E044,A horizontal launch from a loading bay,2,★★,Example Mechanics Problems - H-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E045,A launch at thirty degrees,2,★★,Example Mechanics Problems - H-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E046,A projectile launched downward from a slope,3,★★★,Example Mechanics Problems - H-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E047,Passing through a target window,3,★★★,Example Mechanics Problems - H-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E048,A ball thrown from a roof,2,★★,Example Mechanics Problems - H-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E049,A horizontal launch into a catch net,2,★★,Example Mechanics Problems - H-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E050,Optimising the range on level ground,3,★★★,Example Mechanics Problems - H-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E051,Landing on an elevated platform,3,★★★,Example Mechanics Problems - H-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E052,A projectile crossing a wall,4,★★★★★,Example Mechanics Problems - H-9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E053,A ball landing on a descending ramp,4,★★★★★,Example Mechanics Problems - H-10 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E054,Two projectiles launched at different times,4,★★★★★,Example Mechanics Problems - H-11 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E055,A cyclist on a circular track,1,★,Example Mechanics Problems - I-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E056,Angular speed of a rotating fan,1,★,Example Mechanics Problems - I-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E057,A vehicle rounding a level bend,2,★★,Example Mechanics Problems - I-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E058,A frictionless banked road,3,★★★,Example Mechanics Problems - I-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E059,A vehicle at the top of a rounded hill,3,★★★,Example Mechanics Problems - I-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E060,Minimum speed at the top of a vertical circle,3,★★★,Example Mechanics Problems - I-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E061,A passenger walking through a train,1,★,Example Mechanics Problems - J-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E062,Two cyclists on a straight path,2,★★,Example Mechanics Problems - J-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E063,A moving walkway,2,★★,Example Mechanics Problems - J-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E064,A boat crossing a river,2,★★,Example Mechanics Problems - K-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E065,A plane correcting for wind,2,★★,Example Mechanics Problems - K-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E066,Rain observed from a moving bus,2,★★,Example Mechanics Problems - K-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E067,A swimmer aiming across a current,3,★★★,Example Mechanics Problems - K-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E068,Relative velocity at an intersection,3,★★★,Example Mechanics Problems - K-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E069,Resultant force on a level platform,1,★,Example Mechanics Problems - L-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E070,A passenger in an accelerating lift,2,★★,Example Mechanics Problems - L-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E071,Contact force between two blocks,2,★★,Example Mechanics Problems - L-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E072,A block sliding down an inclined plane,3,★★★,Example Mechanics Problems - L-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E073,A cable pulling a suspended load,2,★★,Example Mechanics Problems - L-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E074,A block pulled by a force at an angle,3,★★★,Example Mechanics Problems - L-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E075,A simple Atwood system,2,★★,Example Mechanics Problems - L-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E076,A capsule accelerated by two thrusters,3,★★★,Example Mechanics Problems - L-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E077,A mass on a horizontal accelerating surface,4,★★★★★,Example Mechanics Problems - L-9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E078,Two hanging masses,1,★,Example Mechanics Problems - M-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E079,A table block connected to a hanging mass,2,★★,Example Mechanics Problems - M-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E080,A pulley system with table friction,3,★★★,Example Mechanics Problems - M-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E081,A pulley with rotational inertia,4,★★★★★,Example Mechanics Problems - M-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E082,A load supported by a movable pulley,2,★★,Example Mechanics Problems - M-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E083,Finding the tension from a prescribed acceleration,3,★★★,Example Mechanics Problems - M-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E084,A two-stage pulley lift,3,★★★,Example Mechanics Problems - M-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E085,A box pulled across a rough floor,2,★★,Example Mechanics Problems - N-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E086,A block sliding down a rough incline,3,★★★,Example Mechanics Problems - N-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E087,Will the box start moving?,2,★★,Example Mechanics Problems - N-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E088,A block pulled upward at an angle,3,★★★,Example Mechanics Problems - N-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E089,Contact force between two rough blocks,3,★★★,Example Mechanics Problems - N-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E090,An angled force reduces normal force,3,★★★,Example Mechanics Problems - N-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E091,A crate on an accelerating conveyor,3,★★★,Example Mechanics Problems - N-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E092,A crate sliding relative to a truck,3,★★★,Example Mechanics Problems - N-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E093,A block crosses two rough regions,4,★★★★★,Example Mechanics Problems - N-9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E094,A conical pendulum,3,★★★,Example Mechanics Problems - O-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E095,A vehicle on a banked curve with friction,4,★★★★★,Example Mechanics Problems - O-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E096,A ball held by two strings,4,★★★★★,Example Mechanics Problems - O-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E097,A block pressed against a rotating vertical wheel,3,★★★,Example Mechanics Problems - O-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E098,A passenger in a rotating cylinder,3,★★★,Example Mechanics Problems - O-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E099,A bead in a rotating spherical bowl,4,★★★★★,Example Mechanics Problems - O-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E100,A block on a rotating horizontal disk,2,★★,Example Mechanics Problems - O-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E101,Angular acceleration of a rotating disk,2,★★,Example Mechanics Problems - P-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E102,A torque applied to a flywheel,3,★★★,Example Mechanics Problems - P-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E103,A solid cylinder rolling down a slope,3,★★★,Example Mechanics Problems - P-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E104,A spool pulled by a wound cord,4,★★★★★,Example Mechanics Problems - P-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E105,Two disks lock together,3,★★★,Example Mechanics Problems - P-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E106,A rod released from the horizontal,4,★★★★★,Example Mechanics Problems - P-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E107,Work done by a position-dependent force,3,★★★,Example Mechanics Problems - Q-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E108,Power delivered to a moving vehicle,2,★★,Example Mechanics Problems - Q-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E109,A spring launches a block across a rough floor,3,★★★,Example Mechanics Problems - Q-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E110,Energy use by a lifting motor,2,★★,Example Mechanics Problems - Q-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E111,Braking energy of a moving truck,2,★★,Example Mechanics Problems - Q-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E112,Work against gravity and resistance,3,★★★,Example Mechanics Problems - Q-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E113,Power needed for a falling material stream,4,★★★★★,Example Mechanics Problems - Q-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E114,A cart passing through a vertical loop,3,★★★,Example Mechanics Problems - R-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E115,A pendulum released from an angle,2,★★,Example Mechanics Problems - R-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E116,A spring compresses after a fall,3,★★★,Example Mechanics Problems - R-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E117,A rolling sphere descending a ramp,3,★★★,Example Mechanics Problems - R-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E118,A block released against a spring,4,★★★★★,Example Mechanics Problems - R-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E119,Centre of mass of two carts,1,★,Example Mechanics Problems - S-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E120,A person walks across a floating platform,3,★★★,Example Mechanics Problems - S-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E121,A leaking tank lifted at constant speed,3,★★★,Example Mechanics Problems - S-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E122,Two carts released by a spring,2,★★,Example Mechanics Problems - S-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E123,A sliding wedge and a block,4,★★★★★,Example Mechanics Problems - S-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E124,A rocket expels fuel in deep space,4,★★★★★,Example Mechanics Problems - S-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E125,A passenger moves inside a boat,3,★★★,Example Mechanics Problems - S-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E126,Sand collected by a moving trolley,3,★★★,Example Mechanics Problems - S-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E127,Two carts lock together,1,★,Example Mechanics Problems - T-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E128,A one-dimensional elastic collision,3,★★★,Example Mechanics Problems - T-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E129,A ball rebounds from a wall,2,★★,Example Mechanics Problems - T-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E130,Impulse from a triangular force pulse,3,★★★,Example Mechanics Problems - T-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E131,A two-dimensional collision,4,★★★★★,Example Mechanics Problems - T-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E132,An object breaks into two pieces,3,★★★,Example Mechanics Problems - T-6 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E133,A ballistic pendulum,4,★★★★★,Example Mechanics Problems - T-7 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E134,A constant force acting for a short time,2,★★,Example Mechanics Problems - T-8 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E135,A dropped load drives a pile,3,★★★,Example Mechanics Problems - T-9 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E136,Two rail cars couple together,3,★★★,Example Mechanics Problems - T-10 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E137,Angular momentum during cylinder coupling,4,★★★★★,Example Mechanics Problems - T-11 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E138,Maximum overhang of two blocks,2,★★,Example Mechanics Problems - U-1 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E139,A uniform beam supported at two points,2,★★,Example Mechanics Problems - U-2 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E140,A ladder against a smooth wall,3,★★★,Example Mechanics Problems - U-3 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E141,A sign held by two cables,3,★★★,Example Mechanics Problems - U-4 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
+E142,A beam with a supported end and a cable,4,★★★★★,Example Mechanics Problems - U-5 | ORIGINAL PROBLEM,Included; compact answer check only; not final-approved
