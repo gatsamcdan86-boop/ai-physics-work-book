@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.29)  29 DEC 2026 18:52
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.29)  29 DEC 2026 18:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -3676,10 +3676,10 @@ Package microtype Info: Character `―' is missing
  [4])
 (./chapters/ch02_vectors_projectiles.tex [5] [6])
 (./chapters/ch03_newton_friction.tex [7] [8])
-(./chapters/ch04_circular_gravitation.tex [9]) (./chapters/ch05_work_energy.tex
-[10] [11]) (./chapters/ch06_momentum.tex [12] [13])
-(./chapters/ch07_advanced_mechanics.tex [14] [15] [16])
-(./chapters/ch08_oscillations_extension.tex) [17]
+(./chapters/ch04_circular_gravitation.tex [9] [10])
+(./chapters/ch05_work_energy.tex [11]) (./chapters/ch06_momentum.tex [12]
+[13] [14]) (./chapters/ch07_advanced_mechanics.tex [15] [16])
+(./chapters/ch08_oscillations_extension.tex [17]) [18]
 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (./masterwork.aux)
@@ -3689,12 +3689,12 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 30965 strings out of 470190
- 610725 string characters out of 5478996
- 1188042 words of memory out of 5000000
- 59055 multiletter control sequences out of 15000+600000
+ 30968 strings out of 470190
+ 610796 string characters out of 5478996
+ 1187064 words of memory out of 5000000
+ 59058 multiletter control sequences out of 15000+600000
  631710 words of font info for 100 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 102i,13n,107p,1007b,875s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 102i,12n,107p,1007b,875s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on masterwork.pdf (18 pages).
+Output written on masterwork.pdf (19 pages).
