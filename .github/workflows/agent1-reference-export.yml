@@ -1,0 +1,47 @@
+name: Agent 1 — export 471 visual references and source
+
+on:
+  push:
+    branches:
+      - agent-1/471-full-redesign
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out isolated Agent 1 branch
+        uses: actions/checkout@v4
+        with:
+          ref: agent-1/471-full-redesign
+          fetch-depth: 1
+
+      - name: Verify reference PDFs and source manuscript
+        run: |
+          set -euo pipefail
+          test -s 471_Masterwork_2027_Print_Edition.pdf
+          test -s 471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
+          pdfinfo 471_Masterwork_2027_Print_Edition.pdf | grep -E 'Pages:|Page size:'
+          pdfinfo 471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf | grep -E 'Pages:|Page size:'
+          test -s audits/QUESTION_CURATION_REGISTER.csv
+          test -s book/companion_problems/INDEX.csv
+
+      - name: Export visual references and source manuscript for Agent 1
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent1-471-visual-references-and-source
+          path: |
+            471_Masterwork_2027_Print_Edition.pdf
+            471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
+            release/Mechanics_Masterwork_2027_PAGES_*.pdf
+            release/Mechanics_Masterwork_142_Companion_Set.pdf
+            release/BUILD_MANIFEST.json
+            book/companion_problems/**
+            audits/QUESTION_CURATION_REGISTER.csv
+            docs/production/LOCKED_MASTERWORK_BRIEF.md
+            docs/production/CHAPTER_ARCHITECTURE.md
+          if-no-files-found: error
+          retention-days: 7
