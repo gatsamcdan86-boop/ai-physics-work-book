@@ -64,7 +64,7 @@ def frontmatter(path):
  t=Table(rows,colWidths=[25*mm,48*mm,84*mm],repeatRows=1);t.setStyle(TableStyle([("VALIGN",(0,0),(-1,-1),"TOP"),("BACKGROUND",(0,0),(-1,0),PALE),("LINEBELOW",(0,0),(-1,0),.6,INK),("LINEBELOW",(0,1),(-1,-1),.3,RULE),("LEFTPADDING",(0,0),(-1,-1),4),("RIGHTPADDING",(0,0),(-1,-1),4),("TOPPADDING",(0,0),(-1,-1),4),("BOTTOMPADDING",(0,0),(-1,-1),4)]))
  story += [t,Spacer(1,4*mm),Paragraph("Count caution",s["h2"]),Paragraph("The archive's inherited headline of 829 prompts has not been reconciled into 829 unique, complete and independently verified problems. It is a source-archive count, not a final-approved question count.",s["b"]),PageBreak(),
  Paragraph("Sources, provenance and rights",s["h1"]),Paragraph("The 142-item human-authored candidate bank is preserved as source metadata and internal editorial reference. The companion section contains independently written counterparts and does not reproduce the source statements or source diagrams. Exact reuse of third-party content requires prior permission or a suitable licence.",s["b"]),Paragraph("Schaum's Outline informs progression from mathematical foundations and elementary motion to dynamics, energy, momentum and rotational mechanics. Its wording, worked solutions and diagrams are not copied.",s["b"]),Paragraph("A question is called an official Bagrut question only after checking the exact Ministry paper, year, session, form and question number. New practice with similar skills is Bagrut-style, not an official reproduction.",s["b"]),Paragraph("Diagram policy",s["h2"]),Paragraph("The diagram archive records 91 tasks: 14 marked complete and 77 blocked. Supplied assets remain quarantined until matched to a question, checked for physics and labels, inspected at print size and cleared for redistribution. Repository presence does not establish rights.",s["b"]),PageBreak(),
- Paragraph("Editorial status and release gates",s["h1"]),Paragraph("This is a consolidated working edition, not a perfection-certified final. It preserves the supplied archive and adds 142 independently written companion problems and a correction insert. It does not claim every inherited answer, diagram or problem has been re-solved.",s["b"]),Paragraph("The first screen covered 27 of 142 raw candidates: 11 preliminary KEEP, 10 IMPROVE, 4 RECONSTRUCT/BLOCKED and 2 REJECT. These are provisional dispositions. The remaining 115 candidates and all legacy collections still require audit.",s["b"]),Paragraph("Release gates: every candidate dispositioned; every retained problem independently solved; values and units checked; each diagram mapped and rights-cleared; 2027 curriculum scope verified; official exam provenance confirmed; all pages inspected at print size; embedded fonts checked; question and solution IDs reconciled.",s["b"]),Paragraph("Typography",s["h2"]),Paragraph("The design authority is 471 Math Masterwork Volume I: A4 portrait, Lora prose, Asana Math, compact academic hierarchy, fine separators, quiet headers and footers, and small uniform diagrams. The original archive pages retain their source fonts; this wrapper is not a full re-typesetting of inherited pages.",s["b"]),Paragraph("Successful compilation, upload or page count is not a substitute for editorial quality.",s["b"])]
+ Paragraph("Editorial status and release gates",s["h1"]),Paragraph("This is a consolidated working edition, not a perfection-certified final. It preserves the supplied archive and adds 142 independently written companion problems and a correction insert. It does not claim every inherited answer, diagram or problem has been re-solved.",s["b"]),Paragraph("The first three screens covered 37 of 142 raw candidates: 18 preliminary KEEP, 11 IMPROVE, 6 RECONSTRUCT/BLOCKED and 2 REJECT. These are provisional dispositions. The remaining 105 candidates and all legacy collections still require audit.",s["b"]),Paragraph("Release gates: every candidate dispositioned; every retained problem independently solved; values and units checked; each diagram mapped and rights-cleared; 2027 curriculum scope verified; official exam provenance confirmed; all pages inspected at print size; embedded fonts checked; question and solution IDs reconciled.",s["b"]),Paragraph("Typography",s["h2"]),Paragraph("The design authority is 471 Math Masterwork Volume I: A4 portrait, Lora prose, Asana Math, compact academic hierarchy, fine separators, quiet headers and footers, and small uniform diagrams. The original archive pages retain their source fonts; this wrapper is not a full re-typesetting of inherited pages.",s["b"]),Paragraph("Successful compilation, upload or page count is not a substitute for editorial quality.",s["b"])]
  SimpleDocTemplate(str(path),pagesize=A4,leftMargin=40*mm,rightMargin=40*mm,topMargin=25*mm,bottomMargin=23*mm,title="Mechanics Masterwork 2027 — Complete Working Edition").build(story,onFirstPage=hf,onLaterPages=hf)
 def errata(path):
  st={"h1":ParagraphStyle("e1",fontName="Lora",fontSize=16,leading=19,textColor=INK,spaceAfter=8),"h2":ParagraphStyle("e2",fontName="Lora",fontSize=10,leading=12,textColor=INK,spaceBefore=4,spaceAfter=2),"b":ParagraphStyle("eb",fontName="Lora",fontSize=8.7,leading=11,textColor=INK,spaceAfter=5),"sm":ParagraphStyle("es",fontName="Lora",fontSize=7.4,leading=9,textColor=MID)}
@@ -82,6 +82,58 @@ def register(pdf,out):
  if len(rows)!=142:raise RuntimeError(f"Companion parser expected 142, got {len(rows)}")
  with out.open("w",newline="",encoding="utf-8-sig") as f:w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
  return rows
+def extract_companion_problem_files(pdf,outdir,source_rows):
+ outdir.mkdir(parents=True,exist_ok=True)
+ txt=outdir/"_companion_parse.txt"
+ run(["pdftotext","-layout",str(pdf),str(txt)])
+ lines=txt.read_text(errors="replace").splitlines()
+ starts=[]
+ for i,line in enumerate(lines):
+  m=re.match(r"\s*E(\d{3})\.\s*(.*?)\s+\[(\d)/5\]\s*$",line)
+  if m:starts.append((i,m))
+ if len(starts)!=142:raise RuntimeError(f"Expected 142 companion problem headings, found {len(starts)}")
+ byid={str(q.get("id")):q for q in source_rows}
+ def chapter_for(category):
+  s=(category or "").lower()
+  if any(x in s for x in ["free fall","constant acceleration","average velocity","average speed","instantaneous velocity","instantaneous speed","average acceleration"]):return "01_kinematics_1d"
+  if any(x in s for x in ["vector","projectile","relative motion","two-dimensional","three-dimensional"]):return "02_vectors_and_2d_motion"
+  if any(x in s for x in ["newton","pulley","friction"]):return "03_newtonian_dynamics"
+  if any(x in s for x in ["circular motion","circular dynamics","gravitation"]):return "04_circular_motion_and_gravitation"
+  if any(x in s for x in ["work","energy","power"]):return "05_work_energy_power"
+  if any(x in s for x in ["momentum","impulse","particle"]):return "06_momentum_and_systems"
+  if "equilibrium" in s:return "07_equilibrium_extension"
+  if any(x in s for x in ["rotation","rolling","torque"]):return "08_rotation_extension"
+  return "99_review_required"
+ index=[]
+ for k,(line_idx,m) in enumerate(starts):
+  end=starts[k+1][0] if k+1<len(starts) else len(lines)
+  eid="E"+m.group(1);title=m.group(2).strip();level=int(m.group(3))
+  sr=byid.get(m.group(1),{})
+  topic=sr.get("category","Unmapped")
+  source_map=""
+  body=[]
+  for raw in lines[line_idx+1:end]:
+   q=raw.strip()
+   if not q:body.append("");continue
+   if q.upper().startswith("SOURCE MAP:"):
+    source_map=q.split(":",1)[1].strip();continue
+   if "FIVE-UNIT PHYSICS" in q or "MECHANICS MASTERWORK" in q or q.isdigit():continue
+   body.append(q)
+  while body and not body[-1]:body.pop()
+  body_text="\n".join(body).strip()
+  if len(body_text)<10:raise RuntimeError(f"Companion question {eid} body is empty or truncated")
+  stars={1:"★",2:"★★",3:"★★★",4:"★★★★★",5:"★★★★★"}[level]
+  folder=outdir/chapter_for(topic);folder.mkdir(parents=True,exist_ok=True)
+  target=folder/(eid+".md")
+  content=f"# {eid} — {title}\n\n**Difficulty:** {stars}  \n**Source map:** {source_map or 'PENDING'}  \n**Topic:** {topic}  \n**Editorial status:** Independently written counterpart; compact answer check only; not final-approved.\n\n## Problem\n\n{body_text}\n"
+  target.write_text(content,encoding="utf-8")
+  index.append({"id":eid,"title":title,"topic":topic,"chapter_directory":folder.name,"file":str(target.relative_to(outdir)),"difficulty":stars,"source_map":source_map,"solution_status":"COMPACT_ANSWER_ONLY"})
+ txt.unlink(missing_ok=True)
+ with (outdir/"INDEX.csv").open("w",newline="",encoding="utf-8-sig") as f:
+  w=csv.DictWriter(f,fieldnames=list(index[0]));w.writeheader();w.writerows(index)
+ (outdir/"README.md").write_text("# 142 independently written companion problems\n\nEach item has an editable Markdown file with a stable E001–E142 ID, topic grouping, source map and provisional difficulty. These are independently worded counterparts; the source statements and source diagrams are not copied. The compact result check is in the companion PDF. Full independently checked worked solutions remain a separate requirement and must be added to solutions after review.\n",encoding="utf-8")
+ return index
+
 def split_pdf(reader,outdir):
  outdir.mkdir(parents=True,exist_ok=True);chunks=[]
  def emit(a,b):
@@ -109,7 +161,16 @@ def main():
   out.mkdir(parents=True)
   for dn in ["docs","reference_pdfs","split_archive","reference_assets"]:
    q=root/dn
-   if q.exists():shutil.copytree(q,out/dn,dirs_exist_ok=True)
+   if not q.exists():continue
+   if dn=="docs":
+    (out/"docs").mkdir(parents=True,exist_ok=True)
+    restricted=["twenty_extra_challenge_original_statements","twenty_extra_challenge_candidates_with_editorial_notes","ten_conceptual_questions_with_corrections"]
+    for item in q.rglob("*"):
+     if not item.is_file():continue
+     if any(key in item.name.lower() for key in restricted):continue
+     target=out/"docs"/item.relative_to(q);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(item,target)
+    (out/"docs"/"RIGHTS_RESTRICTED_SOURCE_FILES.md").write_text("# Rights-restricted handoff items\n\nSome original third-party problem-statement collections are retained only inside the original user-supplied handoff ZIPs on main. Their loose extracted copies are not mirrored here until redistribution rights are confirmed. The source ZIP checksums and file inventory preserve traceability without reproducing original statements as separate public files.\n",encoding="utf-8")
+   else:shutil.copytree(q,out/dn,dirs_exist_ok=True)
  inv=[]
  for label,z in [("part1",p1),("part2",p2)]:
   with zipfile.ZipFile(z) as f:
@@ -160,6 +221,8 @@ def main():
   with (repo/"audits/RAW_SOURCE_142_METADATA.csv").open("w",newline="",encoding="utf-8-sig") as f:
    fields=["id","category","diagram_required","figure_markers","source","rights_status","disposition"];w=csv.DictWriter(f,fieldnames=fields);w.writeheader()
    for q in data:w.writerow({"id":q.get("id"),"category":q.get("category"),"diagram_required":q.get("diagram_required"),"figure_markers":q.get("figure_markers"),"source":q.get("source"),"rights_status":"Permission required for verbatim republication","disposition":"PENDING"})
+ else:data=[]
+ extracted=extract_companion_problem_files(raw,repo/"book/companion_problems",data)
  for old in rel.glob("Mechanics_Masterwork_2027_PAGES_*.pdf"):old.unlink()
  chunks=split_pdf(PdfReader(str(complete)),rel)
  m={"built_utc":datetime.now(timezone.utc).isoformat(),"status":"Complete working edition; not final or print-certified","archive_pages":len(ar.pages),"front_matter_pages":len(fr.pages),"correction_pages":len(er.pages),"combined_pages":len(mw.pages),"companion_items":len(rows),"max_pdf_file_bytes":LIMIT,"fonts":fontpaths,"handoff_sha256":{"part1":digest(p1),"part2":digest(p2)},"source_archive_sha256":digest(archive),"pdf_parts":[{"file":p.name,"bytes":p.stat().st_size,"sha256":digest(p)} for p in chunks],"limitations":["All legacy questions and solutions are not independently audited.","The 142 companion problems currently have a compact answer key, not full worked solutions.","Only the first 27 raw human-authored candidates have an initial editorial screen.","Diagram mapping and rights checks remain open.","The final curriculum and official-paper provenance audit remains open."]}
@@ -167,7 +230,7 @@ def main():
  audit=repo/"docs/audits/BUILD_AND_RELEASE_STATUS.md";audit.parent.mkdir(parents=True,exist_ok=True)
  audit.write_text("# Build and release status\n\nBuilt UTC: "+m["built_utc"]+"\n\n- Source archive: 283 pages.\n- Front matter: "+str(len(fr.pages))+" pages.\n- Corrections: "+str(len(er.pages))+" pages.\n- Combined working edition: "+str(len(mw.pages))+" pages.\n- Companion problems parsed: "+str(len(rows))+" / 142.\n\nThis is a working edition, not a final or print-certified book. The inherited question banks, solutions, diagrams, provenance and full curriculum matrix remain under audit.\n\n## Split PDF files\n\n"+"".join(f"- {p.name}: {p.stat().st_size} bytes; SHA-256 {digest(p)}\n" for p in chunks)+"\n## Known limitations\n\n"+"".join(f"- {q}\n" for q in m["limitations"]),encoding="utf-8")
  files=[]
- for base in [repo/"docs",repo/"audits",repo/"assets",repo/"source_materials",repo/"reference_materials",repo/"release",repo/"scripts"]:
+ for base in [repo/"book",repo/"docs",repo/"audits",repo/"assets",repo/"source_materials",repo/"reference_materials",repo/"release",repo/"scripts"]
   if base.exists():
    for q in sorted(base.rglob("*")):
     if q.is_file():files.append({"path":str(q.relative_to(repo)),"bytes":q.stat().st_size,"sha256":digest(q)})
