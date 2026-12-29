@@ -4,5 +4,5 @@
 \contentsline {section}{4 Circular motion and gravitation}{9}{problem.3.9}%
 \contentsline {section}{5 Work, energy and power}{11}{problem.4.7}%
 \contentsline {section}{6 Momentum, impulse and collisions}{12}{problem.5.8}%
-\contentsline {section}{7 Equilibrium, rotation and rolling}{14}{problem.6.9}%
-\contentsline {section}{8 Oscillations and springs}{16}{Item.79}%
+\contentsline {section}{7 Equilibrium, rotation and rolling}{15}{problem.6.9}%
+\contentsline {section}{8 Oscillations and springs}{17}{Item.79}%
