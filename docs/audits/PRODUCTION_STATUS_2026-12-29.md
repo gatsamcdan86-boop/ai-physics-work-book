@@ -1,53 +1,75 @@
 # Production status — Mechanics Masterwork
 
-**Status: active reconstruction / NOT a release.** This file is the single source of truth for what is actually complete.
+**Status: active reconstruction / NOT a release.** This is the controlled record of verified progress.  
+**Updated:** 2026-12-29
 
-Updated: 2026-12-29
+## Verified source inventory
 
-## Verified inputs
-
-| Input | Verified fact | How it is used |
+| Input | Verified fact | Use |
 |---|---|---|
-| User-supplied Real World Physics Problems text | Parsed bank contains 142 numbered mechanics candidates; 79 require a source figure | Primary candidate pool; no automatic acceptance |
-| User-supplied conceptual set | 10 conceptual mechanics prompts are present in the staging source | Candidate prompts; each needs scientific editing |
-| Extra challenge list | 20 candidates are recorded in the staging source | Separate advanced screening |
-| Schaum's Outline of College Physics | Repository main contains a 7.9 MB PDF | Pedagogical progression and coverage inspiration only; no verbatim copying or copied diagrams |
-| Rough-draft compilation | Repository main contains an 18.2 MB PDF | Legacy candidate source; not a final book |
-| Diagram archive on main | 431,758-byte ZIP; separate from the 26-byte archive in the user-cited commit | Candidate visual assets; inspect individual files and map before approval |
-| User-cited diagram commit | Commit `5f11a8dfa5016d1957d1948a087692e841a08d30` contains a 26-byte file named `AI_Diagram_Package_Sorted.zip` | Broken pointer; do not treat it as a valid archive |
+| Human-authored mechanics bank | 142 unique source IDs; 79 figure-dependent records | Primary candidate pool; no automatic acceptance |
+| Candidate audit | 37 of 142 individually screened across batches 01–03; 105 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
+| Supplementary conceptual set | 10 prompts recovered | Requires individual scientific edits and solution checks |
+| Extra challenge list | 20 candidates recovered | Separate advanced screen pending |
+| Legacy consolidated archive | 283-page source archive reconstructed in the handoff; inherited archive describes 829 prompts | Legacy source material only; complete duplicate and correctness audit pending |
+| Schaum's Outline | 7.9 MB reference PDF on main | Learning progression and problem archetype reference only; do not copy wording or diagrams |
+| 471 Math Volume I reference | A4 portrait; Lora prose and Asana Math embedded | Visual design authority, not physics content source |
+| Diagram ZIP | 431,758 bytes; 91 task records, 14 marked complete and 77 blocked | Quarantined until mapped, physically checked, print inspected and rights cleared |
+| Handoff ZIPs | Both source archives committed on main; downloaded extraction artifact CRC-tested | Immutable source record; one self-referential manifest hash does not verify, other 77 entries do |
 
-## What is genuinely complete
+## Candidate audit progress
 
-- A stable 142-item parsed human-authored candidate bank with source IDs.
-- A 14-chapter teaching progression proposal.
-- A 79-entry diagram request manifest.
-- A Lora + Asana Math production scaffold targeting the user's 471 Math Volume I visual identity.
-- Initial automated inventory checks and structural tests in the staging project.
+The live register is `audits/QUESTION_CURATION_REGISTER.csv`. It has 142 records and tracks source ID, topic, source-figure dependency, preliminary disposition, difficulty, provisional content score, curriculum status, source-solution comparison, rights and final approval.
+
+Current preliminary dispositions:
+
+| Preliminary disposition | Count |
+|---|---:|
+| KEEP candidates | 18 |
+| IMPROVE | 11 |
+| RECONSTRUCT / BLOCKED | 6 |
+| REJECT | 2 |
+| PENDING | 105 |
+| **Total** | **142** |
+
+A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first three batch reports document all 37 initial checks.
+
+## Curriculum verification
+
+The 2027 Physics Supervisor circular, *חוזר מפמ"ר פיזיקה תשפ"ז/1*, dated 16 August 2026, has been checked. Annex 2 explicitly excludes Chapter 6 — Simple Harmonic Motion, all sections, from the 2027 written-exam focus (printed page 14). SHM must therefore remain outside the 2027 Bagrut-core pathway and may be included only as labelled enrichment. The same circular distinguishes research-project mastery, for which the full course including SHM remains relevant.
+
+This verifies one explicit exclusion; it does **not** certify the complete positive 2027 curriculum or every subtopic boundary. See `docs/audits/2027_CURRICULUM_VERIFICATION_STATUS.md`.
+
+## Build and file status
+
+- The repository contains a reproducible GitHub Actions rebuild workflow and a build script.
+- The first recorded attempt failed before building because Ubuntu's runner did not provide the `fonts-lora` apt package.
+- The workflow was corrected to obtain Lora from the Google Fonts OFL source, instantiate regular and bold styles, install Asana Math, and preserve the Lora OFL licence in `assets/fonts/Lora-OFL.txt`.
+- A successful post-fix build has not yet been verified in this status record. Do not claim a current PDF preview or final PDF exists until the workflow completes and its manifest and outputs are checked.
 
 ## What is not complete
 
-- No question in the 142-item bank is automatically approved.
-- No complete independent solution set exists for the 142 candidates.
-- The 79 source diagrams have not all been inspected and mapped to question IDs.
-- The 10 conceptual prompts and 20 extreme candidates are not all fully solved and approved.
-- Official Israeli Bagrut coverage has not been certified against the current Ministry curriculum and primary papers.
-- The current LaTeX entry point is a scaffold, not the full workbook.
-- No final PDF has passed page-by-page visual inspection, font embedding checks, solution matching, and mathematical sign-off.
-- No release tag is permitted while any of these blockers remain.
+- 105 human-authored candidates still need individual audit.
+- The 37 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
+- The 79 figure dependencies are not all mapped or approved; 77 source-figure tasks are blocked.
+- The 10 conceptual prompts and 20 extreme challenge candidates are not fully audited.
+- Legacy questions/answers have not all been checked for errors, missing data, duplicates or curriculum fit.
+- Current positive 2027 curriculum scope, precise 036361 boundaries, official exam provenance and topic weighting are not fully certified.
+- The build script currently creates a consolidated working edition and an answer-check companion; it is not yet a full uniform re-typeset manuscript and the companion compact key is not a complete set of worked solutions.
+- No final PDF has passed page-by-page inspection, font-embedding checks, question-solution matching and mathematical sign-off.
 
 ## Next production sequence
 
-1. Inspect and extract the actual source PDFs and diagram ZIP.
-2. Reconcile the 142 problem bank against the rough-draft compilation; detect duplicates and missing statements.
-3. Verify the current five-unit mechanics syllabus and identify the core / advanced-extension boundary.
-4. Audit each question for physical correctness, mathematical correctness, clarity, unique value, source integrity, diagram sufficiency, and difficulty.
-5. Independently solve every retained question; record numerical checks and units.
-6. Add introductory problems at the beginning of every chapter, then build the difficulty curve.
-7. Draw or import only rights-cleared, problem-matched diagrams; keep them compact and consistent.
-8. Typeset chapter questions and compact worked solutions in the Volume I design system.
-9. Render every page, inspect contact sheets and full-size pages, correct defects, and repeat.
-10. Publish a release only when all gates pass.
+1. Confirm successful build after the font-workflow repair; inspect manifest, split PDFs, sizes, A4 dimensions and font embedding.
+2. Complete batch-by-batch review of all 142 source candidates, preserving every disposition and calculation trail.
+3. Retrieve source solutions, compare independently, and prepare full worked solutions for retained/reconstructed candidates.
+4. Audit the 20 challenge candidates and 10 conceptual prompts.
+5. Finish the positive 2027 curriculum matrix and provenance map for authentic Bagrut materials.
+6. Recover missing source graphs, create permission-safe original diagrams and map each diagram to a stable question ID.
+7. Create the actual chapter manuscript with introductory exercises in every section and progressive difficulty.
+8. Fully typeset all material in the 471 Volume I visual identity; render and inspect each page.
+9. Issue a release only after zero critical content, solution, rights, curriculum and layout defects remain.
 
 ## Release rule
 
-A successful compile, a high question count, or an uploaded ZIP is not evidence of a finished workbook. The final PDF must have zero unresolved critical defects and a transparent QA report. Keep the latest preview separate from the release directory.
+A successful compile, a high question count, a source archive or a draft PDF is not a quality certificate. Do not merge, tag or label a final release until every retained problem and solution is independently checked, all figures are rights-cleared and physically accurate, the 2027 exam scope is correctly represented, fonts are embedded, and every page has been visually inspected.
