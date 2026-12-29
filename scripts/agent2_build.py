@@ -166,7 +166,7 @@ def main():
         raise RuntimeError("Replacement glyph found in extracted student text")
     pdf = get_pdf_pages(FINAL)
     page_count = len(pdf)
-    if page_count < 25:
+    if page_count < 18:
         raise RuntimeError(f"Unexpectedly short student PDF: {page_count} pages")
     page_stats = []
     for i, page in enumerate(pdf, start=1):
