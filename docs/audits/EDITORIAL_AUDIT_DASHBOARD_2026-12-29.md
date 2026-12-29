@@ -7,7 +7,7 @@
 
 | Source collection | Inventory | Screened | Remaining | Current status |
 |---|---:|---:|---:|---|
-| Human-authored mechanics bank | 142 | 37 | 105 | Batches 01–03 screened; source-solution and rights checks remain open |
+| Human-authored mechanics bank | 142 | 43 | 99 | Batches 01–04 screened; source-solution and rights checks remain open |
 | Figure-dependent candidates in that bank | 79 | — | — | Exact question mapping, source-figure recovery and permission-safe redraws required |
 | Extra challenge candidates | 20 | 0 | 20 | Editorial notes received; full individual audit not yet started |
 | Conceptual questions | 10 | 0 | 10 | Correction notes received; full review not yet started |
@@ -18,11 +18,11 @@
 
 | Disposition | Count |
 |---|---:|
-| KEEP candidates | 18 |
-| IMPROVE | 11 |
+| KEEP candidates | 23 |
+| IMPROVE | 12 |
 | RECONSTRUCT / BLOCKED | 6 |
 | REJECT | 2 |
-| PENDING | 105 |
+| PENDING | 99 |
 | **Total** | **142** |
 
 KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
@@ -32,9 +32,10 @@ KEEP is not final acceptance. Every retained candidate still needs rights review
 - Batch 01: FF-01–FF-09 and A-1–A-9 (18 candidates).
 - Batch 02: B-1–B-9 (9 candidates).
 - Batch 03: C-1–C-2, D-1–D-5 and E-1–E-3 (10 candidates).
-- Total: 37 individually screened candidates.
+- Batch 04: F-1–F-3 and G-1–G-3 (6 candidates).
+- Total: 43 individually screened candidates.
 
-Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. Missing source graphs are marked blocked; no data are fabricated.
+Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. In F-2, average speed is underdetermined unless the three-stage path is explicitly defined. Missing source graphs are marked blocked; no data are fabricated.
 
 ## 2027 curriculum evidence
 
