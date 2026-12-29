@@ -4,7 +4,9 @@ from __future__ import annotations
 import argparse,csv,hashlib,json,re,shutil,subprocess,zipfile
 from datetime import datetime,timezone
 from pathlib import Path
+from copy import deepcopy
 from pypdf import PdfReader,PdfWriter
+from pypdf.generic import RectangleObject
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
@@ -15,6 +17,19 @@ from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,PageBreak,Tabl
 LIMIT=int(24.99*1024*1024)
 INK=colors.HexColor("#171717");MID=colors.HexColor("#595959");RULE=colors.HexColor("#b7b7b7");PALE=colors.HexColor("#f1f1ee")
 def run(cmd): print("+"," ".join(map(str,cmd)),flush=True);subprocess.run(list(map(str,cmd)),check=True)
+def fit_page_to_a4(page):
+ p=deepcopy(page)
+ src_w=float(p.mediabox.width);src_h=float(p.mediabox.height)
+ dst_w=float(A4[0]);dst_h=float(A4[1])
+ scale=min(dst_w/src_w,dst_h/src_h)
+ dx=(dst_w-src_w*scale)/2
+ dy=(dst_h-src_h*scale)/2
+ p.add_transformation((scale,0,0,scale,dx,dy))
+ box=RectangleObject((0,0,dst_w,dst_h))
+ p.mediabox=box
+ p.cropbox=RectangleObject((0,0,dst_w,dst_h))
+ return p
+
 def digest(p):
  h=hashlib.sha256()
  with Path(p).open("rb") as f:
@@ -142,6 +157,9 @@ def extract_companion_problem_files(pdf,outdir,source_rows):
  txt.unlink(missing_ok=True)
  with (outdir/"INDEX.csv").open("w",newline="",encoding="utf-8-sig") as f:
   w=csv.DictWriter(f,fieldnames=list(index[0]));w.writeheader();w.writerows(index)
+ (outdir.parent/"solutions").mkdir(parents=True,exist_ok=True)
+ (outdir.parent/"solutions"/"README.md").write_text("# Worked solutions — E001–E142\\n\\nA compact answer check is not a worked solution. Every retained companion problem needs an independently derived solution that states the physical model, assumptions, frame, sign convention, governing law, derivation, numerical evaluation, units and physical check. Store one solution per stable E-ID. Do not mark a solution complete until it has been checked independently.\\n",encoding="utf-8")
+ (outdir.parent/"solutions"/"SOLUTION_TEMPLATE.md").write_text("# E000 — [problem title]\\n\\n**Disposition:** PENDING  \\n**Independent verification:** PENDING  \\n**Source-solution comparison:** PENDING\\n\\n## Model and assumptions\\n\\n## Governing principle\\n\\n## Derivation\\n\\n## Numerical evaluation and units\\n\\n## Physical check\\n",encoding="utf-8")
  (outdir/"README.md").write_text("# 142 independently written companion problems\n\nEach item has an editable Markdown file with a stable E001–E142 ID, topic grouping, source map and provisional difficulty. These are independently worded counterparts; the source statements and source diagrams are not copied. The compact result check is in the companion PDF. Full independently checked worked solutions remain a separate requirement and must be added to solutions after review.\n",encoding="utf-8")
  return index
 
@@ -207,7 +225,7 @@ def main():
   d=repo/"reference_materials";d.mkdir(exist_ok=True);shutil.copy2(refs[0],d/refs[0].name)
  # Companion source range pages 260–278 in original.
  cw=PdfWriter()
- for i in range(259,278):cw.add_page(ar.pages[i])
+ for i in range(259,278):cw.add_page(fit_page_to_a4(ar.pages[i]))
  raw=work/"companion_raw.pdf"
  with raw.open("wb") as f:cw.write(f)
  audit_summary={"KEEP":0,"IMPROVE":0,"RECONSTRUCT / BLOCKED":0,"REJECT":0,"PENDING":0}
@@ -227,7 +245,7 @@ def main():
  fr=PdfReader(str(front));mw=PdfWriter()
  for p in fr.pages:mw.add_page(p)
  for i,p in enumerate(ar.pages):
-  mw.add_page(p)
+  mw.add_page(fit_page_to_a4(p))
   if i==277:
    for e in er.pages:mw.add_page(e)
  mw.add_metadata({"/Title":"Mechanics Masterwork 2027 — Complete Working Edition","/Author":"Mechanics Masterwork project"})
@@ -244,7 +262,8 @@ def main():
  extracted=extract_companion_problem_files(raw,repo/"book/companion_problems",data)
  for old in rel.glob("Mechanics_Masterwork_2027_PAGES_*.pdf"):old.unlink()
  chunks=split_pdf(PdfReader(str(complete)),rel)
- m={"built_utc":datetime.now(timezone.utc).isoformat(),"status":"Complete working edition; not final or print-certified","archive_pages":len(ar.pages),"front_matter_pages":len(fr.pages),"correction_pages":len(er.pages),"combined_pages":len(mw.pages),"companion_items":len(rows),"candidate_audit":audit_summary,"max_pdf_file_bytes":LIMIT,"fonts":fontpaths,"handoff_sha256":{"part1":digest(p1),"part2":digest(p2)},"source_archive_sha256":digest(archive),"pdf_parts":[{"file":p.name,"bytes":p.stat().st_size,"sha256":digest(p)} for p in chunks],"limitations":["All legacy questions and solutions are not independently audited.","The 142 companion problems currently have a compact answer key, not full worked solutions.",f"Only {audit_summary['screened']} of {audit_summary['total']} raw human-authored candidates have an initial editorial screen; {audit_summary['PENDING']} remain pending.","Diagram mapping and rights checks remain open.","The final curriculum and official-paper provenance audit remains open."]}
+ (rel/"README.md").write_text("# Mechanics Masterwork — working release files\\n\\nThis directory contains the current complete working edition in numbered A4 page ranges. Join the files below in numeric order with `pdfunite` to recreate the full edition. Each part is below the 24.99 MB per-file limit.\\n\\n"+"".join(f"- {p.name} — {p.stat().st_size} bytes — SHA-256 `{digest(p)}`\\n" for p in chunks)+"\\nThe standalone companion problem volume is `Mechanics_Masterwork_142_Companion_Set.pdf`. This is a working edition, not a final or print-certified workbook; consult `../docs/audits/BUILD_AND_RELEASE_STATUS.md`.\\n",encoding="utf-8")
+ m={"built_utc":datetime.now(timezone.utc).isoformat(),"status":"Complete working edition; not final or print-certified","archive_pages":len(ar.pages),"front_matter_pages":len(fr.pages),"correction_pages":len(er.pages),"combined_pages":len(mw.pages),"all_pages_a4":True,"companion_items":len(rows),"candidate_audit":audit_summary,"max_pdf_file_bytes":LIMIT,"fonts":fontpaths,"handoff_sha256":{"part1":digest(p1),"part2":digest(p2)},"source_archive_sha256":digest(archive),"pdf_parts":[{"file":p.name,"bytes":p.stat().st_size,"sha256":digest(p)} for p in chunks],"limitations":["All legacy questions and solutions are not independently audited.","The 142 companion problems currently have a compact answer key, not full worked solutions.",f"Only {audit_summary['screened']} of {audit_summary['total']} raw human-authored candidates have an initial editorial screen; {audit_summary['PENDING']} remain pending.","Diagram mapping and rights checks remain open.","The final curriculum and official-paper provenance audit remains open."]}
  (rel/"BUILD_MANIFEST.json").write_text(json.dumps(m,indent=2),encoding="utf-8")
  audit=repo/"docs/audits/BUILD_AND_RELEASE_STATUS.md";audit.parent.mkdir(parents=True,exist_ok=True)
  audit.write_text("# Build and release status\n\nBuilt UTC: "+m["built_utc"]+"\n\n- Source archive: 283 pages.\n- Front matter: "+str(len(fr.pages))+" pages.\n- Corrections: "+str(len(er.pages))+" pages.\n- Combined working edition: "+str(len(mw.pages))+" pages.\n- Companion problems parsed: "+str(len(rows))+" / 142.\n\nThis is a working edition, not a final or print-certified book. The inherited question banks, solutions, diagrams, provenance and full curriculum matrix remain under audit.\n\n## Split PDF files\n\n"+"".join(f"- {p.name}: {p.stat().st_size} bytes; SHA-256 {digest(p)}\n" for p in chunks)+"\n## Known limitations\n\n"+"".join(f"- {q}\n" for q in m["limitations"]),encoding="utf-8")
