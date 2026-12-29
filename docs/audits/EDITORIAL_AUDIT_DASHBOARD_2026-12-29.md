@@ -1,50 +1,63 @@
 # Mechanics Masterwork — editorial audit dashboard
 
 **Last updated:** 2026-12-29  
-**Status:** Intake verified; candidate audit active; no release approval.
+**Status:** Handoff verified; source audit active; no final release approval.
 
 ## Source-bank progress
 
 | Source collection | Inventory | Screened | Remaining | Current status |
 |---|---:|---:|---:|---|
-| Human-authored mechanics bank | 142 | 27 | 115 | Batch 01 and Batch 02 screened; source-solution/rights checks still open |
-| Figure-dependent candidates in that bank | 79 | — | — | Must be mapped to original figures or reconstructed with permission-safe original diagrams |
+| Human-authored mechanics bank | 142 | 37 | 105 | Batches 01–03 screened; source-solution and rights checks remain open |
+| Figure-dependent candidates in that bank | 79 | — | — | Exact question mapping, source-figure recovery and permission-safe redraws required |
 | Extra challenge candidates | 20 | 0 | 20 | Editorial notes received; full individual audit not yet started |
 | Conceptual questions | 10 | 0 | 10 | Correction notes received; full review not yet started |
 | Proposed 2024 Bagrut-style items | 6 | 6 numerical checks | 0 initial calculation checks | Topic-level mapping verified; all six are original practice, not official reproductions |
-| Legacy consolidated archive | 283 pages | Partial intake | — | Not a final book; counts and duplicate clusters still require audit |
+| Legacy consolidated archive | 283 pages | Partial intake | — | Not a final book; duplicates, answer correctness and diagram placements still require audit |
 
-## Human-authored bank — first 27 preliminary dispositions
+## Human-authored bank — current preliminary dispositions
 
 | Disposition | Count |
 |---|---:|
-| KEEP as a content candidate | 11 |
-| IMPROVE | 10 |
-| RECONSTRUCT / BLOCKED | 4 |
+| KEEP candidates | 18 |
+| IMPROVE | 11 |
+| RECONSTRUCT / BLOCKED | 6 |
 | REJECT | 2 |
-| **Total screened** | **27** |
+| PENDING | 105 |
+| **Total** | **142** |
 
-**Important:** KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
+KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
+
+## Audit batches
+
+- Batch 01: FF-01–FF-09 and A-1–A-9 (18 candidates).
+- Batch 02: B-1–B-9 (9 candidates).
+- Batch 03: C-1–C-2, D-1–D-5 and E-1–E-3 (10 candidates).
+- Total: 37 individually screened candidates.
+
+Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. Missing source graphs are marked blocked; no data are fabricated.
 
 ## Diagram progress
 
 - Diagram package completion log: 91 tasks.
 - Marked finished: 14 files (8 PNG, 6 SVG).
 - Marked blocked: 77 tasks awaiting source figures.
-- Inkscape renders the SVG files correctly; use it for the reference inspection pipeline.
-- None of the 14 finished files is yet approved for a final question: question mapping, geometry/force/label checks, rights and A4 print-size legibility remain mandatory.
+- SVG assets have been rendered with Inkscape for visual inspection.
+- None is automatically approved for a final problem: question-ID mapping, geometry/force/label checks, rights and A4 print-size legibility remain mandatory.
 
 ## Production blockers
 
-1. 2027 Ministry scope matrix still needs final official-cycle verification.
-2. Lora font binary is not present in the build environment; the reference PDF embeds Lora and Asana Math.
-3. Source website requires prior written consent for reproducing/retransmitting its content. Do not publish exact wording or figures without clearance; create genuinely original problems/diagrams instead.
-4. Recover missing graphs/figures for blocked candidates before reconstruction.
-5. Compare source-solution PDFs against independent solutions; the current batch numerical checks use (g=10\,m/s^2), while the first source solution inspected (FF-01) uses (g=9.8\,m/s^2).
+1. Complete official 2027 topic/subtopic verification and exam-paper mapping.
+2. Independently compare source solutions for every promising candidate and write complete worked solutions.
+3. Resolve third-party wording and diagram permissions; the human-source material remains a candidate reference, not permission to republish.
+4. Recover missing graphs and diagrams for blocked candidates.
+5. Inspect every inherited page, question, equation and answer for duplicates, errors and missing assumptions.
+6. Complete a unified typeset rebuild matching 471 Volume I. The automated build is a reproducible consolidated working edition, not the final redesign.
 
-## Current branch
+## Build and repository
 
 Working branch: `workbook/2027-masterwork-rebuild`  
 Draft PR: https://github.com/gatsamcdan86-boop/ai-physics-work-book/pull/1
 
-The PR remains a draft and is not merged into `main`. Keep all ongoing production work on the dedicated branch until the content and QA gates are met.
+Build workflow: `.github/workflows/rebuild-masterwork.yml`. It reads the immutable source files from `main`, verifies both handoff ZIPs, reassembles the source pages, generates the working edition, splits PDFs below 24.99 MiB, writes file checksums and commits generated files back to this branch.
+
+Do not force-reset either main or the working branch. Keep the PR draft until all release gates pass.
