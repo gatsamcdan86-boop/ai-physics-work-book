@@ -66,6 +66,6 @@ These are preliminary editorial dispositions only. No item is finally approved u
 
 1. Retrieve the original source solution PDFs for FF-01–FF-09 and A-1–A-9 where available; independently compare each method and numerical result.
 2. Recover source figures for A-2 and A-3.
-3. Confirm whether the source's intended convention is (g=9.8) or (10\,m/s^2); the checks in this batch deliberately use the proposed Bagrut convention (g=10\,m/s^2).
+3. The FF-01 source-solution PDF has been opened: it explicitly assumes purely vertical motion, negligible air resistance, and uses g=9.8 m/s². This differs from the proposed Bagrut-facing workbook convention g=10 m/s². Keep the two result sets distinct and re-solve under the book's declared convention; the source-solution comparison is still incomplete.
 4. Resolve rights before publishing any verbatim wording or source diagram. The source website's disclaimer requires prior written consent for reproduction, distribution or republication.
 5. Decide whether A-6/A-7 become one linked two-part problem.
