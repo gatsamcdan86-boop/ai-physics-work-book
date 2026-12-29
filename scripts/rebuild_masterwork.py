@@ -127,7 +127,7 @@ def main():
     z=out/q.relative_to(dx);z.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(q,z)
   shutil.copy2(dz,out/"AI_Diagram_Package_Sorted_SOURCE.zip")
   (repo/"assets/diagrams/README.md").write_text("# Diagram source quarantine\n\nThe supplied completion log records 91 tasks: 14 marked complete and 77 blocked. Each image remains quarantined until mapped to an exact question, checked geometrically and physically, inspected at print size and cleared for redistribution. Repository presence does not establish rights.\n",encoding="utf-8")
- segs=segments(h1,h2);archive=repo/"source_materials/Mechanics_Masterwork_283_PAGE_SOURCE_ARCHIVE.pdf";run(["pdfunite",*segs,str(archive)])
+ segs=segments(h1,h2);archive=work/"Mechanics_Masterwork_283_PAGE_SOURCE_ARCHIVE.pdf";run(["pdfunite",*segs,str(archive)])
  ar=PdfReader(str(archive))
  if len(ar.pages)!=283:raise RuntimeError(f"Expected 283 archive pages, got {len(ar.pages)}")
  refs=list(h1.rglob("471_Masterwork_2027_Print_Edition.pdf"))
