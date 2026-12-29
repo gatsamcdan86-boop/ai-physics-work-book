@@ -10,7 +10,8 @@ This repository is the working production workspace for the user's Mechanics Mas
 - The 283-page legacy archive has been reassembled for review.
 - The 142-problem human-authored source bank is preserved in the handoff; 79 candidates have source-figure dependencies.
 - The GitHub diagram package has been retrieved: 14 files are marked finished, while 77 of 91 diagram tasks remain blocked.
-- Initial intake findings and a question-curation template are in `docs/audits/` and `audits/`.
+- Initial intake findings, the first 27 candidate reviews, curriculum status, and a live editorial dashboard are in `docs/audits/`.
+- First 27 human-authored candidates: 11 KEEP candidates, 10 IMPROVE, 4 RECONSTRUCT/BLOCKED, 2 REJECT. None is final-approved.
 - No candidate is automatically accepted, and no old answer key is considered audited.
 
 ## Locked editorial standard
