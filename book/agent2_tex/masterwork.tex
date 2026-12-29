@@ -4,7 +4,16 @@
 \usepackage{fontspec}
 \usepackage{mathtools}
 \usepackage{unicode-math}
-\setmainfont{Lora}[BoldFont={Lora Bold}]
+\setmainfont{Lora}[
+  Path=/home/runner/.local/share/fonts/lora/,
+  Extension=.ttf,
+  UprightFont=Lora-Regular,
+  BoldFont=Lora-Bold,
+  ItalicFont=Lora-Regular,
+  ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont=Lora-Bold,
+  BoldItalicFeatures={FakeSlant=0.20}
+]
 \setmathfont{Asana Math}
 \usepackage{microtype}
 \usepackage{xcolor}
