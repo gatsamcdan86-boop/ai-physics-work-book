@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-29T15:29:18.426891+00:00",
+  "built_utc": "2026-12-29T15:31:42.772208+00:00",
   "status": "Complete working edition; not final or print-certified",
   "archive_pages": 283,
   "front_matter_pages": 6,
@@ -26,12 +26,12 @@
     "part1": "0fcdf3ae18525e87d9b68d4a02fd690b15161f41c174aa8e448bfaad677a61a6",
     "part2": "823a2fdc9a026a66264d8c34fd60ff5950bce4e84863cdae20a306ebf1c8fd67"
   },
-  "source_archive_sha256": "be58edd6f73f39d43c1d57f2e51ca9fd7579c9181045509848ad89eb19722489",
+  "source_archive_sha256": "c1728048bc43950650c766c56bcd02dc524d40df3e7c34fe69dec98598c78631",
   "pdf_parts": [
     {
       "file": "Mechanics_Masterwork_2027_PAGES_001-080.pdf",
-      "bytes": 18709229,
-      "sha256": "56fd72b2217184d2aed1919c367f6eb4e202e6d2acd7d7ffc662a9815386bd39"
+      "bytes": 18709230,
+      "sha256": "30fa04c328c222d6ed5aace5895e26e6ff4abf2a372d6ae5eb233ddcbad18708"
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_081-160.pdf",
@@ -45,8 +45,8 @@
     },
     {
       "file": "Mechanics_Masterwork_2027_PAGES_241-291.pdf",
-      "bytes": 679663,
-      "sha256": "48704546dab88826704c9e8f3e75f62e9ecdd2d7036a77410a7f611e53e30fa8"
+      "bytes": 679664,
+      "sha256": "8740c2de085eefa587ed3a1e9efb8ce17dce878b43c19eb19e194b735d13355e"
     }
   ],
   "limitations": [
