@@ -41,7 +41,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y \
             texlive-xetex texlive-latex-extra texlive-fonts-recommended \
-            fonts-oflb-asana-math fonts-dejavu-core fonttools poppler-utils \
+            fonts-oflb-asana-math fonts-dejavu-core python3-fonttools poppler-utils \
             python3-venv curl
           fc-cache -f
           fc-match "Asana Math"
