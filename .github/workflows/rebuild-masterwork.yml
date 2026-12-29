@@ -100,7 +100,7 @@ jobs:
             echo 'A committed project file exceeds 24.99 MiB'
             exit 1
           fi
-          .venv/bin/python - <<'PY'
+          python3 - <<'PY'
           import csv
           from pathlib import Path
           root=Path("book/companion_problems")
