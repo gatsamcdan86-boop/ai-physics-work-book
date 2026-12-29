@@ -1,13 +1,13 @@
 # Mechanics Masterwork — editorial audit dashboard
 
 **Last updated:** 2026-12-29  
-**Status:** Handoff verified; 68/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
+**Status:** Handoff verified; 77/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
 
 ## Source-bank progress
 
 | Source collection | Inventory | Screened | Remaining | Current status |
 |---|---:|---:|---:|---|
-| Human-authored mechanics bank | 142 | 68 | 74 | Batches 01–07 screened; source-solution and rights checks remain open |
+| Human-authored mechanics bank | 142 | 77 | 65 | Batches 01–08 screened; source-solution and rights checks remain open |
 | Figure-dependent candidates in that bank | 79 | — | — | Exact question mapping, source-figure recovery and permission-safe redraws required |
 | Extra challenge candidates | 20 | 0 | 20 | Editorial notes received; full individual audit not yet started |
 | Conceptual questions | 10 | 0 | 10 | Correction notes received; full review not yet started |
@@ -18,11 +18,11 @@
 
 | Disposition | Count |
 |---|---:|
-| KEEP candidates | 39 |
-| IMPROVE | 15 |
-| RECONSTRUCT / BLOCKED | 12 |
+| KEEP candidates | 42 |
+| IMPROVE | 18 |
+| RECONSTRUCT / BLOCKED | 15 |
 | REJECT | 2 |
-| PENDING | 74 |
+| PENDING | 65 |
 | **Total** | **142** |
 
 KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
@@ -36,6 +36,7 @@ KEEP is not final acceptance. Every retained candidate still needs rights review
 - Batch 05: J-1–J-3 and K-1–K-5 (8 candidates).
 - Batch 06: H-1–H-11 projectile-motion bank (11 candidates).
 - Batch 07: I-1–I-6 uniform circular-motion bank (6 candidates).
+- Batch 08: L-1–L-9 Newton's-laws bank (9 candidates).
 - Total: 43 individually screened candidates.
 
 Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. In F-2, average speed is underdetermined unless the three-stage path is explicitly defined. Missing source graphs are marked blocked; no data are fabricated.
@@ -59,6 +60,7 @@ Calculus-dependent exercises are held outside the confirmed Bagrut core until th
 1. Complete the positive 2027 topic/subtopic matrix and official-paper mapping; the SHM exclusion itself is now verified.
 2. For projectile motion, recover/reconstruct blocked source figures, replace H-8 with a safe non-human abstract model or reject it, and verify the H-10 slope geometry.
 3. Keep I-6 out of the practical question set; only a safe abstract circular-motion simulation may be reconstructed.
+4. Recover the three missing Newton's-law diagrams for L-1, L-4 and L-8 or replace those prompts with fully specified vector data.
 2. Independently compare source solutions for every promising candidate and write complete worked solutions.
 3. Resolve third-party wording and diagram permissions; the human-source material remains a candidate reference, not permission to republish.
 4. Recover missing graphs and diagrams for blocked candidates.
