@@ -99,6 +99,12 @@ def register(pdf,out):
  return rows
 def extract_companion_problem_files(pdf,outdir,source_rows):
  outdir.mkdir(parents=True,exist_ok=True)
+ # Remove only previously generated E### manuscripts so rerouting never leaves stale duplicates.
+ for stale in outdir.rglob("E[0-9][0-9][0-9].md"):
+  stale.unlink()
+ for folder in sorted((p for p in outdir.rglob("*") if p.is_dir()),key=lambda p:len(p.parts),reverse=True):
+  try:folder.rmdir()
+  except OSError:pass
  txt=outdir/"_companion_parse.txt"
  run(["pdftotext","-layout",str(pdf),str(txt)])
  lines=txt.read_text(errors="replace").splitlines()
