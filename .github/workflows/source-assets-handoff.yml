@@ -20,17 +20,19 @@ jobs:
       - name: Verify and unpack both handoff archives
         run: |
           set -euo pipefail
-          mkdir -p handoff/part-1 handoff/part-2
+          mkdir -p handoff/part-1 handoff/part-2 handoff/diagram-source
           unzip -t Mechanics_Masterwork_AI_Handoff_PART_1_of_2.zip
           unzip -t Mechanics_Masterwork_AI_Handoff_PART_2_of_2.zip
           unzip -q Mechanics_Masterwork_AI_Handoff_PART_1_of_2.zip -d handoff/part-1
           unzip -q Mechanics_Masterwork_AI_Handoff_PART_2_of_2.zip -d handoff/part-2
+          cp AI_Diagram_Package_Sorted.zip handoff/diagram-source/
+          sha256sum handoff/diagram-source/AI_Diagram_Package_Sorted.zip > handoff/diagram-source/SHA256SUMS.txt
           find handoff -type f -printf '%P\t%s bytes\n' | sort > handoff/CONTENTS_MANIFEST.txt
-          find handoff -type f -print0 | sort -z | xargs -0 sha256sum > handoff/SHA256SUMS.txt
+          find handoff -type f -print0 | sort -z | xargs -0 sha256sum > handoff/SHA256SUMS_ALL.txt
           echo "Extracted files: $(find handoff -type f | wc -l)"
           du -sh handoff
 
-      - name: Upload unpacked handoff for inspection
+      - name: Upload unpacked handoff and diagram source for inspection
         uses: actions/upload-artifact@v4
         with:
           name: mechanics-masterwork-handoff-unpacked
