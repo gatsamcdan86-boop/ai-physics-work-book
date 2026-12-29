@@ -8,7 +8,7 @@
 | Input | Verified fact | Use |
 |---|---|---|
 | Human-authored mechanics bank | 142 unique source IDs; 79 figure-dependent records | Primary candidate pool; no automatic acceptance |
-| Candidate audit | 106 of 142 individually screened across batches 01–12; 36 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
+| Candidate audit | 113 of 142 individually screened across batches 01–13; 29 remain pending | Preliminary only; source-solution comparison, rights review and final approval remain open |
 | Supplementary conceptual set | 10 prompts recovered | Requires individual scientific edits and solution checks |
 | Extra challenge list | 20 candidates recovered | Separate advanced screen pending |
 | Legacy consolidated archive | 283-page source archive reconstructed in the handoff; inherited archive describes 829 prompts | Legacy source material only; complete duplicate and correctness audit pending |
@@ -25,14 +25,14 @@ Current preliminary dispositions:
 
 | Preliminary disposition | Count |
 |---|---:|
-| KEEP candidates | 42 |
-| IMPROVE | 18 |
-| RECONSTRUCT / BLOCKED | 44 |
+| KEEP candidates | 44 |
+| IMPROVE | 20 |
+| RECONSTRUCT / BLOCKED | 47 |
 | REJECT | 2 |
-| PENDING | 36 |
+| PENDING | 29 |
 | **Total** | **142** |
 
-A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first twelve batch reports document all 106 initial checks. All six rotation/rolling/torque candidates are blocked because their pulley, belt, spool or incline geometries are contained in missing source figures. All seven circular-dynamics candidates are blocked because their string, support-point or rim geometry is only shown in missing source diagrams. All nine friction-system candidates are blocked because the missing figures define essential contact and direction geometry. All seven pulley-system candidates are blocked because their essential source topology diagrams are missing. Three Newton's-law candidates are blocked by missing source diagrams (L-1, L-4, L-8). I-6 is held for safety reconstruction; it will not retain practical tether-car operation or wheel-speed calculations. H-8 is held for safety reconstruction; H-1, H-3 and H-11 require missing source geometry. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
+A KEEP label means only that the problem is a promising content candidate after an initial screen. It is not final approval, rights permission, or evidence that its source solution has been compared. The first thirteen batch reports document all 113 initial checks. Q-3 is flagged for a quasi-static/dynamic contradiction; Q-5 needs a defined height datum; Q-4/Q-6/Q-7 remain diagram-blocked. All six rotation/rolling/torque candidates are blocked because their pulley, belt, spool or incline geometries are contained in missing source figures. All seven circular-dynamics candidates are blocked because their string, support-point or rim geometry is only shown in missing source diagrams. All nine friction-system candidates are blocked because the missing figures define essential contact and direction geometry. All seven pulley-system candidates are blocked because their essential source topology diagrams are missing. Three Newton's-law candidates are blocked by missing source diagrams (L-1, L-4, L-8). I-6 is held for safety reconstruction; it will not retain practical tether-car operation or wheel-speed calculations. H-8 is held for safety reconstruction; H-1, H-3 and H-11 require missing source geometry. F-2's average-speed request is explicitly flagged as underdetermined unless the route is specified.
 
 ## Curriculum verification
 
@@ -49,8 +49,8 @@ This verifies one explicit exclusion; it does **not** certify the complete posit
 
 ## What is not complete
 
-- 36 human-authored candidates still need individual audit.
-- The 106 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
+- 29 human-authored candidates still need individual audit.
+- The 113 preliminary candidates still require comparison to source solutions, permissions/rights decisions, original wording, full independent worked solutions and final editorial approval.
 - The 79 figure dependencies are not all mapped or approved; 77 source-figure tasks are blocked.
 - The 10 conceptual prompts and 20 extreme challenge candidates are not fully audited.
 - Legacy questions/answers have not all been checked for errors, missing data, duplicates or curriculum fit.
