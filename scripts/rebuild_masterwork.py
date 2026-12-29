@@ -16,9 +16,9 @@ from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,PageBreak,Tabl
 LIMIT=int(24.99*1024*1024)
 INK=colors.HexColor("#171717");MID=colors.HexColor("#595959");RULE=colors.HexColor("#b7b7b7");PALE=colors.HexColor("#f1f1ee")
 def run(cmd): print("+"," ".join(map(str,cmd)),flush=True);subprocess.run(list(map(str,cmd)),check=True)
-def fit_page_to_a4(page):
- # The page must already belong to a PdfWriter before pypdf permits content transformations.
- p=page
+def fit_page_to_a4(writer,page):
+ # Attach first; pypdf 7 only permits transformations on writer-owned pages.
+ p=writer.add_page(page)
  src_w=float(p.mediabox.width);src_h=float(p.mediabox.height)
  dst_w=float(A4[0]);dst_h=float(A4[1])
  scale=min(dst_w/src_w,dst_h/src_h)
