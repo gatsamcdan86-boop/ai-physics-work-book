@@ -1,0 +1,152 @@
+name: Agent 2 — complete Lora / Asana Math rebuild
+
+on:
+  push:
+    branches:
+      - agent2/lora-471-volume1-2-design
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent2-full-redesign
+  cancel-in-progress: true
+
+jobs:
+  build-agent2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out Agent 2 branch only
+        uses: actions/checkout@v4
+        with:
+          ref: agent2/lora-471-volume1-2-design
+          fetch-depth: 0
+
+      - name: Read-only checkout of 471 visual references from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: reference_snapshot
+          sparse-checkout: |
+            471_Masterwork_2027_Print_Edition.pdf
+            471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
+          sparse-checkout-cone-mode: false
+          fetch-depth: 1
+
+      - name: Install XeLaTeX, PDF QA tools and Asana Math
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y \
+            texlive-xetex texlive-latex-extra texlive-fonts-recommended \
+            fonts-oflb-asana-math fonts-dejavu-core fonttools poppler-utils \
+            python3-venv curl
+          fc-cache -f
+          fc-match "Asana Math"
+
+      - name: Install Lora from its OFL-licensed Google Fonts source
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/share/fonts/lora" assets/fonts
+          curl -L --fail --retry 3 \
+            "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt" \
+            -o assets/fonts/Lora-OFL.txt
+          curl -L --fail --retry 3 \
+            "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf" \
+            -o /tmp/Lora-Variable.ttf
+          python3 - <<'PY'
+          from fontTools.ttLib import TTFont
+          from fontTools.varLib.instancer import instantiateVariableFont
+          from pathlib import Path
+          source = TTFont("/tmp/Lora-Variable.ttf")
+          target = Path.home() / ".local/share/fonts/lora"
+          for weight, filename in ((400, "Lora-Regular.ttf"), (700, "Lora-Bold.ttf")):
+              instance = instantiateVariableFont(source, {"wght": weight}, inplace=False)
+              instance.save(target / filename)
+          PY
+          rm -f /tmp/Lora-Variable.ttf
+          fc-cache -f
+          fc-match Lora
+          fc-match "Asana Math"
+          fc-match Lora | grep -qi Lora
+          fc-match "Asana Math" | grep -qi Asana
+
+      - name: Install isolated Python QA dependencies
+        run: |
+          set -euo pipefail
+          python3 -m venv .agent2-venv
+          .agent2-venv/bin/pip install --upgrade pip
+          .agent2-venv/bin/pip install pymupdf pillow
+          .agent2-venv/bin/python -c "import fitz; from PIL import Image"
+
+      - name: Verify exact reference files and editable manuscript
+        run: |
+          set -euo pipefail
+          test -s reference_snapshot/471_Masterwork_2027_Print_Edition.pdf
+          test -s reference_snapshot/471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
+          test -s book/agent2_tex/masterwork.tex
+          test "$(find book/agent2_tex/chapters -maxdepth 1 -name 'ch*.tex' | wc -l)" -eq 8
+          pdfinfo reference_snapshot/471_Masterwork_2027_Print_Edition.pdf | grep -E "Pages:|Page size:"
+          pdfinfo reference_snapshot/471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf | grep -E "Pages:|Page size:"
+          grep -q '\\setmainfont{Lora}' book/agent2_tex/masterwork.tex
+          grep -q '\\setmathfont{Asana Math}' book/agent2_tex/masterwork.tex
+          if grep -R -nE 'pdfpages|\\includepdf|pdfunite|pypdf|PdfReader' book/agent2_tex scripts/agent2_build.py; then
+            echo "Student PDF source must not stitch or import PDF pages."
+            exit 1
+          fi
+
+      - name: Compile and render the complete student manuscript
+        run: |
+          set -euo pipefail
+          .agent2-venv/bin/python scripts/agent2_build.py
+
+      - name: Enforce upload size limit and validate outputs
+        run: |
+          set -euo pipefail
+          test -s release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf
+          test -s release-agent2/BUILD_MANIFEST.json
+          test -s release-agent2/BUILD_AND_QA.md
+          python3 - <<'PY'
+          from pathlib import Path
+          import sys
+          limit = int(24.99 * 1024 * 1024)
+          problems = []
+          for path in Path("release-agent2").rglob("*"):
+              if path.is_file():
+                  size = path.stat().st_size
+                  if size >= limit:
+                      problems.append((str(path), size))
+          if problems:
+              print("Files exceed the per-file upload limit:", problems)
+              sys.exit(1)
+          print("All Agent 2 release files pass the 24.99 MiB per-file limit.")
+          PY
+          pdfinfo release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf | grep -E "Pages:|Page size:"
+          pdffonts release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf
+
+      - name: Commit Agent 2 source, complete PDF and QA assets to Agent 2 branch only
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add book/agent2_tex docs/agent2 scripts/agent2_build.py assets/fonts/Lora-OFL.txt release-agent2
+          if git diff --cached --quiet; then
+            echo "No Agent 2 changes to commit."
+          else
+            git commit -m "build(agent2): commit complete re-typeset Lora and Asana Math workbook [skip ci]"
+            git push origin HEAD:agent2/lora-471-volume1-2-design
+          fi
+
+      - name: Upload the validated Agent 2 student PDF and visual QA as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mechanics-masterwork-agent2-complete-pdf-and-qa
+          path: |
+            release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf
+            release-agent2/BUILD_MANIFEST.json
+            release-agent2/BUILD_AND_QA.md
+            release-agent2/qa/*.jpg
+          if-no-files-found: error
+          retention-days: 30
