@@ -112,7 +112,7 @@ def extract_companion_problem_files(pdf,outdir,source_rows):
   body=[]
   for raw in lines[line_idx+1:end]:
    q=raw.strip()
-   if re.match(r"^(?:COMPACT\\s+)?(?:ANSWER CHECK|ANSWERS|ANSWER KEY|QUICK ANSWERS|SOLUTIONS)\\b",q,re.I):
+   if re.match(r"^(?:COMPACT\s+)?(?:ANSWER CHECK|ANSWERS|ANSWER KEY|QUICK ANSWERS|SOLUTIONS)\b",q,re.I):
     break
    if not q:body.append("");continue
    if q.upper().startswith("SOURCE MAP:"):
