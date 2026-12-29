@@ -1,13 +1,13 @@
 # Mechanics Masterwork — editorial audit dashboard
 
 **Last updated:** 2026-12-29  
-**Status:** Handoff verified; 118/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
+**Status:** Handoff verified; 126/142 source candidates screened; one explicit 2027 exam-focus exclusion verified; no final release approval.
 
 ## Source-bank progress
 
 | Source collection | Inventory | Screened | Remaining | Current status |
 |---|---:|---:|---:|---|
-| Human-authored mechanics bank | 142 | 118 | 24 | Batches 01–14 screened; source-solution and rights checks remain open |
+| Human-authored mechanics bank | 142 | 126 | 16 | Batches 01–15 screened; source-solution and rights checks remain open |
 | Figure-dependent candidates in that bank | 79 | — | — | Exact question mapping, source-figure recovery and permission-safe redraws required |
 | Extra challenge candidates | 20 | 0 | 20 | Editorial notes received; full individual audit not yet started |
 | Conceptual questions | 10 | 0 | 10 | Correction notes received; full review not yet started |
@@ -18,11 +18,11 @@
 
 | Disposition | Count |
 |---|---:|
-| KEEP candidates | 45 |
-| IMPROVE | 20 |
-| RECONSTRUCT / BLOCKED | 50 |
+| KEEP candidates | 50 |
+| IMPROVE | 22 |
+| RECONSTRUCT / BLOCKED | 51 |
 | REJECT | 3 |
-| PENDING | 24 |
+| PENDING | 16 |
 | **Total** | **142** |
 
 KEEP is not final acceptance. Every retained candidate still needs rights review, original wording/adaptation, source-solution comparison, independent solution sign-off and curriculum classification.
@@ -43,6 +43,7 @@ KEEP is not final acceptance. Every retained candidate still needs rights review
 - Batch 12: P-1–P-6 rotation, rolling and torque (6 candidates; all blocked by missing pulley/belt/spool/incline geometry).
 - Batch 13: Q-1–Q-7 work, energy and power (2 KEEP, 2 IMPROVE, 3 blocked).
 - Batch 14: R-1–R-5 conservation of mechanical energy (1 KEEP, 3 blocked, 1 REJECT).
+- Batch 15: S-1–S-8 systems of particles (5 KEEP, 2 IMPROVE, 1 blocked).
 - Total: 43 individually screened candidates.
 
 Calculus-dependent exercises are held outside the confirmed Bagrut core until the current official curriculum and permitted mathematical methods are checked. In F-2, average speed is underdetermined unless the three-stage path is explicitly defined. Missing source graphs are marked blocked; no data are fabricated.
@@ -73,6 +74,7 @@ Calculus-dependent exercises are held outside the confirmed Bagrut core until th
 8. Recover or reconstruct the six rotation/rolling figures (P-1–P-6), specifying effective radii, belt paths, incline angles and contact constraints.
 9. Resolve the Q-3 quasi-static/dynamic wording and Q-5 height datum; recover the missing Q-4/Q-6/Q-7 figures.
 10. Recover/reconstruct the R-1/R-3/R-4 geometry and reject R-5 unless a missing driving-energy mechanism is confirmed.
+11. Clarify S-3's vertical support model and S-5's leak momentum flux; reconstruct S-2's missing incline geometry.
 2. Independently compare source solutions for every promising candidate and write complete worked solutions.
 3. Resolve third-party wording and diagram permissions; the human-source material remains a candidate reference, not permission to republish.
 4. Recover missing graphs and diagrams for blocked candidates.
