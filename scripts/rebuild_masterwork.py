@@ -58,7 +58,7 @@ def frontmatter(path,audit_summary):
    w,h=A4;c.saveState();c.setStrokeColor(RULE);c.setLineWidth(.4);c.line(40*mm,h-17*mm,w-40*mm,h-17*mm);c.setFont("Lora",7);c.setFillColor(MID);c.drawString(40*mm,h-13.8*mm,"FIVE-UNIT PHYSICS / MECHANICS MASTERWORK");c.drawRightString(w-40*mm,h-13.8*mm,"2027 WORKING EDITION");c.line(40*mm,15*mm,w-40*mm,15*mm);c.drawCentredString(w/2,10*mm,str(doc.page));c.restoreState()
  story=[Spacer(1,34*mm),Paragraph("FIVE-UNIT PHYSICS",s["sm"]),Paragraph("MECHANICS<br/>MASTERWORK",s["title"]),Paragraph("A mastery-oriented working collection for classical mechanics",s["sub"]),Spacer(1,14*mm),Paragraph("Core mechanics  ·  Bagrut preparation  ·  Advanced problem solving",s["b"]),Spacer(1,92*mm),Paragraph("2027  /  COMPLETE WORKING EDITION",s["h2"]),Paragraph("Consolidated from the verified project handoff. Editorial and release audits remain active.",s["sm"]),PageBreak(),
  Paragraph("How to use this book",s["h1"]),Paragraph("For each problem: define the system, choose a reference frame, state the sign convention, draw the forces where relevant, select the physical principle, solve symbolically where possible, substitute values, and check units and limiting cases.",s["b"]),Paragraph("Make the physical model visible. Ask which forces are external, whether momentum is conserved for the selected system, whether non-conservative work is present, and what a graph's slope or signed area represents. A final number alone is not a complete solution.",s["b"]),Paragraph("Difficulty labels",s["h2"]),Paragraph('<font name="DejaVuSans">★</font> Basic  ·  <font name="DejaVuSans">★★</font> Standard  ·  <font name="DejaVuSans">★★★</font> Bagrut  ·  <font name="DejaVuSans">★★★★★</font> Extreme challenge. There is no four-star tier. Difficulty measures reasoning demand, not problem length.',s["b"]),PageBreak(),
- Paragraph("2027 examination focus and wider mastery",s["h1"]),Paragraph("The 2027 Physics Supervisor circular, Annex 2, excludes the entire Simple Harmonic Motion chapter from the 2027 written-exam focus. SHM in the preserved archive is optional enrichment, not part of the core 2027 exam pathway.",s["b"]),Paragraph("The core pathway is organized around kinematics, dynamics, two-dimensional and relative motion, circular motion and gravitation, mechanical energy, momentum and impulse. Advanced rotation, rolling, engineering mechanics, fluids and elasticity are clearly labelled extensions until their exact 2027 status is verified.",s["b"]),Paragraph("For the independently written companion set, use SI units and g = 10.0 m/s² unless the question states otherwise. Neglect air resistance and use ideal strings/pulleys only when stated. Keep source-solution conventions separate from Bagrut approximations.",s["b"]),Paragraph("Official circular: https://ptc.weizmann.ac.il/_Uploads/dbsAttachedFiles/Hozer_1_2027_Ver16.pdf",s["sm"]),PageBreak(),
+ Paragraph("2027 examination focus and wider mastery",s["h1"]),Paragraph("The 2027 Physics Supervisor circular (16 August 2026), Annex 2, printed page 14, excludes the entire Simple Harmonic Motion chapter from the 2027 written-exam focus. Keep SHM in separately labelled enrichment. The circular separately expects full-course mastery including SHM for final research projects.",s["b"]),Paragraph("The working core pathway is organized around kinematics, dynamics, two-dimensional and relative motion, circular motion and gravitation, mechanical energy, and momentum and impulse. This is a provisional topic-family structure; the complete positive 2027 subtopic matrix is still being verified. Advanced rotation, rolling, engineering mechanics, fluids and elasticity remain clearly labelled extensions unless official scope evidence confirms otherwise.",s["b"]),Paragraph("For the independently written companion set, use SI units and g = 10.0 m/s² unless the question states otherwise. Neglect air resistance and use ideal strings/pulleys only when stated. Keep source-solution conventions separate from Bagrut approximations.",s["b"]),Paragraph("Official circular: https://ptc.weizmann.ac.il/_Uploads/dbsAttachedFiles/Hozer_1_2027_Ver16.pdf",s["sm"]),PageBreak(),
  Paragraph("Structure and page map",s["h1"]),Paragraph("The original archive's internal page labels are preserved. Combined page ranges include this six-page front matter and the correction insert.",s["sm"])]
  rows=[[Paragraph("Pages",s["th"]),Paragraph("Collection",s["th"]),Paragraph("Editorial status",s["th"])],[Paragraph("7–197",s["td"]),Paragraph("Consolidated core archive",s["td"]),Paragraph("Legacy questions and solutions; individual audit open.",s["td"])],[Paragraph("198–226",s["td"]),Paragraph("Advanced mechanics, Part II",s["td"]),Paragraph("48 advanced problems and linked tasks.",s["td"])],[Paragraph("227–241",s["td"]),Paragraph("Integrated challenges",s["td"]),Paragraph("20 multi-stage challenges.",s["td"])],[Paragraph("242–265",s["td"]),Paragraph("Additional challenges",s["td"]),Paragraph("48 further challenges; audit open.",s["td"])],[Paragraph("266–284",s["td"]),Paragraph("142 original companion problems",s["td"]),Paragraph("Independent counterparts mapped to source-bank IDs.",s["td"])],[Paragraph("285–286",s["td"]),Paragraph("Companion corrections",s["td"]),Paragraph("Corrections and clarifications.",s["td"])],[Paragraph("287–291",s["td"]),Paragraph("Applied mechanics",s["td"]),Paragraph("11 applied mechanics problems.",s["td"])]]
  t=Table(rows,colWidths=[25*mm,48*mm,84*mm],repeatRows=1);t.setStyle(TableStyle([("VALIGN",(0,0),(-1,-1),"TOP"),("BACKGROUND",(0,0),(-1,0),PALE),("LINEBELOW",(0,0),(-1,0),.6,INK),("LINEBELOW",(0,1),(-1,-1),.3,RULE),("LEFTPADDING",(0,0),(-1,-1),4),("RIGHTPADDING",(0,0),(-1,-1),4),("TOPPADDING",(0,0),(-1,-1),4),("BOTTOMPADDING",(0,0),(-1,-1),4)]))
@@ -118,18 +118,25 @@ def extract_companion_problem_files(pdf,outdir,source_rows):
    if "FIVE-UNIT PHYSICS" in q or "MECHANICS MASTERWORK" in q or q.isdigit():continue
    body.append(q)
   while body and not body[-1]:body.pop()
-  source_id_match=re.search(r"(?<![A-Z0-9])(?:FF|[A-U])-\d+(?![A-Z0-9])",source_map,re.I)
-  source_id=source_id_match.group(0).upper() if source_id_match else ""
-  sr=byid.get(source_id,{})
-  topic=sr.get("category","Unmapped")
   body_text="\n".join(body).strip()
-  if len(body_text)<10:raise RuntimeError(f"Companion question {eid} body is empty or truncated")
+  if len(body_text)<10:raise RuntimeError("Companion question "+eid+" body is empty or truncated")
+  if not source_map:raise RuntimeError("Companion question "+eid+" is missing its source map")
+  source_label=source_map.split("|",1)[0].strip().rsplit(" - ",1)[-1].strip()
+  if re.fullmatch(r"Free-fall\s+\d+",source_label,re.I):
+   source_id="FF-"+str(int(re.search(r"\d+",source_label).group())).zfill(2)
+  else:
+   source_id=source_label
+  sr=byid.get(source_id)
+  if sr is None:raise RuntimeError("Companion question "+eid+" source map "+repr(source_map)+" has no matching 142-bank ID")
+  topic=sr.get("category","Unmapped")
+  if not topic:raise RuntimeError("Source bank topic missing for "+source_id)
   stars={1:"★",2:"★★",3:"★★★",4:"★★★★★",5:"★★★★★"}[level]
   folder=outdir/chapter_for(topic);folder.mkdir(parents=True,exist_ok=True)
   target=folder/(eid+".md")
-  content=f"# {eid} — {title}\n\n**Difficulty:** {stars}  \n**Source map:** {source_map or 'PENDING'}  \n**Topic:** {topic}  \n**Editorial status:** Independently written counterpart; compact answer check only; not final-approved.\n\n## Problem\n\n{body_text}\n"
+  content="# "+eid+" — "+title+"\n\n**Difficulty:** "+stars+"  \n**Source ID:** "+source_id+"  \n**Source map:** "+source_map+"  \n**Topic:** "+topic+"  \n**Editorial status:** Independently worded counterpart; compact answer check only; not final-approved.\n\n## Problem\n\n"+body_text+"\n"
   target.write_text(content,encoding="utf-8")
-  index.append({"id":eid,"title":title,"topic":topic,"chapter_directory":folder.name,"file":str(target.relative_to(outdir)),"difficulty":stars,"source_map":source_map,"solution_status":"COMPACT_ANSWER_ONLY"})
+  index.append({"id":eid,"source_id":source_id,"title":title,"topic":topic,"chapter_directory":folder.name,"file":str(target.relative_to(outdir)),"difficulty":stars,"source_map":source_map,"solution_status":"COMPACT_ANSWER_ONLY"})
+
  txt.unlink(missing_ok=True)
  with (outdir/"INDEX.csv").open("w",newline="",encoding="utf-8-sig") as f:
   w=csv.DictWriter(f,fieldnames=list(index[0]));w.writeheader();w.writerows(index)
@@ -240,7 +247,7 @@ def main():
  audit=repo/"docs/audits/BUILD_AND_RELEASE_STATUS.md";audit.parent.mkdir(parents=True,exist_ok=True)
  audit.write_text("# Build and release status\n\nBuilt UTC: "+m["built_utc"]+"\n\n- Source archive: 283 pages.\n- Front matter: "+str(len(fr.pages))+" pages.\n- Corrections: "+str(len(er.pages))+" pages.\n- Combined working edition: "+str(len(mw.pages))+" pages.\n- Companion problems parsed: "+str(len(rows))+" / 142.\n\nThis is a working edition, not a final or print-certified book. The inherited question banks, solutions, diagrams, provenance and full curriculum matrix remain under audit.\n\n## Split PDF files\n\n"+"".join(f"- {p.name}: {p.stat().st_size} bytes; SHA-256 {digest(p)}\n" for p in chunks)+"\n## Known limitations\n\n"+"".join(f"- {q}\n" for q in m["limitations"]),encoding="utf-8")
  files=[]
- for base in [repo/"book",repo/"docs",repo/"audits",repo/"assets",repo/"source_materials",repo/"reference_materials",repo/"release",repo/"scripts"]
+ for base in [repo/"book",repo/"docs",repo/"audits",repo/"assets",repo/"source_materials",repo/"reference_materials",repo/"release",repo/"scripts"]:
   if base.exists():
    for q in sorted(base.rglob("*")):
     if q.is_file():files.append({"path":str(q.relative_to(repo)),"bytes":q.stat().st_size,"sha256":digest(q)})
