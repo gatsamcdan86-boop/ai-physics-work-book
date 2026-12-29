@@ -17,15 +17,19 @@ Two identical uniform blocks each have length \(L=0.240\unit{m}\). The upper blo
 A uniform horizontal beam \(4.00\unit{m}\) long has mass \(10.0\unit{kg}\). It is hinged at its left end and held horizontal by a vertical cable at its right end. A \(20.0\unit{kg}\) load is placed \(3.00\unit{m}\) from the hinge. Find the cable tension and the vertical component of the hinge force. Use \(g=10.0\unit{m\,s^{-2}}\).
 \begin{center}
 \begin{tikzpicture}[scale=0.8,diagramstyle]
-\draw[thick] (0,0)--(5,0);
+\draw[thick] (0,0)--(4,0);
 \draw[fill=white] (0,-0.12)--(0.25,0.12)--(-0.25,0.12)--cycle;
-\draw (5,0)--(5,2.2);
-\draw (2.0,0)--(2.0,-0.55);
-\draw[fill=white] (1.65,-0.55) rectangle (2.35,-0.15);
-\node[above] at (2,0.1) {\(20.0\unit{kg}\)};
-\node[right] at (5,1.2) {cable};
+\draw (4,0)--(4,2.2);
+\draw (3,0)--(3,-0.52);
+\draw[fill=white] (2.65,-0.52) rectangle (3.35,-0.12);
+\draw[-{Stealth}] (2,0.78)--(2,0.08);
+\node[left] at (1.92,0.48) {\(Mg\)};
+\draw[-{Stealth}] (3,0.90)--(3,0.06);
+\node[right] at (3.08,0.52) {\(mg\)};
+\node[right] at (4.08,1.2) {cable};
 \node[below] at (0,-0.18) {hinge};
-\node[below] at (5,-0.18) {\(4.00\unit{m}\)};
+\node[below] at (4,-0.18) {\(4.00\unit{m}\)};
+\node[below] at (3,-0.66) {\(3.00\unit{m}\)};
 \end{tikzpicture}
 \end{center}
 \end{problem}
