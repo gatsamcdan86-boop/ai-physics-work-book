@@ -1,0 +1,109 @@
+\chaptertitle{3}{Newton's laws and friction}{Core mechanics}
+Newton's second law applies to a specified body or system: \(\sum \vect F=m\vect a\). A free-body diagram contains only forces acting on the selected body. Contact forces, tension and friction are real interactions; the acceleration is determined by their vector sum.
+
+\begin{problem}{Forces on a block at rest}{1}{Introductory force analysis}
+A \(4.00\unit{kg}\) block rests on a horizontal table. Find its weight and the normal force exerted by the table. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{A block pulled across a rough floor}{2}{Kinetic friction}
+A \(6.00\unit{kg}\) block is pulled horizontally by a \(30.0\unit{N}\) force across a floor. The coefficient of kinetic friction is \(0.200\). Find the friction force and the acceleration. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{Contact force between two blocks}{2}{Newton's third law and systems; source idea L-3}
+Two blocks of masses \(2.00\unit{kg}\) and \(3.00\unit{kg}\) touch on a frictionless horizontal floor. A \(25.0\unit{N}\) force pushes the lighter block toward the heavier block.
+\begin{enumerate}
+\item Find the acceleration of both blocks.
+\item Find the contact force exerted by the lighter block on the heavier block.
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.8,diagramstyle]
+\draw (0,0)--(5.6,0);
+\draw[fill=white] (1.0,0)--(2.7,0)--(2.7,0.65)--(1.0,0.65)--cycle;
+\draw[fill=white] (2.7,0)--(4.3,0)--(4.3,0.65)--(2.7,0.65)--cycle;
+\node at (1.85,0.32) {\(2.00\unit{kg}\)};
+\node at (3.5,0.32) {\(3.00\unit{kg}\)};
+\draw[-{Stealth}] (0.1,0.34)--(0.9,0.34) node[midway,above]{\(25.0\unit{N}\)};
+\end{tikzpicture}
+\end{center}
+\end{problem}
+
+\begin{problem}{A force applied at an angle}{3}{Resolving forces; source idea L-6}
+A \(10.0\unit{kg}\) block rests on a smooth horizontal floor. A \(50.0\unit{N}\) force pulls it at \(37.0^\circ\) above the horizontal. Use \(\sin37^\circ=0.600\), \(\cos37^\circ=0.800\) and \(g=10.0\unit{m\,s^{-2}}\).
+\begin{enumerate}
+\item Find the horizontal acceleration.
+\item Find the normal force from the floor.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{An ideal Atwood machine}{2}{Connected bodies; source idea L-7}
+Masses \(4.00\unit{kg}\) and \(6.00\unit{kg}\) are connected by a light inextensible string over an ideal pulley. The system is released from rest.
+\begin{enumerate}
+\item Find the magnitude and direction of the acceleration.
+\item Find the tension in the string.
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.78,diagramstyle]
+\draw (2.6,2.1) circle (0.27);
+\draw (2.33,2.1)--(2.33,0.65);
+\draw (2.87,2.1)--(2.87,0.25);
+\draw[fill=white] (2.03,0.05) rectangle (2.63,0.65);
+\draw[fill=white] (2.57,-0.35) rectangle (3.17,0.25);
+\node at (2.33,0.35) {\(m_1\)};
+\node at (2.87,-0.05) {\(m_2\)};
+\draw (1.65,2.37)--(3.55,2.37);
+\end{tikzpicture}
+\end{center}
+\end{problem}
+
+\begin{problem}{A block sliding down a rough incline}{3}{Inclined plane and friction}
+A \(5.00\unit{kg}\) block slides down a \(30.0^\circ\) incline. The coefficient of kinetic friction is \(0.200\). Find the normal force and the block's acceleration down the plane. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{A hanging mass pulls a block across a table}{3}{Connected systems and friction; original Bagrut-style practice}
+A \(5.00\unit{kg}\) block lies on a rough horizontal table and is connected over an ideal pulley to a hanging \(3.00\unit{kg}\) mass. The coefficient of kinetic friction between the block and table is \(0.200\). The system is released from rest. Find the acceleration and the string tension. Use \(g=10.0\unit{m\,s^{-2}}\).
+\end{problem}
+
+\begin{problem}{Apparent weight in an accelerating lift}{2}{Conceptual and quantitative}
+A \(60.0\unit{kg}\) passenger stands on a scale in a lift. The lift accelerates downward at \(2.00\unit{m\,s^{-2}}\). Find the scale reading, interpreted as the normal force. Use \(g=9.80\unit{m\,s^{-2}}\). What would the scale read in ideal free fall?
+\end{problem}
+
+\begin{problem}{Why a locked wheel is different}{3}{Conceptual check}
+A bicycle wheel rolls without slipping on a level road. At the contact point, the tyre is instantaneously at rest relative to the road. Explain why the friction at the contact can be static in this case, and why a locked, sliding wheel is a different physical situation. Do not assume that static friction always has its maximum value.
+\end{problem}
+
+\solutionsheading
+\begin{solution}{3.1}
+The weight is \(mg=4.00(10.0)=40.0\unit{N}\) downward. Since the block has zero vertical acceleration, the table's normal force is \(40.0\unit{N}\) upward.
+\end{solution}
+\begin{solution}{3.2}
+The normal force is \(N=mg=60.0\unit{N}\). Thus \(f_k=\mu_kN=12.0\unit{N}\), opposite the pull. The net horizontal force is \(30.0-12.0=18.0\unit{N}\), so \(a=18/6=3.00\unit{m\,s^{-2}}\).
+\end{solution}
+\begin{solution}{3.3}
+Treat the two blocks as one system: \(a=F/(m_1+m_2)=25/5=5.00\unit{m\,s^{-2}}\). For the \(3.00\unit{kg}\) block, the only horizontal force is the contact force, so \(F_c=m_2a=15.0\unit{N}\).
+\end{solution}
+\begin{solution}{3.4}
+The horizontal component is \(50(0.800)=40.0\unit{N}\), hence \(a=40/10=4.00\unit{m\,s^{-2}}\). Vertically, \(N+50(0.600)-mg=0\), so \(N=100-30=70.0\unit{N}\).
+\end{solution}
+\begin{solution}{3.5}
+Let the \(6.00\unit{kg}\) mass move down. The net driving force is \((6-4)g\), so
+\[
+a=\frac{(6-4)g}{6+4}=2.00\unit{m\,s^{-2}}.
+\]
+For the lighter mass, \(T-4g=4a\), giving \(T=48.0\unit{N}\).
+\end{solution}
+\begin{solution}{3.6}
+Resolve the weight along and perpendicular to the plane. The normal force is \(N=mg\cos30^\circ=43.3\unit{N}\). Friction acts up the plane with magnitude \(0.200N=8.66\unit{N}\). Therefore
+\[
+a=g(\sin30^\circ-\mu_k\cos30^\circ)=3.27\unit{m\,s^{-2}}
+\]
+down the plane.
+\end{solution}
+\begin{solution}{3.7}
+The friction on the table block is \(f_k=0.200(5.00)(10.0)=10.0\unit{N}\). For the two-mass system the net driving force is \(30.0-10.0=20.0\unit{N}\), so \(a=20/8=2.50\unit{m\,s^{-2}}\). For the hanging mass, \(30.0-T=3.00(2.50)\), hence \(T=22.5\unit{N}\).
+\end{solution}
+\begin{solution}{3.8}
+Taking upward as positive, \(N-mg=-ma\), so \(N=m(g-a)=60.0(9.80-2.00)=468\unit{N}\). In ideal free fall the passenger and lift accelerate together at \(g\), so the scale's normal force is zero.
+\end{solution}
+\begin{solution}{3.9}
+For rolling without slipping, the point touching the road has zero instantaneous velocity relative to the road. The contact does not slide, so the friction is static; its magnitude is whatever is required by the equations of motion, up to its limiting value. A locked wheel slides at the contact point, so the friction is kinetic. The distinction is about relative motion at the contact, not a rule that static friction is always maximal.
+\end{solution}
