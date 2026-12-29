@@ -1,6 +1,6 @@
 # Build and release status
 
-Built UTC: 2026-12-29T15:18:14.119613+00:00
+Built UTC: 2026-12-29T15:29:18.426891+00:00
 
 - Source archive: 283 pages.
 - Front matter: 6 pages.
@@ -12,15 +12,15 @@ This is a working edition, not a final or print-certified book. The inherited qu
 
 ## Split PDF files
 
-- Mechanics_Masterwork_2027_PAGES_001-080.pdf: 18542270 bytes; SHA-256 6f3623e6f1206a8deefed21cba9a8e39740f2b5037a67c6184f09009c7b13da6
-- Mechanics_Masterwork_2027_PAGES_081-160.pdf: 5122259 bytes; SHA-256 c86903ae950a20c61ea251aa178a56a26dfa6899d7247d71630ca07622982f00
-- Mechanics_Masterwork_2027_PAGES_161-240.pdf: 17555398 bytes; SHA-256 a948e3fe6bf06b4e3ea20ad8088b939a23949c9e47c4ee8e7b80711363a8bd7a
-- Mechanics_Masterwork_2027_PAGES_241-291.pdf: 357835 bytes; SHA-256 ecb0b0ba84a2c1d35a496ac738dce050264452b7e444b18f3adf34043449bafc
+- Mechanics_Masterwork_2027_PAGES_001-080.pdf: 18709229 bytes; SHA-256 56fd72b2217184d2aed1919c367f6eb4e202e6d2acd7d7ffc662a9815386bd39
+- Mechanics_Masterwork_2027_PAGES_081-160.pdf: 5611388 bytes; SHA-256 41174c437a8e5c39b26798d0f5f66a8d1d0e53e1d130c0b8b0b8935b189e43ab
+- Mechanics_Masterwork_2027_PAGES_161-240.pdf: 18046400 bytes; SHA-256 ad87c5ca60b2099872a2bd6f283b2b56d9260f11eaf0686c57f366078928630f
+- Mechanics_Masterwork_2027_PAGES_241-291.pdf: 679663 bytes; SHA-256 48704546dab88826704c9e8f3e75f62e9ecdd2d7036a77410a7f611e53e30fa8
 
 ## Known limitations
 
 - All legacy questions and solutions are not independently audited.
 - The 142 companion problems currently have a compact answer key, not full worked solutions.
-- Only the first 27 raw human-authored candidates have an initial editorial screen.
+- Only 43 of 142 raw human-authored candidates have an initial editorial screen; 99 remain pending.
 - Diagram mapping and rights checks remain open.
 - The final curriculum and official-paper provenance audit remains open.

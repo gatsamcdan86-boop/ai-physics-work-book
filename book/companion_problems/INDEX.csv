@@ -1,0 +1,143 @@
+﻿id,source_id,title,topic,chapter_directory,file,difficulty,source_map,solution_status
+E001,FF-01,A dropped inspection tool,Free fall,01_kinematics_1d,01_kinematics_1d/E001.md,★,Example Mechanics Problems - Free-fall 1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E002,FF-02,A ball thrown upward from a balcony,Free fall,01_kinematics_1d,01_kinematics_1d/E002.md,★★,Example Mechanics Problems - Free-fall 2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E003,FF-03,A lift releases a small package,Free fall,01_kinematics_1d,01_kinematics_1d/E003.md,★★,Example Mechanics Problems - Free-fall 3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E004,FF-04,Two crossings of the same height,Free fall,01_kinematics_1d,01_kinematics_1d/E004.md,★★,Example Mechanics Problems - Free-fall 4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E005,FF-05,A stone released by a descending drone,Free fall,01_kinematics_1d,01_kinematics_1d/E005.md,★★,Example Mechanics Problems - Free-fall 5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E006,FF-06,A ball launched from a moving platform,Free fall,01_kinematics_1d,01_kinematics_1d/E006.md,★★,Example Mechanics Problems - Free-fall 6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E007,FF-07,A package released from a rising balloon,Free fall,01_kinematics_1d,01_kinematics_1d/E007.md,★★,Example Mechanics Problems - Free-fall 7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E008,FF-08,Speed inferred from a window crossing,Free fall,01_kinematics_1d,01_kinematics_1d/E008.md,★★★,Example Mechanics Problems - Free-fall 8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E009,FF-09,Synchronising two falling objects,Free fall,01_kinematics_1d,01_kinematics_1d/E009.md,★★★,Example Mechanics Problems - Free-fall 9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E010,A-1,A car accelerates to motorway speed,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E010.md,★,Example Mechanics Problems - A-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E011,A-2,Braking a train over a measured distance,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E011.md,★★,Example Mechanics Problems - A-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E012,A-3,A cyclist starting from rest,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E012.md,★,Example Mechanics Problems - A-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E013,A-4,Three stages of a delivery van journey,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E013.md,★★★,Example Mechanics Problems - A-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E014,A-5,A test vehicle changes speed twice,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E014.md,★★,Example Mechanics Problems - A-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E015,A-6,Stopping distance of a bus,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E015.md,★★,Example Mechanics Problems - A-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E016,A-7,A runner catches a moving cart,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E016.md,★★★,Example Mechanics Problems - A-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E017,A-8,A two-stage acceleration test,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E017.md,★★★,Example Mechanics Problems - A-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E018,A-9,A velocity-time law with a reversal,1D constant acceleration,01_kinematics_1d,01_kinematics_1d/E018.md,★★★★★,Example Mechanics Problems - A-9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E019,B-1,Two equal road sections,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E019.md,★,Example Mechanics Problems - B-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E020,B-2,Two equal time intervals,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E020.md,★,Example Mechanics Problems - B-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E021,B-3,A short out-and-back journey,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E021.md,★★,Example Mechanics Problems - B-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E022,B-4,A particle changes direction once,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E022.md,★★★,Example Mechanics Problems - B-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E023,B-5,Round trip with different speeds,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E023.md,★★,Example Mechanics Problems - B-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E024,B-6,Motion from a position record,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E024.md,★★,Example Mechanics Problems - B-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E025,B-7,A driver parks and walks to two locations,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E025.md,★★,Example Mechanics Problems - B-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E026,B-8,Average speed for unequal segments,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E026.md,★★★,Example Mechanics Problems - B-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E027,B-9,A general relation for a reversal,Average velocity and average speed,01_kinematics_1d,01_kinematics_1d/E027.md,★★★★★,Example Mechanics Problems - B-9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E028,C-1,Velocity from a cubic position function,Instantaneous velocity and speed,01_kinematics_1d,01_kinematics_1d/E028.md,★★,Example Mechanics Problems - C-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E029,C-2,Times at which a particle is momentarily at rest,Instantaneous velocity and speed,01_kinematics_1d,01_kinematics_1d/E029.md,★★★,Example Mechanics Problems - C-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E030,D-1,Acceleration from a velocity function,Average and instantaneous acceleration,01_kinematics_1d,01_kinematics_1d/E030.md,★★,Example Mechanics Problems - D-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E031,D-2,Average acceleration during a reversal,Average and instantaneous acceleration,01_kinematics_1d,01_kinematics_1d/E031.md,★,Example Mechanics Problems - D-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E032,D-3,Acceleration from a piecewise velocity record,Average and instantaneous acceleration,01_kinematics_1d,01_kinematics_1d/E032.md,★★,Example Mechanics Problems - D-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E033,D-4,Acceleration from a position function,Average and instantaneous acceleration,01_kinematics_1d,01_kinematics_1d/E033.md,★★★,Example Mechanics Problems - D-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E034,D-5,Finding elapsed time from average acceleration,Average and instantaneous acceleration,01_kinematics_1d,01_kinematics_1d/E034.md,★★,Example Mechanics Problems - D-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E035,E-1,A three-dimensional position vector,2D/3D position and displacement,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E035.md,★,Example Mechanics Problems - E-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E036,E-2,Displacement between two measured locations,2D/3D position and displacement,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E036.md,★★,Example Mechanics Problems - E-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E037,E-3,A closed path in a horizontal plane,2D/3D position and displacement,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E037.md,★★,Example Mechanics Problems - E-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E038,F-1,Average velocity on a two-leg journey,2D/3D velocity and average speed,01_kinematics_1d,01_kinematics_1d/E038.md,★★,Example Mechanics Problems - F-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E039,F-2,Velocity from a vector position function,2D/3D velocity and average speed,01_kinematics_1d,01_kinematics_1d/E039.md,★★★,Example Mechanics Problems - F-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E040,F-3,Average speed of a three-dimensional moving object,2D/3D velocity and average speed,01_kinematics_1d,01_kinematics_1d/E040.md,★★,Example Mechanics Problems - F-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E041,G-1,Average acceleration in three dimensions,2D/3D acceleration,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E041.md,★★,Example Mechanics Problems - G-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E042,G-2,Acceleration from a vector trajectory,2D/3D acceleration,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E042.md,★★★,Example Mechanics Problems - G-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E043,G-3,Direction of acceleration at an instant,2D/3D acceleration,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E043.md,★★★,Example Mechanics Problems - G-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E044,H-1,A horizontal launch from a loading bay,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E044.md,★★,Example Mechanics Problems - H-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E045,H-2,A launch at thirty degrees,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E045.md,★★,Example Mechanics Problems - H-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E046,H-3,A projectile launched downward from a slope,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E046.md,★★★,Example Mechanics Problems - H-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E047,H-4,Passing through a target window,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E047.md,★★★,Example Mechanics Problems - H-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E048,H-5,A ball thrown from a roof,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E048.md,★★,Example Mechanics Problems - H-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E049,H-6,A horizontal launch into a catch net,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E049.md,★★,Example Mechanics Problems - H-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E050,H-7,Optimising the range on level ground,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E050.md,★★★,Example Mechanics Problems - H-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E051,H-8,Landing on an elevated platform,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E051.md,★★★,Example Mechanics Problems - H-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E052,H-9,A projectile crossing a wall,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E052.md,★★★★★,Example Mechanics Problems - H-9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E053,H-10,A ball landing on a descending ramp,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E053.md,★★★★★,Example Mechanics Problems - H-10 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E054,H-11,Two projectiles launched at different times,Projectile motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E054.md,★★★★★,Example Mechanics Problems - H-11 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E055,I-1,A cyclist on a circular track,Uniform circular motion,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E055.md,★,Example Mechanics Problems - I-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E056,I-2,Angular speed of a rotating fan,Uniform circular motion,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E056.md,★,Example Mechanics Problems - I-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E057,I-3,A vehicle rounding a level bend,Uniform circular motion,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E057.md,★★,Example Mechanics Problems - I-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E058,I-4,A frictionless banked road,Uniform circular motion,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E058.md,★★★,Example Mechanics Problems - I-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E059,I-5,A vehicle at the top of a rounded hill,Uniform circular motion,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E059.md,★★★,Example Mechanics Problems - I-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E060,I-6,Minimum speed at the top of a vertical circle,Uniform circular motion,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E060.md,★★★,Example Mechanics Problems - I-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E061,J-1,A passenger walking through a train,1D relative motion,01_kinematics_1d,01_kinematics_1d/E061.md,★,Example Mechanics Problems - J-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E062,J-2,Two cyclists on a straight path,1D relative motion,01_kinematics_1d,01_kinematics_1d/E062.md,★★,Example Mechanics Problems - J-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E063,J-3,A moving walkway,1D relative motion,01_kinematics_1d,01_kinematics_1d/E063.md,★★,Example Mechanics Problems - J-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E064,K-1,A boat crossing a river,2D relative motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E064.md,★★,Example Mechanics Problems - K-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E065,K-2,A plane correcting for wind,2D relative motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E065.md,★★,Example Mechanics Problems - K-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E066,K-3,Rain observed from a moving bus,2D relative motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E066.md,★★,Example Mechanics Problems - K-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E067,K-4,A swimmer aiming across a current,2D relative motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E067.md,★★★,Example Mechanics Problems - K-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E068,K-5,Relative velocity at an intersection,2D relative motion,02_vectors_and_2d_motion,02_vectors_and_2d_motion/E068.md,★★★,Example Mechanics Problems - K-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E069,L-1,Resultant force on a level platform,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E069.md,★,Example Mechanics Problems - L-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E070,L-2,A passenger in an accelerating lift,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E070.md,★★,Example Mechanics Problems - L-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E071,L-3,Contact force between two blocks,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E071.md,★★,Example Mechanics Problems - L-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E072,L-4,A block sliding down an inclined plane,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E072.md,★★★,Example Mechanics Problems - L-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E073,L-5,A cable pulling a suspended load,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E073.md,★★,Example Mechanics Problems - L-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E074,L-6,A block pulled by a force at an angle,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E074.md,★★★,Example Mechanics Problems - L-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E075,L-7,A simple Atwood system,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E075.md,★★,Example Mechanics Problems - L-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E076,L-8,A capsule accelerated by two thrusters,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E076.md,★★★,Example Mechanics Problems - L-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E077,L-9,A mass on a horizontal accelerating surface,Newton's laws,03_newtonian_dynamics,03_newtonian_dynamics/E077.md,★★★★★,Example Mechanics Problems - L-9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E078,M-1,Two hanging masses,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E078.md,★,Example Mechanics Problems - M-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E079,M-2,A table block connected to a hanging mass,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E079.md,★★,Example Mechanics Problems - M-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E080,M-3,A pulley system with table friction,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E080.md,★★★,Example Mechanics Problems - M-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E081,M-4,A pulley with rotational inertia,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E081.md,★★★★★,Example Mechanics Problems - M-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E082,M-5,A load supported by a movable pulley,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E082.md,★★,Example Mechanics Problems - M-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E083,M-6,Finding the tension from a prescribed acceleration,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E083.md,★★★,Example Mechanics Problems - M-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E084,M-7,A two-stage pulley lift,Pulley systems,03_newtonian_dynamics,03_newtonian_dynamics/E084.md,★★★,Example Mechanics Problems - M-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E085,N-1,A box pulled across a rough floor,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E085.md,★★,Example Mechanics Problems - N-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E086,N-2,A block sliding down a rough incline,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E086.md,★★★,Example Mechanics Problems - N-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E087,N-3,Will the box start moving?,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E087.md,★★,Example Mechanics Problems - N-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E088,N-4,A block pulled upward at an angle,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E088.md,★★★,Example Mechanics Problems - N-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E089,N-5,Contact force between two rough blocks,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E089.md,★★★,Example Mechanics Problems - N-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E090,N-6,An angled force reduces normal force,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E090.md,★★★,Example Mechanics Problems - N-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E091,N-7,A crate on an accelerating conveyor,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E091.md,★★★,Example Mechanics Problems - N-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E092,N-8,A crate sliding relative to a truck,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E092.md,★★★,Example Mechanics Problems - N-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E093,N-9,A block crosses two rough regions,Friction systems,03_newtonian_dynamics,03_newtonian_dynamics/E093.md,★★★★★,Example Mechanics Problems - N-9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E094,O-1,A conical pendulum,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E094.md,★★★,Example Mechanics Problems - O-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E095,O-2,A vehicle on a banked curve with friction,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E095.md,★★★★★,Example Mechanics Problems - O-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E096,O-3,A ball held by two strings,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E096.md,★★★★★,Example Mechanics Problems - O-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E097,O-4,A block pressed against a rotating vertical wheel,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E097.md,★★★,Example Mechanics Problems - O-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E098,O-5,A passenger in a rotating cylinder,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E098.md,★★★,Example Mechanics Problems - O-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E099,O-6,A bead in a rotating spherical bowl,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E099.md,★★★★★,Example Mechanics Problems - O-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E100,O-7,A block on a rotating horizontal disk,Circular dynamics,04_circular_motion_and_gravitation,04_circular_motion_and_gravitation/E100.md,★★,Example Mechanics Problems - O-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E101,P-1,Angular acceleration of a rotating disk,"Rotation, rolling and torque",08_rotation_extension,08_rotation_extension/E101.md,★★,Example Mechanics Problems - P-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E102,P-2,A torque applied to a flywheel,"Rotation, rolling and torque",08_rotation_extension,08_rotation_extension/E102.md,★★★,Example Mechanics Problems - P-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E103,P-3,A solid cylinder rolling down a slope,"Rotation, rolling and torque",08_rotation_extension,08_rotation_extension/E103.md,★★★,Example Mechanics Problems - P-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E104,P-4,A spool pulled by a wound cord,"Rotation, rolling and torque",08_rotation_extension,08_rotation_extension/E104.md,★★★★★,Example Mechanics Problems - P-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E105,P-5,Two disks lock together,"Rotation, rolling and torque",08_rotation_extension,08_rotation_extension/E105.md,★★★,Example Mechanics Problems - P-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E106,P-6,A rod released from the horizontal,"Rotation, rolling and torque",08_rotation_extension,08_rotation_extension/E106.md,★★★★★,Example Mechanics Problems - P-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E107,Q-1,Work done by a position-dependent force,Work and energy,05_work_energy_power,05_work_energy_power/E107.md,★★★,Example Mechanics Problems - Q-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E108,Q-2,Power delivered to a moving vehicle,Work and energy,05_work_energy_power,05_work_energy_power/E108.md,★★,Example Mechanics Problems - Q-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E109,Q-3,A spring launches a block across a rough floor,Work and energy,05_work_energy_power,05_work_energy_power/E109.md,★★★,Example Mechanics Problems - Q-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E110,Q-4,Energy use by a lifting motor,Work and energy,05_work_energy_power,05_work_energy_power/E110.md,★★,Example Mechanics Problems - Q-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E111,Q-5,Braking energy of a moving truck,Work and energy,05_work_energy_power,05_work_energy_power/E111.md,★★,Example Mechanics Problems - Q-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E112,Q-6,Work against gravity and resistance,Work and energy,05_work_energy_power,05_work_energy_power/E112.md,★★★,Example Mechanics Problems - Q-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E113,Q-7,Power needed for a falling material stream,Work and energy,05_work_energy_power,05_work_energy_power/E113.md,★★★★★,Example Mechanics Problems - Q-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E114,R-1,A cart passing through a vertical loop,Conservation of mechanical energy,05_work_energy_power,05_work_energy_power/E114.md,★★★,Example Mechanics Problems - R-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E115,R-2,A pendulum released from an angle,Conservation of mechanical energy,05_work_energy_power,05_work_energy_power/E115.md,★★,Example Mechanics Problems - R-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E116,R-3,A spring compresses after a fall,Conservation of mechanical energy,05_work_energy_power,05_work_energy_power/E116.md,★★★,Example Mechanics Problems - R-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E117,R-4,A rolling sphere descending a ramp,Conservation of mechanical energy,05_work_energy_power,05_work_energy_power/E117.md,★★★,Example Mechanics Problems - R-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E118,R-5,A block released against a spring,Conservation of mechanical energy,05_work_energy_power,05_work_energy_power/E118.md,★★★★★,Example Mechanics Problems - R-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E119,S-1,Centre of mass of two carts,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E119.md,★,Example Mechanics Problems - S-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E120,S-2,A person walks across a floating platform,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E120.md,★★★,Example Mechanics Problems - S-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E121,S-3,A leaking tank lifted at constant speed,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E121.md,★★★,Example Mechanics Problems - S-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E122,S-4,Two carts released by a spring,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E122.md,★★,Example Mechanics Problems - S-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E123,S-5,A sliding wedge and a block,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E123.md,★★★★★,Example Mechanics Problems - S-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E124,S-6,A rocket expels fuel in deep space,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E124.md,★★★★★,Example Mechanics Problems - S-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E125,S-7,A passenger moves inside a boat,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E125.md,★★★,Example Mechanics Problems - S-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E126,S-8,Sand collected by a moving trolley,Systems of particles,06_momentum_and_systems,06_momentum_and_systems/E126.md,★★★,Example Mechanics Problems - S-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E127,T-1,Two carts lock together,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E127.md,★,Example Mechanics Problems - T-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E128,T-2,A one-dimensional elastic collision,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E128.md,★★★,Example Mechanics Problems - T-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E129,T-3,A ball rebounds from a wall,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E129.md,★★,Example Mechanics Problems - T-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E130,T-4,Impulse from a triangular force pulse,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E130.md,★★★,Example Mechanics Problems - T-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E131,T-5,A two-dimensional collision,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E131.md,★★★★★,Example Mechanics Problems - T-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E132,T-6,An object breaks into two pieces,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E132.md,★★★,Example Mechanics Problems - T-6 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E133,T-7,A ballistic pendulum,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E133.md,★★★★★,Example Mechanics Problems - T-7 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E134,T-8,A constant force acting for a short time,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E134.md,★★,Example Mechanics Problems - T-8 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E135,T-9,A dropped load drives a pile,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E135.md,★★★,Example Mechanics Problems - T-9 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E136,T-10,Two rail cars couple together,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E136.md,★★★,Example Mechanics Problems - T-10 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E137,T-11,Angular momentum during cylinder coupling,Momentum and impulse,06_momentum_and_systems,06_momentum_and_systems/E137.md,★★★★★,Example Mechanics Problems - T-11 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E138,U-1,Maximum overhang of two blocks,Static equilibrium,07_equilibrium_extension,07_equilibrium_extension/E138.md,★★,Example Mechanics Problems - U-1 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E139,U-2,A uniform beam supported at two points,Static equilibrium,07_equilibrium_extension,07_equilibrium_extension/E139.md,★★,Example Mechanics Problems - U-2 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E140,U-3,A ladder against a smooth wall,Static equilibrium,07_equilibrium_extension,07_equilibrium_extension/E140.md,★★★,Example Mechanics Problems - U-3 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E141,U-4,A sign held by two cables,Static equilibrium,07_equilibrium_extension,07_equilibrium_extension/E141.md,★★★,Example Mechanics Problems - U-4 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
+E142,U-5,A beam with a supported end and a cable,Static equilibrium,07_equilibrium_extension,07_equilibrium_extension/E142.md,★★★★★,Example Mechanics Problems - U-5 | ORIGINAL PROBLEM,COMPACT_ANSWER_ONLY
