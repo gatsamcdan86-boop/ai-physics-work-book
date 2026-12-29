@@ -77,14 +77,14 @@
   \vspace{2pt}\ignorespaces
 }{\par\thinrule}
 \newenvironment{solution}[1]{%
-  \Needspace{2\baselineskip}\par\begingroup\small
+  \Needspace{9\baselineskip}\par\begin{samepage}\begingroup\small
   \setlength{\parskip}{0.8pt}%
   \setlength{\abovedisplayskip}{4pt}%
   \setlength{\belowdisplayskip}{4pt}%
   \setlength{\abovedisplayshortskip}{2pt}%
   \setlength{\belowdisplayshortskip}{2pt}%
   \noindent{\bfseries #1}\enspace\ignorespaces
-}{\par\endgroup\vspace{2pt}}
+}{\par\endgroup\end{samepage}\vspace{2pt}}
 \newcommand{\solutionsheading}{%
   \vspace{2pt}{\large\bfseries Solutions}\par\vspace{2pt}
   {\color{rulegray}\rule{\linewidth}{0.28pt}}\vspace{5pt}
