@@ -128,6 +128,8 @@ def main():
     OUTDIR.mkdir(parents=True, exist_ok=True)
     BUILDDIR.mkdir(parents=True, exist_ok=True)
     qa_dir = OUTDIR / "qa"
+    if qa_dir.exists():
+        shutil.rmtree(qa_dir)
     qa_dir.mkdir(parents=True, exist_ok=True)
 
     lora = run(["fc-match", "-f", "%{family}", "Lora"], capture=True).strip()
