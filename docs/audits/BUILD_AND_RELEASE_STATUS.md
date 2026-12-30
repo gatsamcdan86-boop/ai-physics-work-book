@@ -1,6 +1,6 @@
 # Build and release status
 
-Built UTC: 2026-12-29T16:49:22.725204+00:00
+Built UTC: 2026-12-30T18:03:08.568823+00:00
 
 - Source archive: 283 pages.
 - Front matter: 6 pages.
@@ -12,10 +12,10 @@ This is a working edition, not a final or print-certified book. The inherited qu
 
 ## Split PDF files
 
-- Mechanics_Masterwork_2027_PAGES_001-080.pdf: 18709228 bytes; SHA-256 96202bb3dbde7717bec503e5b95a462e7847fa4fda6656ed8191998b4f416ea1
+- Mechanics_Masterwork_2027_PAGES_001-080.pdf: 18709229 bytes; SHA-256 440a044de0f90e91e99948ca16cecdfd0b8621066fd6a42c8aa429cc97488646
 - Mechanics_Masterwork_2027_PAGES_081-160.pdf: 5611388 bytes; SHA-256 41174c437a8e5c39b26798d0f5f66a8d1d0e53e1d130c0b8b0b8935b189e43ab
 - Mechanics_Masterwork_2027_PAGES_161-240.pdf: 18046400 bytes; SHA-256 ad87c5ca60b2099872a2bd6f283b2b56d9260f11eaf0686c57f366078928630f
-- Mechanics_Masterwork_2027_PAGES_241-291.pdf: 679662 bytes; SHA-256 832b8531cff6abe98cb8d767e8b04d6ff57006c93959605845aa41f6e6d41857
+- Mechanics_Masterwork_2027_PAGES_241-291.pdf: 679663 bytes; SHA-256 457d60c91bb5fd71c0feb8700ee64ec95555233eb5a753c799f46a1ddb189ef9
 
 ## Known limitations
 

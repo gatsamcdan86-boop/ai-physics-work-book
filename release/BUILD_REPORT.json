@@ -1,0 +1,14 @@
+{
+  "output": "release/Mechanics_Masterwork_2027_Student_Edition.pdf",
+  "pages": 19,
+  "problem_count": 40,
+  "solution_count": 40,
+  "chapters": 8,
+  "file_bytes": 90852,
+  "sha256": "cc363e05772cd6b77f47f6c70cce88e278894d058ab1e58314e2512c72d932a5",
+  "font_regular": "/home/runner/.local/share/fonts/lora/Lora-Regular.ttf",
+  "font_bold": "/home/runner/.local/share/fonts/lora/Lora-Bold.ttf",
+  "font_math_fallback": "DejaVu Sans Symbols",
+  "has_all_ids": true,
+  "curriculum_note": "2027 SHM excluded per official Physics Supervisor Circular 2027/1 Annex 2 p.14; Volume II advanced rigid-body topics are labelled extension."
+}
