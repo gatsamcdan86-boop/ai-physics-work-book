@@ -1,19 +1,22 @@
-name: Agent 2 — expanded Mechanics Masterwork
+name: Mechanics Masterwork — direct manuscript build and visual QA
 
 on:
   push:
     branches:
-      - agent2/lora-471-volume1-2-design
+      - mechanics/masterwork-rebuild-2027
     paths:
-      - Agent2_Full_Masterwork_Editable_Source.zip
-      - .github/workflows/build-agent2-full.yml
+      - 'book/agent2_tex/**'
+      - 'scripts/agent2_build.py'
+      - 'audits/**'
+      - 'docs/agent2/**'
+      - '.github/workflows/build-agent2-full.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: agent2-expanded-masterwork
+  group: mechanics-masterwork-direct-build
   cancel-in-progress: false
 
 jobs:
@@ -21,21 +24,32 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - name: Check out Agent 2 branch only
+      - name: Check out editable Mechanics Masterwork source
         uses: actions/checkout@v4
         with:
-          ref: agent2/lora-471-volume1-2-design
+          ref: mechanics/masterwork-rebuild-2027
           fetch-depth: 0
 
-      - name: Install XeLaTeX and build dependencies
+      - name: Read-only checkout of the two 471 design references
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: reference_snapshot
+          sparse-checkout: |
+            471_Masterwork_2027_Print_Edition.pdf
+            471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
+          sparse-checkout-cone-mode: false
+          fetch-depth: 1
+
+      - name: Install XeLaTeX, fonts and PDF QA tools
         run: |
           set -euo pipefail
           sudo apt-get update
-          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-oflb-asana-math python3-fonttools python3-venv curl poppler-utils
+          sudo apt-get install -y texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-oflb-asana-math fonts-dejavu-core python3-fonttools poppler-utils python3-venv curl
           fc-cache -f
           fc-match 'Asana Math' | grep -qi Asana
 
-      - name: Install Lora
+      - name: Install licensed Lora family
         run: |
           set -euo pipefail
           mkdir -p "$HOME/.local/share/fonts/lora" assets/fonts
@@ -56,7 +70,7 @@ jobs:
           fc-match Lora | grep -qi Lora
           fc-match 'Asana Math' | grep -qi Asana
 
-      - name: Install isolated PDF QA dependencies
+      - name: Install isolated visual-QA dependencies
         run: |
           set -euo pipefail
           python3 -m venv .agent2-venv
@@ -64,70 +78,64 @@ jobs:
           .agent2-venv/bin/pip install pymupdf pillow
           .agent2-venv/bin/python -c 'import fitz; from PIL import Image'
 
-      - name: Extract all editable source files
+      - name: Verify editable source, chapter count and reference material
         run: |
           set -euo pipefail
-          unzip -o Agent2_Full_Masterwork_Editable_Source.zip -d .
-
-      - name: Verify source structure and no PDF page imports
-        run: |
-          set -euo pipefail
-          test -s book/agent2_full/masterwork.tex
-          test "$(find book/agent2_full/chapters -maxdepth 1 -name 'ch*.tex' | wc -l)" -eq 8
-          test -s book/agent2_full/wrapper_combined.tex
-          test -s book/agent2_full/wrapper_student.tex
-          test -s book/agent2_full/wrapper_solutions.tex
-          if grep -R -nE 'pdfpages|\\includepdf' book/agent2_full; then
-            echo 'Legacy PDF page import is prohibited.'
+          test -s book/agent2_tex/masterwork.tex
+          test "$(find book/agent2_tex/chapters -maxdepth 1 -name 'ch*.tex' | wc -l)" -eq 9
+          test -s book/agent2_tex/chapters/ch09_further_practice.tex
+          test -s book/agent2_tex/appendices/scope_and_bagrut_references.tex
+          test -s reference_snapshot/471_Masterwork_2027_Print_Edition.pdf
+          test -s reference_snapshot/471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
+          grep -q '\\setmainfont{Lora}' book/agent2_tex/masterwork.tex
+          grep -q '\\setmathfont{Asana Math}' book/agent2_tex/masterwork.tex
+          if grep -R -nE 'pdfpages|\\includepdf|pdfunite|pypdf|PdfReader' book/agent2_tex scripts/agent2_build.py; then
+            echo 'Student PDF source must not stitch or import PDF pages.'
             exit 1
           fi
 
-      - name: Build and QA all three editions
+      - name: Compile full student manuscript and render every page
+        run: .agent2-venv/bin/python scripts/agent2_build.py
+
+      - name: Enforce size limit and validate PDF metadata
         run: |
           set -euo pipefail
-          PYTHON_BIN="$GITHUB_WORKSPACE/.agent2-venv/bin/python" bash scripts/build_agent2_full.sh
+          test -s release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf
+          test -s release-agent2/BUILD_MANIFEST.json
+          test -s release-agent2/BUILD_AND_QA.md
+          python3 - <<'PY'
+          from pathlib import Path
+          limit = int(24.99 * 1024 * 1024)
+          files = [p for p in Path('release-agent2').rglob('*') if p.is_file()]
+          oversized = [(str(p), p.stat().st_size) for p in files if p.stat().st_size >= limit]
+          if oversized:
+              raise SystemExit(f'Files exceed 24.99 MiB: {oversized}')
+          print(f'{len(files)} release assets all below 24.99 MiB.')
+          PY
+          pdfinfo release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf | grep -E 'Pages:|Page size:'
+          pdffonts release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf
 
-      - name: Confirm release files and size limits
-        run: |
-          set -euo pipefail
-          test -s release-agent2-full/Mechanics_Masterwork_Agent2_2027_Combined.pdf
-          test -s release-agent2-full/Mechanics_Masterwork_Agent2_2027_Student.pdf
-          test -s release-agent2-full/Mechanics_Masterwork_Agent2_2027_Solutions.pdf
-          test -s release-agent2-full/BUILD_MANIFEST.json
-          test -s release-agent2-full/BUILD_AND_QA.md
-          if find release-agent2-full -type f -size +24M | grep -q .; then
-            echo 'A release file exceeds 24 MiB.'
-            exit 1
-          fi
-          pdfinfo release-agent2-full/Mechanics_Masterwork_Agent2_2027_Combined.pdf | grep -E 'Pages:|Page size:'
-          pdfinfo release-agent2-full/Mechanics_Masterwork_Agent2_2027_Student.pdf | grep -E 'Pages:|Page size:'
-          pdfinfo release-agent2-full/Mechanics_Masterwork_Agent2_2027_Solutions.pdf | grep -E 'Pages:|Page size:'
-
-      - name: Commit expanded source and release to Agent 2 only
+      - name: Commit the source, PDF, audits and rendered page QA
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add book/agent2_full scripts/build_agent2_full.sh scripts/qa_agent2_full.py \
-            docs/agent2/EXPANDED_MASTERWORK_SCOPE_AND_QA.md README_AGENT2_FULL.md \
-            AGENT2_RELEASE_INDEX.md release-agent2-full assets/fonts/Lora-OFL.txt
+          git add book/agent2_tex scripts/agent2_build.py audits docs/agent2 assets/fonts/Lora-OFL.txt release-agent2
           if git diff --cached --quiet; then
             echo 'No generated changes to publish.'
           else
-            git commit -m 'build(agent2): publish expanded three-edition Mechanics Masterwork [skip ci]'
-            git push origin HEAD:agent2/lora-471-volume1-2-design
+            git commit -m 'build(mechanics): publish 77-problem manuscript and page-level QA [skip ci]'
+            git push origin HEAD:mechanics/masterwork-rebuild-2027
           fi
 
-      - name: Upload validated PDFs and visual QA
+      - name: Upload complete PDF and contact sheets
         uses: actions/upload-artifact@v4
         with:
-          name: mechanics-masterwork-agent2-expanded-three-editions
+          name: mechanics-masterwork-2027-final-build
           path: |
-            release-agent2-full/Mechanics_Masterwork_Agent2_2027_Combined.pdf
-            release-agent2-full/Mechanics_Masterwork_Agent2_2027_Student.pdf
-            release-agent2-full/Mechanics_Masterwork_Agent2_2027_Solutions.pdf
-            release-agent2-full/BUILD_MANIFEST.json
-            release-agent2-full/BUILD_AND_QA.md
-            release-agent2-full/qa/CONTACT_*.jpg
+            release-agent2/Mechanics_Masterwork_Agent2_2027_Complete.pdf
+            release-agent2/BUILD_MANIFEST.json
+            release-agent2/BUILD_AND_QA.md
+            release-agent2/qa/*.jpg
           if-no-files-found: error
           retention-days: 90

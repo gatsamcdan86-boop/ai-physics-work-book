@@ -18,7 +18,7 @@ BUILDDIR = ROOT / "build-agent2"
 PDF = TEXDIR / "masterwork.pdf"
 FINAL = OUTDIR / "Mechanics_Masterwork_Agent2_2027_Complete.pdf"
 LIMIT = int(24.99 * 1024 * 1024)
-EXPECTED_PER_CHAPTER = [8, 8, 9, 7, 8, 9, 7, 4]
+EXPECTED_PER_CHAPTER = [8, 8, 9, 7, 8, 9, 7, 4, 17]
 
 def run(args, cwd=None, capture=False):
     p = subprocess.run([str(x) for x in args], cwd=cwd, text=True,
@@ -44,16 +44,16 @@ def require_command(name):
 def check_sources():
     main = TEXDIR / "masterwork.tex"
     chapters = sorted(CHAPTER_DIR.glob("ch*.tex"))
-    if len(chapters) != 8:
-        raise RuntimeError(f"Expected 8 chapter sources, found {len(chapters)}")
+    if len(chapters) != 9:
+        raise RuntimeError(f"Expected 9 chapter sources, found {len(chapters)}")
     source = "\n".join(p.read_text(encoding="utf-8") for p in [main] + chapters)
     problem_count = len(re.findall(r"\\begin\{problem\}", source))
     solution_matches = re.findall(r"\\begin\{solution\}\{(\d+\.\d+)\}", source)
-    if problem_count != 60:
-        raise RuntimeError(f"Expected 60 problem environments; found {problem_count}")
-    if len(solution_matches) != 60:
-        raise RuntimeError(f"Expected 60 worked-solution environments; found {len(solution_matches)}")
-    if len(set(solution_matches)) != 60:
+    if problem_count != 77:
+        raise RuntimeError(f"Expected 77 problem environments; found {problem_count}")
+    if len(solution_matches) != 77:
+        raise RuntimeError(f"Expected 77 worked-solution environments; found {len(solution_matches)}")
+    if len(set(solution_matches)) != 77:
         raise RuntimeError("Duplicate solution IDs found")
     expected_ids = []
     for chapter, count in enumerate(EXPECTED_PER_CHAPTER, start=1):
@@ -212,7 +212,7 @@ def main():
 
     manifest = {
         "built_utc": datetime.now(timezone.utc).isoformat(),
-        "branch": "agent2/lora-471-volume1-2-design",
+        "branch": "mechanics/masterwork-rebuild-2027",
         "status": "Newly typeset complete student-manuscript build; human editorial release review remains required",
         "no_stitched_pages": True,
         "pdf_source": "book/agent2_tex/masterwork.tex plus chapter TeX only",
