@@ -87,7 +87,7 @@ jobs:
           test -s reference_snapshot/471_Masterwork_2027_Print_Edition.pdf
           test -s reference_snapshot/471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf
           test -s book/agent2_tex/masterwork.tex
-          test "$(find book/agent2_tex/chapters -maxdepth 1 -name 'ch*.tex' | wc -l)" -eq 8
+          test "$(find book/agent2_tex/chapters -maxdepth 1 -name 'ch*.tex' | wc -l)" -eq 9
           pdfinfo reference_snapshot/471_Masterwork_2027_Print_Edition.pdf | grep -E "Pages:|Page size:"
           pdfinfo reference_snapshot/471_Masterwork_Part_II_Five_Star_Ship_Ready.pdf | grep -E "Pages:|Page size:"
           grep -q '\\setmainfont{Lora}' book/agent2_tex/masterwork.tex
