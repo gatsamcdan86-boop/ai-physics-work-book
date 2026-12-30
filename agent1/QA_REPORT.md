@@ -1,51 +1,36 @@
-# Agent 1 — PDF build and editorial QA report
+# Agent 1 — QA status (30 December 2026)
 
-Build target: Mechanics Masterwork — Israeli Five-Unit Physics, 2027  
-Branch: agent-1/471-full-redesign  
-Edition status: Complete redesigned PDF for the selected audited problem set; not a Ministry publication or full curriculum certification.
+**Disposition: NOT RELEASE-READY.** This report supersedes the older 28-page/80-question QA snapshot.
 
-## Build verification
+## Latest visual proof
 
-| Check | Result |
-|---|---|
-| PDF pages | 28 |
-| Page size | A4 portrait (595.28 × 841.89 pt) |
-| PDF file size | 205,024 bytes |
-| Lora Regular | Embedded, subsetted |
-| Lora Bold | Embedded, subsetted |
-| Asana Math | Embedded, subsetted |
-| DejaVu Sans (star glyphs) | Embedded, subsetted |
-| PDF compile | XeLaTeX, two-pass build; no fatal compile errors |
-| Full-page render | All 28 pages rendered; full contact sheet and representative exercise/extension/solution pages inspected |
-| Blank/clipped pages | No blank pages or obvious clipping observed in the final rendered inspection |
-| SHA-256 | 1ddc6abb5c42616b50ea3cdc18e495015d1ebdee5ddc15305fee3a4fa6d8e7c2 |
+- 31 rendered pages in the latest WIP contact sheets.
+- Volume I: pages 1–24.
+- Volume II: pages 25–31, with separate cover and contents.
+- Cover inventory: 62 extended problem counterparts, 62 worked-solution entries, 14 introductory warm-ups, seven conceptual checkpoints, and 12 five-star challenges.
+- Contact sheets cover all 31 pages. Full-size inspection was completed for pages 3 and 7.
 
-## Content inventory
+## Visual review
 
-| Content | Count |
-|---|---:|
-| Source-bank candidates selected (KEEP + IMPROVE) | 80 |
-| Matching independent source-problem solution records | 80 |
-| Introductory warm-ups | 10 |
-| Conceptual checkpoints | 10 |
-| Original core gap-fill problems | 8 |
-| Part II challenge/enrichment problems | 5 |
-| Calculus-based motion problems moved to optional extension | 3 |
+- Page 3: the opening kinematics chapter starts with two genuine warm-ups before the main sequence. Main questions have multi-part structures, Lora typography, the black star/open-circle difficulty bar, and thin separators. The page is well filled without obvious crowding.
+- Page 7: longer relative-motion/vector questions and a conceptual checkpoint are readable; the vector diagram is restrained, but its vector labels and angle references need print-size verification.
+- The question IDs are inconsistent across warm-ups, main questions, concepts and Part II (for example, WI, Q, CN and X prefixes). A single student-facing numbering convention plus a private source crosswalk is required.
+- Page 24 is sparse and dominated by source/editorial notes. Move production-only text to the editorial register and use the page for a useful scope/notation reference or rebalance the preceding pages.
+- Page 29 is a short optional SHM enrichment page. It must remain visibly outside the 2027 Bagrut written-exam pathway.
+- The Part II cover and contents should be retained, but its standalone/combined page numbering and solution navigation need final checking.
 
-The 80 selected source-bank candidates come from the 142-row register. The remaining 59 RECONSTRUCT / BLOCKED candidates and 3 REJECT candidates are excluded. The 23 IMPROVE candidates use corrected, independently worded statements and explicit modelling assumptions. Source IDs are preserved for audit traceability.
+## What is not yet verified
 
-## Visual QA
+The compiled 31-page PDF and matching editable TeX were not available in the working directory for this audit snapshot. Therefore this review does **not** verify actual PDF metadata, font embedding, mathematical correctness, solution parity, page-size metadata, or the reproducibility of the build. Contact sheets are QA evidence only and must not be distributed as the student PDF.
 
-The new PDF uses the reference volumes' visual conventions: A4 portrait, Lora prose/headings, Asana Math equations, monochrome academic typography, fine horizontal separators, small source IDs, right-aligned star tiers, discreet page furniture, one-column exercise flow, compact original diagrams and chapter-following worked solutions. All 28 pages were rendered; no blank page, obvious overlap or clipping was found. Embedded fonts were checked with pdffonts.
+## Content and source caveats
 
-## Curriculum and safety labels
+- The legacy archive's 829 figure is a prompt count, not a unique-stem count. The prior 899-distinct claim is withdrawn.
+- The 142-candidate human-authored register remains preliminary: 57 KEEP, 23 IMPROVE, 59 RECONSTRUCT/BLOCKED, 3 REJECT.
+- Blocked items must not be reconstructed by guessing missing geometry, pulley topology, forces, graph points, or dimensions.
+- Rights clearance, independent worked-solution comparison, and positive 2027 topic-scope mapping remain open.
+- The 2027 written-exam exclusion of the full SHM chapter must be reflected in the student scope labels.
 
-- The complete Simple Harmonic Motion chapter is excluded from the 2027 written-exam focus and appears only as optional Part II enrichment.
-- Three differentiation-based motion problems are moved to an explicitly labelled optional calculus subsection pending confirmation of the positive mathematical-method scope.
-- The equilibrium/centre-of-mass chapter is labelled Advanced Extension; its exact 2027 written-exam scope is not asserted.
-- Questions depending on unavailable source figures/graphs are excluded rather than guessed.
-- Practical human-stunt and high-speed tethered-car scenarios are not carried forward.
+## Release gate
 
-## Remaining editorial caveats
-
-This is a complete redesigned PDF for the selected 80-question practice set, not a claim that all 142 source candidates are publishable or that every retained source solution has been compared against the original author-supplied solution. Rights/provenance and positive Ministry-syllabus mapping remain separate final-release gates. Official Bagrut questions are not represented as verbatim official reproductions.
+Do not call the workbook complete or print-final until the real source and PDF are restored, every included problem and solution is checked, each diagram is mapped and physically verified, every rendered page is inspected, and the source/rights/curriculum records are closed.

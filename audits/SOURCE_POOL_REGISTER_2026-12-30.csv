@@ -1,0 +1,14 @@
+collection,source_page_range,reported_count,count_type,relationship,initial_action,notes
+Legacy core archive,2-191,200,core problem stems,Part of legacy 283-page PDF,screen by subject and duplicates,Archive page map reports 200 core problems
+Legacy optional core archive,2-191,20,optional problem stems,Same legacy core section,keep only if useful and label extension,Not automatically Bagrut core
+Legacy newer question set,2-191,50,question stems,Same legacy core section,review for distinct multi-part value,Do not retain if duplicate
+Legacy companion question set,2-191,42,problem stems,Same legacy core section,check overlap with later 142-bank counterpart set,Keep provenance distinct
+Part II advanced workbook,192-220,48,problem stems with 288 linked tasks,Separate bilingual collection,review visually and classify,Do not count each task as a separate full problem
+Integrated mechanics challenges,221-235,20,multi-stage problem stems,Separate collection,prioritize strong integrated models,Check physical feasibility and assumptions
+Additional long-form challenges,236-259,48,multi-part challenge stems,Separate text-only reconstruction,prioritize after completeness check,Do not count subparts as separate stems
+142-question companion bank,260-278,142,companion problem stems,Counterpart set for human-authored source bank,select high-value counterparts,Not a separate 142-item original source bank
+Applied mechanics,279-283,11,applied problem stems,Separate collection,screen engineering relevance,Not necessarily Bagrut core
+Human-authored mechanics bank,external source upload,142,original source problem stems,Related to 142 companion bank,preferred source pool,Rewrite rights-safely and compare solutions
+Conceptual questions,external handoff,10,conceptual prompts,Separate collection,distribute corrected concepts into chapters,Not a numerical problem count
+Extra challenge candidates,external handoff,20,advanced candidate prompts,Separate collection,screen and reconstruct selectively,Some are outside mechanics scope
+Proposed Bagrut-style practice,external handoff,6,practice problem stems,Proposed original exercises,call Bagrut-style unless official provenance is confirmed,Requires exact paper/question mapping to claim official provenance

@@ -1,24 +1,33 @@
-# Agent 1 — 471-style Mechanics Masterwork
+# Agent 1 — Mechanics Masterwork (controlled working branch)
 
-This is Agent 1's independent redesign of the mechanics workbook. It is isolated on branch agent-1/471-full-redesign and does not modify main, the production branch, or another agent's branch.
+**Branch:** `agent-1/471-full-redesign`  
+**Status:** active editorial reconstruction; **not release-ready**.
 
-## Deliverable
+## Current working proof
 
-The standalone A4 PDF will be release/Agent1_Mechanics_Masterwork_2027.pdf. It contains 80 selected and improved problems from the 142-item human-authored candidate register, ten introductory warm-ups, ten conceptual checkpoints, eight original core gap-fill problems, worked solutions for included items, and a separate Part II of selected five-star challenges/enrichment.
+The most recent available visual proof is a 31-page rendered WIP: Volume I (pages 1–24) and a separately opened Volume II (pages 25–31). Its cover reports 62 extended problem counterparts, 62 worked-solution entries, 14 introductory warm-ups, seven conceptual checkpoints, and 12 five-star challenges. This is a render snapshot, not a verified student PDF.
 
-## Design reference
+The editable TeX manuscript and the exact 31-page PDF were not present in the working session used for the 30 December update. The proof images are retained separately for QA. Do not relabel an older 28-page or 39-page build as this new WIP.
 
-The page system follows the visual language of 471 Masterwork Volumes I and II: A4 portrait, Lora prose and headings, Asana Math for mathematics, restrained monochrome typography, fine rules, discreet running headers/footers, right-aligned star difficulty, compact one-column exercises, original diagrams and concise worked solutions.
+## Production standard
 
-## Reproducible source
+- Follow the 471 Mathematics Volume I exercise system for Part I and Volume II for the separate five-star section.
+- A4 portrait; Lora text; Asana Math mathematics; fine, thin separators; consistent exercise IDs; clear chapter-local solutions; small, useful, physically correct diagrams.
+- Use complete, multi-part, human-origin problem ideas as the preferred content backbone. Original generated items are gap-fill only.
+- Difficulty symbols: ★, ★★, ★★★ and ★★★★★ only.
+- Keep the complete SHM chapter outside the 2027 written-exam pathway and label it as optional enrichment.
+- Keep a traceable source register. Preserve rejected and blocked source statements; do not delete the only copy.
 
-The source generator is agent1/build_agent1.py; the corresponding generated TeX source is agent1/Mechanics_Masterwork_2027.tex. The GitHub Actions workflow .github/workflows/agent1-build.yml installs the licensed Lora font at build time, compiles the PDF twice with XeLaTeX, checks A4 dimensions and embedded fonts, commits the PDF to this branch and uploads the actual PDF as a workflow artifact.
+## Source inventory and triage
 
-## Editorial boundaries
+See `docs/audits/CORPUS_INVENTORY_AND_SELECTION_POLICY.md`, `audits/SOURCE_POOL_REGISTER_2026-12-30.csv`, and `audits/QUESTION_CURATION_REGISTER.csv`. The legacy archive reports 829 prompts, but this is not a verified count of unique complete questions: it mixes problem stems, linked subparts, and overlapping banks. The earlier 899-distinct count is withdrawn.
 
-- This is independently worded practice, not a Ministry publication or a reproduction of official Bagrut papers.
-- The complete Simple Harmonic Motion chapter is optional enrichment and outside the 2027 written-exam focus.
-- Differentiation-based motion problems and the equilibrium chapter are explicitly marked optional pending positive-scope confirmation.
-- Candidates requiring unavailable source figures/graphs and rejected candidates are omitted rather than guessed.
-- This is a complete designed edition for the selected 80-question practice set; it does not reproduce all 142 raw candidates. The 59 blocked and 3 rejected candidates remain excluded.
-- Rights/provenance review and positive Ministry-syllabus mapping remain separate release gates.
+The 142 human-authored source candidates have preliminary screening counts of 57 KEEP, 23 IMPROVE, 59 RECONSTRUCT/BLOCKED, and 3 REJECT. These are not final acceptance or rights clearance.
+
+## Build status
+
+The earlier GitHub Actions attempt failed during bootstrap reconstruction with `base64: invalid input`, before TeX installation or compilation. The corrupt partial bootstrap fragments have been removed. The build workflow is now a manual source-preflight gate and will compile only when the real editable manuscript and build script are committed directly.
+
+No final PDF is currently published by this branch. The next release step is to restore the matching TeX source, compile the exact expanded edition, render all pages, and pass physics/solution/diagram/rights/curriculum checks.
+
+Agent 2's branch and `main` remain untouched.
