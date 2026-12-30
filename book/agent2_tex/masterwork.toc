@@ -1,8 +1,10 @@
 \contentsline {section}{1 One-dimensional motion}{3}{Doc-Start}%
 \contentsline {section}{2 Vectors and projectile motion}{5}{Item.20}%
-\contentsline {section}{3 Newton's laws and friction}{7}{Item.42}%
-\contentsline {section}{4 Circular motion and gravitation}{9}{problem.3.9}%
-\contentsline {section}{5 Work, energy and power}{11}{problem.4.7}%
-\contentsline {section}{6 Momentum, impulse and collisions}{12}{problem.5.8}%
-\contentsline {section}{7 Equilibrium, rotation and rolling}{15}{problem.6.9}%
-\contentsline {section}{8 Oscillations and springs}{17}{Item.79}%
+\contentsline {section}{3 Newton's laws and friction}{8}{Item.42}%
+\contentsline {section}{4 Circular motion and gravitation}{10}{problem.3.9}%
+\contentsline {section}{5 Work, energy and power}{12}{problem.4.7}%
+\contentsline {section}{6 Momentum, impulse and collisions}{14}{problem.5.8}%
+\contentsline {section}{7 Equilibrium, rotation and rolling}{16}{problem.6.9}%
+\contentsline {section}{8 Oscillations and springs}{19}{Item.79}%
+\contentsline {section}{9 Further practice and integrated challenges}{20}{problem.8.4}%
+\contentsline {section}{2027 Bagrut scope and examination-source index}{27}{Item.136}%
