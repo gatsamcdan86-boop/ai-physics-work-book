@@ -1,6 +1,17 @@
 \chaptertitle{1}{One-dimensional motion}{Core mechanics}
 A motion description is complete only when position, direction and time are specified. Displacement is a signed change in position; distance is the total path length. Velocity describes the rate of change of position, while speed is its magnitude. For constant acceleration, the equations below apply along one chosen axis.
 
+\subsection*{Build the one-dimensional model}
+Choose the positive direction before writing an equation. Fix the origin and the instant \(t=0\), then record initial position and velocity with their signs. For constant acceleration,
+\[
+x=x_0+ut+\tfrac12at^2,\qquad v=u+at,\qquad v^2=u^2+2a(x-x_0).
+\]
+These equations describe signed quantities along the chosen axis; speed is \(|v|\), not \(v\).
+
+\textbf{Read motion graphs carefully.} The slope of an \(x\)-versus-\(t\) graph is velocity. The slope of a \(v\)-versus-\(t\) graph is acceleration. The signed area under a velocity-time graph is displacement. For total distance, add the magnitudes of the areas on either side of each direction reversal.
+
+\textbf{Consistency check.} A cart starts at \(x_0=3.0\unit{m}\), with \(u=-2.0\unit{m\,s^{-1}}\) and \(a=+1.0\unit{m\,s^{-2}}\). After \(4.0\unit{s}\), \(v=+2.0\unit{m\,s^{-1}}\) and \(x=3-8+8=3.0\unit{m}\). It returns to its starting position, but it does not remain at rest.
+
 \begin{problem}{Displacement, distance and average motion}{1}{Introductory}
 A student walks \(24.0\unit{m}\) east in \(6.0\unit{s}\), then \(7.0\unit{m}\) west in \(2.0\unit{s}\).
 \begin{enumerate}

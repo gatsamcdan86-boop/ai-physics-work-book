@@ -1,6 +1,21 @@
 \chaptertitle{2}{Vectors and projectile motion}{Core mechanics}
 A vector has both magnitude and direction. Resolve it into perpendicular components before combining it with other vectors. In projectile motion, horizontal and vertical motion share the same time variable, but their accelerations differ: \(a_x=0\) and \(a_y=-g\) when upward is positive.
 
+\subsection*{Resolve vectors before combining motion}
+For a vector of magnitude \(v\) at angle \(\theta\) above the positive horizontal,
+\[
+v_x=v\cos\theta,\qquad v_y=v\sin\theta.
+\]
+Choose axes to match the geometry. Keep components signed, and obtain the magnitude only after the component equations are complete.
+
+\textbf{Projectile motion.} With upward positive and negligible air resistance,
+\[
+x=x_0+u_x t,\quad y=y_0+u_y t-\tfrac12gt^2,\quad v_x=u_x,\quad v_y=u_y-gt.
+\]
+Horizontal and vertical motion are independent, but share the same elapsed time. Solve the vertical condition to determine \(t\), then use that same \(t\) horizontally.
+
+\textbf{Relative velocity.} In a common ground frame, \(\vec v_{A/B}=\vec v_{A/G}-\vec v_{B/G}\). For a swimmer, boat or rain problem, write each velocity relative to the water, vehicle or ground explicitly before combining components. Do not mix reference frames.
+
 \begin{problem}{Displacement in three dimensions}{1}{Introductory vectors}
 A mobile instrument moves from \(A=(1.0,-2.0,2.0)\unit{m}\) to \(B=(-3.0,4.0,6.0)\unit{m}\).
 \begin{enumerate}
