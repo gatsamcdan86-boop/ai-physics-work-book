@@ -77,7 +77,7 @@ jobs:
         run: |
           set -euo pipefail
           .venv/bin/python scripts/rebuild_masterwork.py --source-root source_snapshot --repo-root .
-          unzip -p scripts/student_edition_source.zip build_student_edition.py > scripts/build_student_edition.py
+          unzip -p scripts/student_edition_source.zip build_masterwork.py > scripts/build_student_edition.py
           MECHANICS_OUTPUT_DIR=release .venv/bin/python scripts/build_student_edition.py
 
       - name: Enforce per-file upload limit and preflight
