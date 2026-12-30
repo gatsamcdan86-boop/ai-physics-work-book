@@ -59,7 +59,7 @@ jobs:
         run: |
           python3 -m venv .venv
           .venv/bin/pip install --upgrade pip
-          .venv/bin/pip install pypdf reportlab
+          .venv/bin/pip install pypdf reportlab pymupdf
           fc-cache -f
           fc-match Lora | grep -qi 'Lora' || { echo 'Lora font not resolved'; exit 1; }
           fc-match "Asana Math" | grep -qi 'Asana' || { echo 'Asana Math font not resolved'; exit 1; }
@@ -77,7 +77,8 @@ jobs:
         run: |
           set -euo pipefail
           .venv/bin/python scripts/rebuild_masterwork.py --source-root source_snapshot --repo-root .
-          rm -rf build/work source_snapshot .venv
+          unzip -p scripts/student_edition_source.zip build_student_edition.py > scripts/build_student_edition.py
+          MECHANICS_OUTPUT_DIR=release .venv/bin/python scripts/build_student_edition.py
 
       - name: Enforce per-file upload limit and preflight
         run: |
@@ -95,6 +96,17 @@ jobs:
               sys.exit(1)
           PY
           pdfinfo release/Mechanics_Masterwork_142_Companion_Set.pdf | grep -E "Pages:|Page size:"
+          pdfinfo release/Mechanics_Masterwork_2027_Student_Edition.pdf | grep -E "Pages:|Page size:"
+          pdffonts release/Mechanics_Masterwork_2027_Student_Edition.pdf | grep -q 'Lora' || { echo 'Student Edition PDF is missing embedded Lora'; exit 1; }
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('release/BUILD_REPORT.json').read_text())
+          assert r['pages']==19, r
+          assert r['problem_count']==40 and r['solution_count']==40, r
+          assert r['has_all_ids'], r
+          print('PASS: 19-page Student Edition; 40 problems and 40 matching solutions; all IDs present')
+          PY
           for f in release/Mechanics_Masterwork_2027_PAGES_*.pdf; do pdfinfo "$f" | grep -E "Pages:|Page size:"; done
           if find . -type f -not -path './.git/*' -not -path './build/work/*' -not -path './source_snapshot/*' -not -path './.venv/*' -size +26203913c -print -quit | grep -q .; then
             echo 'A committed project file exceeds 24.99 MiB'
@@ -115,6 +127,9 @@ jobs:
           assert not unknown, f"Missing source topic mapping: {unknown}"
           print(f"PASS: {len(files)} editable companion manuscripts; all source IDs and topic mappings present")
           PY
+
+      - name: Remove temporary build inputs
+        run: rm -rf build/work source_snapshot .venv
 
       - name: Commit every generated source, audit and deliverable
         run: |
@@ -137,6 +152,8 @@ jobs:
             release/BUILD_MANIFEST.json
             release/Mechanics_Masterwork_2027_PAGES_*.pdf
             release/Mechanics_Masterwork_142_Companion_Set.pdf
+            release/Mechanics_Masterwork_2027_Student_Edition.pdf
+            release/BUILD_REPORT.json
             docs/audits/BUILD_AND_RELEASE_STATUS.md
             SOURCE_FILE_MANIFEST.csv
           if-no-files-found: error
