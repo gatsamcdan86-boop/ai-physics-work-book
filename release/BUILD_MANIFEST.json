@@ -1,0 +1,59 @@
+{
+  "built_utc": "2026-12-30T18:03:08.568823+00:00",
+  "status": "Complete working edition; not final or print-certified",
+  "archive_pages": 283,
+  "front_matter_pages": 6,
+  "correction_pages": 2,
+  "combined_pages": 291,
+  "all_pages_a4": true,
+  "companion_items": 142,
+  "candidate_audit": {
+    "KEEP": 57,
+    "IMPROVE": 23,
+    "RECONSTRUCT / BLOCKED": 59,
+    "REJECT": 3,
+    "PENDING": 0,
+    "total": 142,
+    "screened": 142
+  },
+  "max_pdf_file_bytes": 26203914,
+  "fonts": {
+    "Lora": "/home/runner/.local/share/fonts/lora/Lora-Regular.ttf",
+    "AsanaMath": "/usr/share/fonts/opentype/asana-math/Asana-Math.otf",
+    "DejaVuSans": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+  },
+  "handoff_sha256": {
+    "part1": "0fcdf3ae18525e87d9b68d4a02fd690b15161f41c174aa8e448bfaad677a61a6",
+    "part2": "823a2fdc9a026a66264d8c34fd60ff5950bce4e84863cdae20a306ebf1c8fd67"
+  },
+  "source_archive_sha256": "b3c1b5ccc0d3a6ec704713dccbb4de8c4fd801d0a54c864dd30871d836d63cf2",
+  "pdf_parts": [
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_001-080.pdf",
+      "bytes": 18709229,
+      "sha256": "440a044de0f90e91e99948ca16cecdfd0b8621066fd6a42c8aa429cc97488646"
+    },
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_081-160.pdf",
+      "bytes": 5611388,
+      "sha256": "41174c437a8e5c39b26798d0f5f66a8d1d0e53e1d130c0b8b0b8935b189e43ab"
+    },
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_161-240.pdf",
+      "bytes": 18046400,
+      "sha256": "ad87c5ca60b2099872a2bd6f283b2b56d9260f11eaf0686c57f366078928630f"
+    },
+    {
+      "file": "Mechanics_Masterwork_2027_PAGES_241-291.pdf",
+      "bytes": 679663,
+      "sha256": "457d60c91bb5fd71c0feb8700ee64ec95555233eb5a753c799f46a1ddb189ef9"
+    }
+  ],
+  "limitations": [
+    "All legacy questions and solutions are not independently audited.",
+    "The 142 companion problems currently have a compact answer key, not full worked solutions.",
+    "Only 142 of 142 raw human-authored candidates have an initial editorial screen; 0 remain pending.",
+    "Diagram mapping and rights checks remain open.",
+    "The final curriculum and official-paper provenance audit remains open."
+  ]
+}

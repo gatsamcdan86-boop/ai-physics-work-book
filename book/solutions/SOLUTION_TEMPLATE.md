@@ -1,0 +1,1 @@
+# E000 — [problem title]\n\n**Disposition:** PENDING  \n**Independent verification:** PENDING  \n**Source-solution comparison:** PENDING\n\n## Model and assumptions\n\n## Governing principle\n\n## Derivation\n\n## Numerical evaluation and units\n\n## Physical check\n
