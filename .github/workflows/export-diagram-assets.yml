@@ -1,0 +1,26 @@
+name: Export mechanics diagrams
+on:
+  push:
+    branches:
+      - mechanics/curated-expanded-lora-2027
+    paths:
+      - .github/workflows/export-diagram-assets.yml
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: agent-1/471-full-redesign
+          path: diagram_repo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mechanics-repo-diagrams
+          if-no-files-found: error
+          path: |
+            diagram_repo/assets/diagrams/**
+            diagram_repo/AI_Diagram_Package_Sorted.zip
+            diagram_repo/audits/DIAGRAM_RECONSTRUCTION_REGISTER.csv
+            diagram_repo/docs/production/DIAGRAM_RECONSTRUCTION_REQUEST_PACK.md
